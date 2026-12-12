@@ -1,0 +1,41 @@
+agreement,reason_cat,Prop,EP,IC_inf,IC_sup
+Full Agreement (4/4),None,0,0,0,0
+Full Agreement (4/4),Interpreter error,0,0,0,0
+Full Agreement (4/4),Lack of information,0,0,0,0
+Full Agreement (4/4),Spatial resolution,0,0,0,0
+Full Agreement (4/4),Combined,0,0,0,0
+Full Agreement (4/4),Mixed,0,0,0,0
+Full Agreement (4/4),Temporal change,0,0,0,0
+Full Agreement (4/4),Others,0,0,0,0
+Majority (3/4),None,0,0,0,0
+Majority (3/4),Interpreter error,0,0,0,0
+Majority (3/4),Lack of information,0,0,0,0
+Majority (3/4),Spatial resolution,0,0,0,0
+Majority (3/4),Combined,0,0,0,0
+Majority (3/4),Mixed,0,0,0,0
+Majority (3/4),Temporal change,0,0,0,0
+Majority (3/4),Others,0,0,0,0
+Two Pairs,None,0,0,0,0
+Two Pairs,Interpreter error,0,0,0,0
+Two Pairs,Lack of information,0,0,0,0
+Two Pairs,Spatial resolution,0,0,0,0
+Two Pairs,Combined,0,0,0,0
+Two Pairs,Mixed,0,0,0,0
+Two Pairs,Temporal change,0,0,0,0
+Two Pairs,Others,0,0,0,0
+One Pair,None,0,0,0,0
+One Pair,Interpreter error,0,0,0,0
+One Pair,Lack of information,0,0,0,0
+One Pair,Spatial resolution,0,0,0,0
+One Pair,Combined,0,0,0,0
+One Pair,Mixed,0,0,0,0
+One Pair,Temporal change,0,0,0,0
+One Pair,Others,0,0,0,0
+Completely Divergent,None,0,0,0,0
+Completely Divergent,Interpreter error,0,0,0,0
+Completely Divergent,Lack of information,0,0,0,0
+Completely Divergent,Spatial resolution,0,0,0,0
+Completely Divergent,Combined,0,0,0,0
+Completely Divergent,Mixed,0,0,0,0
+Completely Divergent,Temporal change,0,0,0,0
+Completely Divergent,Others,0,0,0,0

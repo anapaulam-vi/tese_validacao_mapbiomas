@@ -1,0 +1,35 @@
+﻿codigo_mapa,n2,n2_nome,n1,n1_nome
+3,3,Formação Florestal,1,Floresta
+4,4,Formação Savânica,1,Floresta
+5,5,Mangue,1,Floresta
+6,6,Floresta Alagável,1,Floresta
+49,49,Restinga Arbórea,1,Floresta
+11,11,Campo Alagado e Área Pantanosa,10,Formação Natural não Florestal
+12,12,Formação Campestre,10,Formação Natural não Florestal
+32,32,Apicum,10,Formação Natural não Florestal
+29,29,Afloramento Rochoso,10,Formação Natural não Florestal
+50,50,Restinga Herbácea,10,Formação Natural não Florestal
+13,13,Outras Formações não Florestais,10,Formação Natural não Florestal
+15,15,Pastagem,14,Agropecuária
+18,18,Agricultura,14,Agropecuária
+19,18,Agricultura,14,Agropecuária
+20,18,Agricultura,14,Agropecuária
+35,18,Agricultura,14,Agropecuária
+36,18,Agricultura,14,Agropecuária
+39,18,Agricultura,14,Agropecuária
+40,18,Agricultura,14,Agropecuária
+41,18,Agricultura,14,Agropecuária
+46,18,Agricultura,14,Agropecuária
+47,18,Agricultura,14,Agropecuária
+48,18,Agricultura,14,Agropecuária
+62,18,Agricultura,14,Agropecuária
+9,9,Silvicultura,14,Agropecuária
+21,21,Mosaico de Usos,14,Agropecuária
+23,23,"Praia, Duna e Areal",22,Área não Vegetada
+24,24,Área Urbanizada,22,Área não Vegetada
+30,30,Mineração,22,Área não Vegetada
+75,75,Usina Fotovoltaica,22,Área não Vegetada
+25,25,Outras Áreas não Vegetadas,22,Área não Vegetada
+33,33,"Rio, Lago e Oceano",26,Corpo d'Água
+31,31,Aquicultura,26,Corpo d'Água
+27,27,Não Observado,27,Não Observado

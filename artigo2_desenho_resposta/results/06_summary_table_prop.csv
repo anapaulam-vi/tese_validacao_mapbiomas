@@ -1,0 +1,11 @@
+Class,Landsat,Sentinel,GE,GE_Info,Reference
+Bare land/sparse vegetation,4.6,5.4,6.1,6.3,7.1
+Built up,12.5,11.9,11.8,11.7,11.5
+Cropland,10.8,12,13.4,12,11.9
+Grassland,18.8,19.7,21.5,24.2,23.2
+mixed,0,0,0,0,0.5
+Not sure,2.5,1.5,5.3,2,0
+Shrub cover,14.2,14.6,9.2,12.2,13.1
+Tree cover,17.2,15.2,16.4,14.8,14
+Water,13.4,14.2,12.4,13.4,13.6
+Wetland,5.9,5.5,4,3.5,5.1

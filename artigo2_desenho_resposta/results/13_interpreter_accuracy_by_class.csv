@@ -1,0 +1,49 @@
+interpreter,class,n,n_correct,accuracy_pct
+I3,Bare land/sparse vegetation,127,62,48.8
+I3,Built up,164,152,92.7
+I3,Cropland,175,150,85.7
+I3,Grassland,350,245,70.0
+I3,Shrub cover,201,142,70.6
+I3,Tree cover,185,158,85.4
+I3,Water,201,188,93.5
+I3,Wetland,92,56,60.9
+I3,mixed,12,0,0.0
+I1,Bare land/sparse vegetation,170,111,65.3
+I1,Built up,293,290,99.0
+I1,Cropland,300,280,93.3
+I1,Grassland,550,380,69.1
+I1,Shrub cover,360,253,70.3
+I1,Tree cover,326,259,79.4
+I1,Water,321,278,86.6
+I1,Wetland,157,106,67.5
+I1,mixed,8,0,0.0
+I5,Bare land/sparse vegetation,99,69,69.7
+I5,Built up,161,121,75.2
+I5,Cropland,183,125,68.3
+I5,Grassland,376,209,55.6
+I5,Not sure,2,0,0.0
+I5,Shrub cover,195,110,56.4
+I5,Tree cover,219,196,89.5
+I5,Water,228,217,95.2
+I5,Wetland,71,17,23.9
+I5,mixed,10,0,0.0
+I2,Bare land/sparse vegetation,101,78,77.2
+I2,Built up,219,204,93.2
+I2,Cropland,210,178,84.8
+I2,Grassland,388,282,72.7
+I2,Not sure,1,1,100.0
+I2,Shrub cover,196,80,40.8
+I2,Tree cover,280,249,88.9
+I2,Water,239,232,97.1
+I2,Wetland,50,20,40.0
+I2,mixed,5,0,0.0
+I4,Bare land/sparse vegetation,71,51,71.8
+I4,Built up,79,72,91.1
+I4,Cropland,88,71,80.7
+I4,Grassland,188,100,53.2
+I4,Not sure,1,1,100.0
+I4,Shrub cover,96,52,54.2
+I4,Tree cover,106,88,83.0
+I4,Water,99,88,88.9
+I4,Wetland,42,28,66.7
+I4,mixed,5,0,0.0

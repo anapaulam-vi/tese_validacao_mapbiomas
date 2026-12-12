@@ -1,0 +1,5 @@
+85152 pontos; anos 1985–2022 (38)
+Mapa: 1485 ponto-anos sem pixel (71 pontos) -> tratados como 27
+Referência: 7834 ponto-anos 'Not observed' (4722 pontos)
+Tratamento do 27: mantido como classe (componentes NA)
+Área total dos pontos: 851.0 Mha

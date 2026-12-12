@@ -1,0 +1,10 @@
+﻿lagoa,supercarta,estrato,N_h_original,n_h_original,fracao_amostral,area_km2,N_lagoa_900m2,n_lagoa_exato,n_lagoa
+Lagoa dos Patos,SI-22-V,SI-22-V_D01,19367713,202,1.0430e-05,8222.8,9136393,95.3,96
+Lagoa dos Patos,SH-22-Z,SH-22-Z_D01,9501832,168,1.7681e-05,1669.6,1855083,32.8,33
+Lagoa Mirim (lado brasileiro),SI-22-V,SI-22-V_D01,19367713,202,1.0430e-05,2780.1,3088989,32.2,33
+Lagoa Mangueira,SI-22-V,SI-22-V_D01,19367713,202,1.0430e-05,318.2,353578,3.7,4
+
+# Unidade: pixel de 900 m2 (area real via ee.Image.pixelArea / 900), mesma unidade da planilha estratificação_mapbiomas_161_cenas_100mil_final_30m.ods
+# Por estrato (soma antes de arredondar): SI-22-V_D01 N 19367713+12578960=31946673; n 202+131=333; peso 95879.8 -> 95936.0
+# SH-22-Z_D01 N 9501832+1855083=11356915; n 168+33=201; peso 56558.5 -> 56502.1. Total 164 pontos.
+# Versao anterior (contagem de pixels na grade geografica do MapBiomas, ~770 m2 por pixel nessa latitude) superestimava N_L e dava 195 pontos.

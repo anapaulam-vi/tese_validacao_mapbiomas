@@ -1,0 +1,193 @@
+fonte,bioma,true_class,n,celula_esparsa,celula_vazia
+Landsat,Amazônia,Tree cover,176,FALSE,FALSE
+Landsat,Amazônia,Bare land/sparse vegetation,19,FALSE,FALSE
+Landsat,Amazônia,Built up,18,FALSE,FALSE
+Landsat,Amazônia,Cropland,24,FALSE,FALSE
+Landsat,Amazônia,Grassland,111,FALSE,FALSE
+Landsat,Amazônia,Shrub cover,9,TRUE,FALSE
+Landsat,Amazônia,Water,151,FALSE,FALSE
+Landsat,Amazônia,Wetland,57,FALSE,FALSE
+Landsat,Caatinga,Tree cover,20,FALSE,FALSE
+Landsat,Caatinga,Bare land/sparse vegetation,45,FALSE,FALSE
+Landsat,Caatinga,Built up,24,FALSE,FALSE
+Landsat,Caatinga,Cropland,10,FALSE,FALSE
+Landsat,Caatinga,Grassland,79,FALSE,FALSE
+Landsat,Caatinga,Shrub cover,133,FALSE,FALSE
+Landsat,Caatinga,Water,15,FALSE,FALSE
+Landsat,Caatinga,Wetland,3,TRUE,FALSE
+Landsat,Cerrado,Tree cover,46,FALSE,FALSE
+Landsat,Cerrado,Bare land/sparse vegetation,40,FALSE,FALSE
+Landsat,Cerrado,Built up,41,FALSE,FALSE
+Landsat,Cerrado,Cropland,104,FALSE,FALSE
+Landsat,Cerrado,Grassland,125,FALSE,FALSE
+Landsat,Cerrado,Shrub cover,95,FALSE,FALSE
+Landsat,Cerrado,Water,26,FALSE,FALSE
+Landsat,Cerrado,Wetland,4,TRUE,FALSE
+Landsat,Mata Atlântica,Tree cover,20,FALSE,FALSE
+Landsat,Mata Atlântica,Bare land/sparse vegetation,25,FALSE,FALSE
+Landsat,Mata Atlântica,Built up,136,FALSE,FALSE
+Landsat,Mata Atlântica,Cropland,83,FALSE,FALSE
+Landsat,Mata Atlântica,Grassland,66,FALSE,FALSE
+Landsat,Mata Atlântica,Shrub cover,8,TRUE,FALSE
+Landsat,Mata Atlântica,Water,34,FALSE,FALSE
+Landsat,Mata Atlântica,Wetland,7,TRUE,FALSE
+Landsat,Pampa,Tree cover,3,TRUE,FALSE
+Landsat,Pampa,Bare land/sparse vegetation,13,FALSE,FALSE
+Landsat,Pampa,Built up,10,FALSE,FALSE
+Landsat,Pampa,Cropland,18,FALSE,FALSE
+Landsat,Pampa,Grassland,17,FALSE,FALSE
+Landsat,Pampa,Shrub cover,0,TRUE,TRUE
+Landsat,Pampa,Water,40,FALSE,FALSE
+Landsat,Pampa,Wetland,8,TRUE,FALSE
+Landsat,Pantanal,Tree cover,14,FALSE,FALSE
+Landsat,Pantanal,Bare land/sparse vegetation,0,TRUE,TRUE
+Landsat,Pantanal,Built up,0,TRUE,TRUE
+Landsat,Pantanal,Cropland,0,TRUE,TRUE
+Landsat,Pantanal,Grassland,65,FALSE,FALSE
+Landsat,Pantanal,Shrub cover,17,FALSE,FALSE
+Landsat,Pantanal,Water,6,TRUE,FALSE
+Landsat,Pantanal,Wetland,24,FALSE,FALSE
+Sentinel,Amazônia,Tree cover,176,FALSE,FALSE
+Sentinel,Amazônia,Bare land/sparse vegetation,19,FALSE,FALSE
+Sentinel,Amazônia,Built up,18,FALSE,FALSE
+Sentinel,Amazônia,Cropland,24,FALSE,FALSE
+Sentinel,Amazônia,Grassland,111,FALSE,FALSE
+Sentinel,Amazônia,Shrub cover,9,TRUE,FALSE
+Sentinel,Amazônia,Water,151,FALSE,FALSE
+Sentinel,Amazônia,Wetland,57,FALSE,FALSE
+Sentinel,Caatinga,Tree cover,20,FALSE,FALSE
+Sentinel,Caatinga,Bare land/sparse vegetation,45,FALSE,FALSE
+Sentinel,Caatinga,Built up,24,FALSE,FALSE
+Sentinel,Caatinga,Cropland,10,FALSE,FALSE
+Sentinel,Caatinga,Grassland,79,FALSE,FALSE
+Sentinel,Caatinga,Shrub cover,133,FALSE,FALSE
+Sentinel,Caatinga,Water,15,FALSE,FALSE
+Sentinel,Caatinga,Wetland,3,TRUE,FALSE
+Sentinel,Cerrado,Tree cover,46,FALSE,FALSE
+Sentinel,Cerrado,Bare land/sparse vegetation,40,FALSE,FALSE
+Sentinel,Cerrado,Built up,41,FALSE,FALSE
+Sentinel,Cerrado,Cropland,104,FALSE,FALSE
+Sentinel,Cerrado,Grassland,125,FALSE,FALSE
+Sentinel,Cerrado,Shrub cover,95,FALSE,FALSE
+Sentinel,Cerrado,Water,26,FALSE,FALSE
+Sentinel,Cerrado,Wetland,4,TRUE,FALSE
+Sentinel,Mata Atlântica,Tree cover,20,FALSE,FALSE
+Sentinel,Mata Atlântica,Bare land/sparse vegetation,25,FALSE,FALSE
+Sentinel,Mata Atlântica,Built up,136,FALSE,FALSE
+Sentinel,Mata Atlântica,Cropland,83,FALSE,FALSE
+Sentinel,Mata Atlântica,Grassland,66,FALSE,FALSE
+Sentinel,Mata Atlântica,Shrub cover,8,TRUE,FALSE
+Sentinel,Mata Atlântica,Water,34,FALSE,FALSE
+Sentinel,Mata Atlântica,Wetland,7,TRUE,FALSE
+Sentinel,Pampa,Tree cover,3,TRUE,FALSE
+Sentinel,Pampa,Bare land/sparse vegetation,13,FALSE,FALSE
+Sentinel,Pampa,Built up,10,FALSE,FALSE
+Sentinel,Pampa,Cropland,18,FALSE,FALSE
+Sentinel,Pampa,Grassland,17,FALSE,FALSE
+Sentinel,Pampa,Shrub cover,0,TRUE,TRUE
+Sentinel,Pampa,Water,40,FALSE,FALSE
+Sentinel,Pampa,Wetland,8,TRUE,FALSE
+Sentinel,Pantanal,Tree cover,14,FALSE,FALSE
+Sentinel,Pantanal,Bare land/sparse vegetation,0,TRUE,TRUE
+Sentinel,Pantanal,Built up,0,TRUE,TRUE
+Sentinel,Pantanal,Cropland,0,TRUE,TRUE
+Sentinel,Pantanal,Grassland,65,FALSE,FALSE
+Sentinel,Pantanal,Shrub cover,17,FALSE,FALSE
+Sentinel,Pantanal,Water,6,TRUE,FALSE
+Sentinel,Pantanal,Wetland,24,FALSE,FALSE
+GE,Amazônia,Tree cover,176,FALSE,FALSE
+GE,Amazônia,Bare land/sparse vegetation,19,FALSE,FALSE
+GE,Amazônia,Built up,18,FALSE,FALSE
+GE,Amazônia,Cropland,24,FALSE,FALSE
+GE,Amazônia,Grassland,111,FALSE,FALSE
+GE,Amazônia,Shrub cover,9,TRUE,FALSE
+GE,Amazônia,Water,151,FALSE,FALSE
+GE,Amazônia,Wetland,57,FALSE,FALSE
+GE,Caatinga,Tree cover,20,FALSE,FALSE
+GE,Caatinga,Bare land/sparse vegetation,45,FALSE,FALSE
+GE,Caatinga,Built up,24,FALSE,FALSE
+GE,Caatinga,Cropland,10,FALSE,FALSE
+GE,Caatinga,Grassland,79,FALSE,FALSE
+GE,Caatinga,Shrub cover,133,FALSE,FALSE
+GE,Caatinga,Water,15,FALSE,FALSE
+GE,Caatinga,Wetland,3,TRUE,FALSE
+GE,Cerrado,Tree cover,46,FALSE,FALSE
+GE,Cerrado,Bare land/sparse vegetation,40,FALSE,FALSE
+GE,Cerrado,Built up,41,FALSE,FALSE
+GE,Cerrado,Cropland,104,FALSE,FALSE
+GE,Cerrado,Grassland,125,FALSE,FALSE
+GE,Cerrado,Shrub cover,95,FALSE,FALSE
+GE,Cerrado,Water,26,FALSE,FALSE
+GE,Cerrado,Wetland,4,TRUE,FALSE
+GE,Mata Atlântica,Tree cover,20,FALSE,FALSE
+GE,Mata Atlântica,Bare land/sparse vegetation,25,FALSE,FALSE
+GE,Mata Atlântica,Built up,136,FALSE,FALSE
+GE,Mata Atlântica,Cropland,83,FALSE,FALSE
+GE,Mata Atlântica,Grassland,66,FALSE,FALSE
+GE,Mata Atlântica,Shrub cover,8,TRUE,FALSE
+GE,Mata Atlântica,Water,34,FALSE,FALSE
+GE,Mata Atlântica,Wetland,7,TRUE,FALSE
+GE,Pampa,Tree cover,3,TRUE,FALSE
+GE,Pampa,Bare land/sparse vegetation,13,FALSE,FALSE
+GE,Pampa,Built up,10,FALSE,FALSE
+GE,Pampa,Cropland,18,FALSE,FALSE
+GE,Pampa,Grassland,17,FALSE,FALSE
+GE,Pampa,Shrub cover,0,TRUE,TRUE
+GE,Pampa,Water,40,FALSE,FALSE
+GE,Pampa,Wetland,8,TRUE,FALSE
+GE,Pantanal,Tree cover,14,FALSE,FALSE
+GE,Pantanal,Bare land/sparse vegetation,0,TRUE,TRUE
+GE,Pantanal,Built up,0,TRUE,TRUE
+GE,Pantanal,Cropland,0,TRUE,TRUE
+GE,Pantanal,Grassland,65,FALSE,FALSE
+GE,Pantanal,Shrub cover,17,FALSE,FALSE
+GE,Pantanal,Water,6,TRUE,FALSE
+GE,Pantanal,Wetland,24,FALSE,FALSE
+GE_Info,Amazônia,Tree cover,176,FALSE,FALSE
+GE_Info,Amazônia,Bare land/sparse vegetation,19,FALSE,FALSE
+GE_Info,Amazônia,Built up,18,FALSE,FALSE
+GE_Info,Amazônia,Cropland,24,FALSE,FALSE
+GE_Info,Amazônia,Grassland,111,FALSE,FALSE
+GE_Info,Amazônia,Shrub cover,9,TRUE,FALSE
+GE_Info,Amazônia,Water,151,FALSE,FALSE
+GE_Info,Amazônia,Wetland,57,FALSE,FALSE
+GE_Info,Caatinga,Tree cover,20,FALSE,FALSE
+GE_Info,Caatinga,Bare land/sparse vegetation,45,FALSE,FALSE
+GE_Info,Caatinga,Built up,24,FALSE,FALSE
+GE_Info,Caatinga,Cropland,10,FALSE,FALSE
+GE_Info,Caatinga,Grassland,79,FALSE,FALSE
+GE_Info,Caatinga,Shrub cover,133,FALSE,FALSE
+GE_Info,Caatinga,Water,15,FALSE,FALSE
+GE_Info,Caatinga,Wetland,3,TRUE,FALSE
+GE_Info,Cerrado,Tree cover,46,FALSE,FALSE
+GE_Info,Cerrado,Bare land/sparse vegetation,40,FALSE,FALSE
+GE_Info,Cerrado,Built up,41,FALSE,FALSE
+GE_Info,Cerrado,Cropland,104,FALSE,FALSE
+GE_Info,Cerrado,Grassland,125,FALSE,FALSE
+GE_Info,Cerrado,Shrub cover,95,FALSE,FALSE
+GE_Info,Cerrado,Water,26,FALSE,FALSE
+GE_Info,Cerrado,Wetland,4,TRUE,FALSE
+GE_Info,Mata Atlântica,Tree cover,20,FALSE,FALSE
+GE_Info,Mata Atlântica,Bare land/sparse vegetation,25,FALSE,FALSE
+GE_Info,Mata Atlântica,Built up,136,FALSE,FALSE
+GE_Info,Mata Atlântica,Cropland,83,FALSE,FALSE
+GE_Info,Mata Atlântica,Grassland,66,FALSE,FALSE
+GE_Info,Mata Atlântica,Shrub cover,8,TRUE,FALSE
+GE_Info,Mata Atlântica,Water,34,FALSE,FALSE
+GE_Info,Mata Atlântica,Wetland,7,TRUE,FALSE
+GE_Info,Pampa,Tree cover,3,TRUE,FALSE
+GE_Info,Pampa,Bare land/sparse vegetation,13,FALSE,FALSE
+GE_Info,Pampa,Built up,10,FALSE,FALSE
+GE_Info,Pampa,Cropland,18,FALSE,FALSE
+GE_Info,Pampa,Grassland,17,FALSE,FALSE
+GE_Info,Pampa,Shrub cover,0,TRUE,TRUE
+GE_Info,Pampa,Water,40,FALSE,FALSE
+GE_Info,Pampa,Wetland,8,TRUE,FALSE
+GE_Info,Pantanal,Tree cover,14,FALSE,FALSE
+GE_Info,Pantanal,Bare land/sparse vegetation,0,TRUE,TRUE
+GE_Info,Pantanal,Built up,0,TRUE,TRUE
+GE_Info,Pantanal,Cropland,0,TRUE,TRUE
+GE_Info,Pantanal,Grassland,65,FALSE,FALSE
+GE_Info,Pantanal,Shrub cover,17,FALSE,FALSE
+GE_Info,Pantanal,Water,6,TRUE,FALSE
+GE_Info,Pantanal,Wetland,24,FALSE,FALSE

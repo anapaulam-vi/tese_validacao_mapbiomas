@@ -1,0 +1,193 @@
+fonte,bioma,true_class,n,pred_ausente,interprete_ausente,proporcao_pred_ausente,proporcao_interprete_ausente
+GE,Amazônia,Bare land/sparse vegetation,19,0,0,0,0
+GE,Amazônia,Built up,18,0,0,0,0
+GE,Amazônia,Cropland,24,0,0,0,0
+GE,Amazônia,Grassland,111,0,0,0,0
+GE,Amazônia,Not sure,1,0,0,0,0
+GE,Amazônia,Shrub cover,9,0,0,0,0
+GE,Amazônia,Tree cover,176,0,0,0,0
+GE,Amazônia,Water,151,0,0,0,0
+GE,Amazônia,Wetland,57,0,0,0,0
+GE,Caatinga,Bare land/sparse vegetation,45,0,0,0,0
+GE,Caatinga,Built up,24,0,0,0,0
+GE,Caatinga,Cropland,10,0,0,0,0
+GE,Caatinga,Grassland,79,0,0,0,0
+GE,Caatinga,Shrub cover,133,0,0,0,0
+GE,Caatinga,Tree cover,20,0,0,0,0
+GE,Caatinga,Water,15,0,0,0,0
+GE,Caatinga,Wetland,3,0,0,0,0
+GE,Caatinga,mixed,2,0,0,0,0
+GE,Cerrado,Bare land/sparse vegetation,40,0,0,0,0
+GE,Cerrado,Built up,41,0,0,0,0
+GE,Cerrado,Cropland,104,0,0,0,0
+GE,Cerrado,Grassland,125,0,0,0,0
+GE,Cerrado,Shrub cover,95,0,0,0,0
+GE,Cerrado,Tree cover,46,0,0,0,0
+GE,Cerrado,Water,26,0,0,0,0
+GE,Cerrado,Wetland,4,0,0,0,0
+GE,Cerrado,mixed,4,0,0,0,0
+GE,Mata Atlântica,Bare land/sparse vegetation,25,0,0,0,0
+GE,Mata Atlântica,Built up,136,0,0,0,0
+GE,Mata Atlântica,Cropland,83,0,0,0,0
+GE,Mata Atlântica,Grassland,66,0,0,0,0
+GE,Mata Atlântica,Shrub cover,8,0,0,0,0
+GE,Mata Atlântica,Tree cover,20,0,0,0,0
+GE,Mata Atlântica,Water,34,0,0,0,0
+GE,Mata Atlântica,Wetland,7,0,0,0,0
+GE,Mata Atlântica,mixed,4,0,0,0,0
+GE,Pampa,Bare land/sparse vegetation,13,0,0,0,0
+GE,Pampa,Built up,10,0,0,0,0
+GE,Pampa,Cropland,18,0,0,0,0
+GE,Pampa,Grassland,17,0,0,0,0
+GE,Pampa,Tree cover,3,0,0,0,0
+GE,Pampa,Water,40,0,0,0,0
+GE,Pampa,Wetland,8,0,0,0,0
+GE,Pantanal,Grassland,65,0,0,0,0
+GE,Pantanal,Shrub cover,17,0,0,0,0
+GE,Pantanal,Tree cover,14,0,0,0,0
+GE,Pantanal,Water,6,0,0,0,0
+GE,Pantanal,Wetland,24,0,0,0,0
+GE_Info,Amazônia,Bare land/sparse vegetation,19,0,0,0,0
+GE_Info,Amazônia,Built up,18,0,0,0,0
+GE_Info,Amazônia,Cropland,24,0,0,0,0
+GE_Info,Amazônia,Grassland,111,0,0,0,0
+GE_Info,Amazônia,Not sure,1,0,0,0,0
+GE_Info,Amazônia,Shrub cover,9,0,0,0,0
+GE_Info,Amazônia,Tree cover,176,0,0,0,0
+GE_Info,Amazônia,Water,151,0,0,0,0
+GE_Info,Amazônia,Wetland,57,0,0,0,0
+GE_Info,Caatinga,Bare land/sparse vegetation,45,0,0,0,0
+GE_Info,Caatinga,Built up,24,0,0,0,0
+GE_Info,Caatinga,Cropland,10,0,0,0,0
+GE_Info,Caatinga,Grassland,79,0,0,0,0
+GE_Info,Caatinga,Shrub cover,133,0,0,0,0
+GE_Info,Caatinga,Tree cover,20,0,0,0,0
+GE_Info,Caatinga,Water,15,0,0,0,0
+GE_Info,Caatinga,Wetland,3,0,0,0,0
+GE_Info,Caatinga,mixed,2,0,0,0,0
+GE_Info,Cerrado,Bare land/sparse vegetation,40,0,0,0,0
+GE_Info,Cerrado,Built up,41,0,0,0,0
+GE_Info,Cerrado,Cropland,104,0,0,0,0
+GE_Info,Cerrado,Grassland,125,0,0,0,0
+GE_Info,Cerrado,Shrub cover,95,0,0,0,0
+GE_Info,Cerrado,Tree cover,46,0,0,0,0
+GE_Info,Cerrado,Water,26,0,0,0,0
+GE_Info,Cerrado,Wetland,4,0,0,0,0
+GE_Info,Cerrado,mixed,4,0,0,0,0
+GE_Info,Mata Atlântica,Bare land/sparse vegetation,25,0,0,0,0
+GE_Info,Mata Atlântica,Built up,136,0,0,0,0
+GE_Info,Mata Atlântica,Cropland,83,0,0,0,0
+GE_Info,Mata Atlântica,Grassland,66,0,0,0,0
+GE_Info,Mata Atlântica,Shrub cover,8,0,0,0,0
+GE_Info,Mata Atlântica,Tree cover,20,0,0,0,0
+GE_Info,Mata Atlântica,Water,34,0,0,0,0
+GE_Info,Mata Atlântica,Wetland,7,0,0,0,0
+GE_Info,Mata Atlântica,mixed,4,0,0,0,0
+GE_Info,Pampa,Bare land/sparse vegetation,13,0,0,0,0
+GE_Info,Pampa,Built up,10,0,0,0,0
+GE_Info,Pampa,Cropland,18,0,0,0,0
+GE_Info,Pampa,Grassland,17,0,0,0,0
+GE_Info,Pampa,Tree cover,3,0,0,0,0
+GE_Info,Pampa,Water,40,0,0,0,0
+GE_Info,Pampa,Wetland,8,0,0,0,0
+GE_Info,Pantanal,Grassland,65,0,0,0,0
+GE_Info,Pantanal,Shrub cover,17,0,0,0,0
+GE_Info,Pantanal,Tree cover,14,0,0,0,0
+GE_Info,Pantanal,Water,6,0,0,0,0
+GE_Info,Pantanal,Wetland,24,0,0,0,0
+Landsat,Amazônia,Bare land/sparse vegetation,19,0,0,0,0
+Landsat,Amazônia,Built up,18,0,0,0,0
+Landsat,Amazônia,Cropland,24,0,0,0,0
+Landsat,Amazônia,Grassland,111,0,0,0,0
+Landsat,Amazônia,Not sure,1,0,0,0,0
+Landsat,Amazônia,Shrub cover,9,0,0,0,0
+Landsat,Amazônia,Tree cover,176,0,0,0,0
+Landsat,Amazônia,Water,151,0,0,0,0
+Landsat,Amazônia,Wetland,57,0,0,0,0
+Landsat,Caatinga,Bare land/sparse vegetation,45,0,0,0,0
+Landsat,Caatinga,Built up,24,0,0,0,0
+Landsat,Caatinga,Cropland,10,0,0,0,0
+Landsat,Caatinga,Grassland,79,0,0,0,0
+Landsat,Caatinga,Shrub cover,133,0,0,0,0
+Landsat,Caatinga,Tree cover,20,0,0,0,0
+Landsat,Caatinga,Water,15,0,0,0,0
+Landsat,Caatinga,Wetland,3,0,0,0,0
+Landsat,Caatinga,mixed,2,0,0,0,0
+Landsat,Cerrado,Bare land/sparse vegetation,40,0,0,0,0
+Landsat,Cerrado,Built up,41,0,0,0,0
+Landsat,Cerrado,Cropland,104,0,0,0,0
+Landsat,Cerrado,Grassland,125,0,0,0,0
+Landsat,Cerrado,Shrub cover,95,0,0,0,0
+Landsat,Cerrado,Tree cover,46,0,0,0,0
+Landsat,Cerrado,Water,26,0,0,0,0
+Landsat,Cerrado,Wetland,4,0,0,0,0
+Landsat,Cerrado,mixed,4,0,0,0,0
+Landsat,Mata Atlântica,Bare land/sparse vegetation,25,0,0,0,0
+Landsat,Mata Atlântica,Built up,136,0,0,0,0
+Landsat,Mata Atlântica,Cropland,83,0,0,0,0
+Landsat,Mata Atlântica,Grassland,66,0,0,0,0
+Landsat,Mata Atlântica,Shrub cover,8,0,0,0,0
+Landsat,Mata Atlântica,Tree cover,20,0,0,0,0
+Landsat,Mata Atlântica,Water,34,0,0,0,0
+Landsat,Mata Atlântica,Wetland,7,0,0,0,0
+Landsat,Mata Atlântica,mixed,4,0,0,0,0
+Landsat,Pampa,Bare land/sparse vegetation,13,0,0,0,0
+Landsat,Pampa,Built up,10,0,0,0,0
+Landsat,Pampa,Cropland,18,0,0,0,0
+Landsat,Pampa,Grassland,17,0,0,0,0
+Landsat,Pampa,Tree cover,3,0,0,0,0
+Landsat,Pampa,Water,40,0,0,0,0
+Landsat,Pampa,Wetland,8,0,0,0,0
+Landsat,Pantanal,Grassland,65,0,0,0,0
+Landsat,Pantanal,Shrub cover,17,0,0,0,0
+Landsat,Pantanal,Tree cover,14,0,0,0,0
+Landsat,Pantanal,Water,6,0,0,0,0
+Landsat,Pantanal,Wetland,24,0,0,0,0
+Sentinel,Amazônia,Bare land/sparse vegetation,19,0,0,0,0
+Sentinel,Amazônia,Built up,18,0,0,0,0
+Sentinel,Amazônia,Cropland,24,0,0,0,0
+Sentinel,Amazônia,Grassland,111,0,0,0,0
+Sentinel,Amazônia,Not sure,1,0,0,0,0
+Sentinel,Amazônia,Shrub cover,9,0,0,0,0
+Sentinel,Amazônia,Tree cover,176,0,0,0,0
+Sentinel,Amazônia,Water,151,0,0,0,0
+Sentinel,Amazônia,Wetland,57,0,0,0,0
+Sentinel,Caatinga,Bare land/sparse vegetation,45,0,0,0,0
+Sentinel,Caatinga,Built up,24,0,0,0,0
+Sentinel,Caatinga,Cropland,10,0,0,0,0
+Sentinel,Caatinga,Grassland,79,0,0,0,0
+Sentinel,Caatinga,Shrub cover,133,0,0,0,0
+Sentinel,Caatinga,Tree cover,20,0,0,0,0
+Sentinel,Caatinga,Water,15,0,0,0,0
+Sentinel,Caatinga,Wetland,3,0,0,0,0
+Sentinel,Caatinga,mixed,2,0,0,0,0
+Sentinel,Cerrado,Bare land/sparse vegetation,40,0,0,0,0
+Sentinel,Cerrado,Built up,41,0,0,0,0
+Sentinel,Cerrado,Cropland,104,0,0,0,0
+Sentinel,Cerrado,Grassland,125,0,0,0,0
+Sentinel,Cerrado,Shrub cover,95,0,0,0,0
+Sentinel,Cerrado,Tree cover,46,0,0,0,0
+Sentinel,Cerrado,Water,26,0,0,0,0
+Sentinel,Cerrado,Wetland,4,0,0,0,0
+Sentinel,Cerrado,mixed,4,0,0,0,0
+Sentinel,Mata Atlântica,Bare land/sparse vegetation,25,0,0,0,0
+Sentinel,Mata Atlântica,Built up,136,0,0,0,0
+Sentinel,Mata Atlântica,Cropland,83,0,0,0,0
+Sentinel,Mata Atlântica,Grassland,66,0,0,0,0
+Sentinel,Mata Atlântica,Shrub cover,8,0,0,0,0
+Sentinel,Mata Atlântica,Tree cover,20,0,0,0,0
+Sentinel,Mata Atlântica,Water,34,0,0,0,0
+Sentinel,Mata Atlântica,Wetland,7,0,0,0,0
+Sentinel,Mata Atlântica,mixed,4,0,0,0,0
+Sentinel,Pampa,Bare land/sparse vegetation,13,0,0,0,0
+Sentinel,Pampa,Built up,10,0,0,0,0
+Sentinel,Pampa,Cropland,18,0,0,0,0
+Sentinel,Pampa,Grassland,17,0,0,0,0
+Sentinel,Pampa,Tree cover,3,0,0,0,0
+Sentinel,Pampa,Water,40,0,0,0,0
+Sentinel,Pampa,Wetland,8,0,0,0,0
+Sentinel,Pantanal,Grassland,65,0,0,0,0
+Sentinel,Pantanal,Shrub cover,17,0,0,0,0
+Sentinel,Pantanal,Tree cover,14,0,0,0,0
+Sentinel,Pantanal,Water,6,0,0,0,0
+Sentinel,Pantanal,Wetland,24,0,0,0,0

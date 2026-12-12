@@ -1,0 +1,23 @@
+﻿Rótulo de referência,Col. 3.1,Col. 4,Col. 4.1,Col. 5,Col. 6,Col. 7,Col. 7.1,Col. 8,Col. 9,Col. 10,Col. 10.1,Col. 11,Observação
+Formação florestal,3,3,3,3,"3, 49","3, 49","3, 49","3, 49","3, 49","3, 49","3, 49","3, 49","Restinga arbórea (49), sem rótulo próprio, é comparada à formação florestal (regra geral 49→3)."
+Floresta inundável,→3,→3,→3,→3,→3,→3,→3,6,6,6,6,6,Antes da Col. 8 não há classe 6 no mapa: o rótulo é agregado à formação florestal (3).
+Formação savânica,4,4,4,4,4,4,4,4,4,4,4,"4, 7","Savana alagada (7, beta na Col. 11) incluída aqui. [CONFERIR; no Pantanal, regra específica com 11, 12 e 33]"
+Mangue,5,5,5,5,5,5,5,5,5,5,5,5,
+Campo alagado e área pantanosa,11,11,11,11,11,11,11,11,11,11,11,"11, 84",Código 84 (beta) incluído como marisma. [CONFIRMAR código e nome]
+Formação campestre,12,12,12,12,12,12,12,12,12,12,12,"12, 77","Formação herbácea arbustiva (77, beta na Col. 11) incluída aqui (regra da Caatinga). [CONFERIR]"
+Restinga herbácea,→13,→13,→13,→13,→13,50,50,50,50,50,50,50,Antes da Col. 7 não há classe 50: agregada a outra formação não florestal (13). [CONFERIR] Regra geral atual: 50→12.
+Apicum,32,32,32,32,32,32,32,32,32,32,32,32,
+Afloramento rochoso,29,29,29,29,29,29,29,29,29,29,29,29,
+Pastagem,15,15,15,15,15,15,15,15,15,15,15,15,
+Lavoura temporária,19,"18, 19",19,"39, 41","39, 40, 41","39, 40, 41, 62","39, 40, 41, 62","39, 40, 41, 62","39, 40, 41, 62","39, 40, 41, 62","39, 40, 41, 62","39, 40, 41, 62","Col. 3.1–4.1: classe 19 = lavoura anual e perene (e 18 na Col. 4); da Col. 5 em diante, soja, arroz, algodão e outras."
+Cana,20,20,20,20,20,20,20,20,20,20,20,20,
+Lavoura perene,→19,→19,→19,36,"46, 47, 48","46, 47, 48","46, 47, 48","35, 46, 47, 48","35, 46, 47, 48","35, 46, 47, 48","35, 46, 47, 48","35, 46, 47, 48","Col. 3.1–4.1: sem classe própria, agregada à 19 (anual e perene), junto com a lavoura temporária."
+Floresta plantada,9,9,9,9,9,9,9,9,9,9,9,9,
+Praia e duna,23,23,23,23,23,23,23,23,23,23,23,23,
+Infraestrutura urbana,24,24,24,24,24,24,24,24,24,24,24,24,
+Vegetação urbana,24,24,24,24,24,24,24,24,24,24,24,24,Rótulo sem classe no mapa; aqui comparado à área urbanizada (24). O script de extração usa 25. [DEFINIR]
+Mineração,30,30,30,30,30,30,30,30,30,30,30,30,
+Outra área não vegetada,25,25,25,25,25,25,25,25,25,"25, 75","25, 75","25, 75, 91","Usina fotovoltaica (75, desde a Col. 10) e código 91 (beta; parque eólico?) sem rótulo próprio. [CONFIRMAR código 91]"
+"Rio, lago e oceano",33,33,33,33,33,33,33,33,33,33,33,33,
+Aquicultura,31,31,31,31,31,31,31,31,31,31,31,31,
+Não observado,27,27,27,excluído,excluído,excluído,excluído,excluído,excluído,excluído,excluído,excluído,Excluído das estimativas.

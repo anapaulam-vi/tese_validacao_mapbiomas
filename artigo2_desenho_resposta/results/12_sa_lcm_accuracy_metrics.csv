@@ -1,0 +1,3 @@
+method,overall_accuracy_pct,quantity_disagreement_pct,allocation_disagreement_pct
+SA,87.2,4.3,8.6
+LCM,85.8,6.2,8.0

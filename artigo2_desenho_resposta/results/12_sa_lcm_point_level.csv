@@ -1,0 +1,2001 @@
+true_class,class_landsat,class_sentinel,class_ge,class_ge_info,sa_class,lcm_class,sa_correct,lcm_correct,sa_lcm_agree
+Bare land/sparse vegetation,Built up,Bare land/sparse vegetation,Tree cover,Tree cover,Tree cover,Tree cover,0,0,1
+Water,Wetland,Wetland,Water,Water,Water,mixed,1,0,0
+Wetland,Wetland,Wetland,Not sure,Wetland,Wetland,Wetland,1,1,1
+Cropland,Grassland,Cropland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Tree cover,Not sure,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Wetland,Wetland,Shrub cover,Grassland,Grassland,Grassland,Wetland,0,1,0
+Wetland,Wetland,Grassland,Not sure,Grassland,Grassland,Wetland,0,1,0
+Wetland,Wetland,Tree cover,Grassland,Wetland,Wetland,Wetland,1,1,1
+Wetland,Water,Water,Wetland,Wetland,Wetland,Wetland,1,1,1
+Grassland,Grassland,Grassland,Not sure,Grassland,Grassland,Grassland,1,1,1
+Grassland,Grassland,Grassland,Cropland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Grassland,Grassland,Not sure,Grassland,Grassland,Grassland,1,1,1
+Grassland,Grassland,Grassland,Cropland,Grassland,Grassland,Grassland,1,1,1
+Tree cover,Tree cover,Tree cover,Not sure,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Not sure,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Not sure,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Not sure,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Not sure,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Not sure,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Not sure,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Not sure,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Not sure,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Not sure,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Not sure,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Not sure,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Not sure,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Not sure,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Not sure,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Not sure,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Not sure,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Not sure,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Not sure,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Not sure,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Not sure,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Not sure,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Not sure,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Not sure,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Not sure,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Not sure,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Not sure,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Not sure,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Not sure,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Not sure,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Not sure,Tree cover,Tree cover,Tree cover,1,1,1
+Water,Water,Water,Not sure,Water,Water,Water,1,1,1
+Water,Water,Water,Not sure,Water,Water,Water,1,1,1
+Water,Water,Water,Not sure,Water,Water,Water,1,1,1
+Water,Water,Water,Not sure,Water,Water,Water,1,1,1
+Water,Water,Water,Not sure,Water,Water,Water,1,1,1
+Water,Water,Water,Not sure,Water,Water,Water,1,1,1
+Water,Water,Water,Not sure,Water,Water,Water,1,1,1
+Water,Water,Water,Not sure,Water,Water,Water,1,1,1
+Water,Water,Water,Not sure,Water,Water,Water,1,1,1
+Water,Water,Water,Not sure,Water,Water,Water,1,1,1
+Water,Water,Water,Not sure,Water,Water,Water,1,1,1
+Water,Water,Water,Bare land/sparse vegetation,Water,Water,Water,1,1,1
+Wetland,Water,Water,Grassland,Water,Water,Water,0,0,1
+Wetland,Wetland,Wetland,Not sure,Wetland,Wetland,Wetland,1,1,1
+Wetland,Wetland,Wetland,Water,Wetland,Wetland,Wetland,1,1,1
+Built up,Not sure,Built up,Built up,Built up,Built up,Built up,1,1,1
+Grassland,Water,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Grassland,Wetland,Wetland,Wetland,Wetland,Wetland,0,0,1
+Shrub cover,Grassland,Shrub cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Water,Bare land/sparse vegetation,Water,Water,Water,Water,Water,1,1,1
+Wetland,Water,Wetland,Wetland,Wetland,Wetland,Wetland,1,1,1
+Bare land/sparse vegetation,Bare land/sparse vegetation,Shrub cover,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,1,1,1
+Bare land/sparse vegetation,Bare land/sparse vegetation,Water,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,1,1,1
+Cropland,Cropland,Grassland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Grassland,Grassland,Wetland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Grassland,Cropland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Grassland,Wetland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Grassland,Not sure,Grassland,Grassland,Grassland,Grassland,1,1,1
+Tree cover,Tree cover,Grassland,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Water,Water,Bare land/sparse vegetation,Water,Water,Water,Water,1,1,1
+Wetland,Wetland,Shrub cover,Wetland,Wetland,Wetland,Wetland,1,1,1
+Wetland,Wetland,Water,Wetland,Wetland,Wetland,Wetland,1,1,1
+Wetland,Wetland,Water,Wetland,Wetland,Wetland,Wetland,1,1,1
+Wetland,Not sure,Wetland,Not sure,Not sure,Not sure,Not sure,0,0,1
+Grassland,Wetland,Not sure,Grassland,Grassland,Grassland,Wetland,1,0,0
+Grassland,Wetland,Bare land/sparse vegetation,Grassland,Grassland,Grassland,Wetland,1,0,0
+Grassland,Water,Wetland,Grassland,Grassland,Grassland,Wetland,1,0,0
+Grassland,Shrub cover,Grassland,Tree cover,Tree cover,Tree cover,Shrub cover,0,0,0
+Wetland,Water,Grassland,Wetland,Wetland,Wetland,Wetland,1,1,1
+Wetland,Water,Wetland,Not sure,Not sure,Not sure,Not sure,0,0,1
+Wetland,Water,Wetland,Grassland,Wetland,Wetland,Wetland,1,1,1
+Grassland,Wetland,Water,Wetland,Grassland,Wetland,Wetland,0,0,1
+Grassland,Shrub cover,Not sure,Shrub cover,Grassland,Shrub cover,Shrub cover,0,0,1
+Grassland,Grassland,Wetland,Not sure,Grassland,Grassland,Wetland,1,0,0
+Wetland,Wetland,Shrub cover,Grassland,Wetland,Wetland,Wetland,1,1,1
+Shrub cover,Tree cover,Tree cover,Not sure,Shrub cover,Tree cover,Tree cover,0,0,1
+Water,Water,Water,Wetland,Bare land/sparse vegetation,Water,Water,1,1,1
+Wetland,Wetland,Wetland,Not sure,Grassland,Wetland,Wetland,1,1,1
+Wetland,Water,Water,Grassland,Wetland,Water,Wetland,0,1,0
+Wetland,Water,Water,Not sure,Bare land/sparse vegetation,Water,Water,0,0,1
+Wetland,Wetland,Wetland,Not sure,Bare land/sparse vegetation,Wetland,Wetland,1,1,1
+Bare land/sparse vegetation,Not sure,Bare land/sparse vegetation,Not sure,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,1,1,1
+Water,Not sure,Water,Not sure,Water,Water,Water,1,1,1
+Wetland,Not sure,Wetland,Not sure,Wetland,Wetland,Wetland,1,1,1
+Grassland,Grassland,Cropland,Cropland,Grassland,Grassland,Cropland,1,0,0
+Grassland,Grassland,Shrub cover,Shrub cover,Grassland,Grassland,Shrub cover,1,0,0
+Grassland,Grassland,Grassland,Water,Water,Water,mixed,0,0,0
+Grassland,Grassland,Grassland,Not sure,Not sure,Not sure,Not sure,0,0,1
+Grassland,Grassland,Grassland,Not sure,Not sure,Not sure,Not sure,0,0,1
+Tree cover,Tree cover,Tree cover,Not sure,Not sure,Not sure,Not sure,0,0,1
+Tree cover,Tree cover,Tree cover,Not sure,Not sure,Not sure,Not sure,0,0,1
+Water,Water,Water,Wetland,Wetland,Wetland,Wetland,0,0,1
+Water,Water,Water,Wetland,Wetland,Wetland,Wetland,0,0,1
+Water,Water,Water,Not sure,Not sure,Not sure,Water,0,1,0
+Wetland,Wetland,Wetland,Grassland,Grassland,Grassland,Wetland,0,1,0
+Wetland,Wetland,Wetland,Grassland,Grassland,Grassland,Wetland,0,1,0
+Wetland,Shrub cover,Shrub cover,Wetland,Wetland,Wetland,Wetland,1,1,1
+Wetland,Wetland,Wetland,Not sure,Not sure,Not sure,Not sure,0,0,1
+Wetland,Wetland,Wetland,Grassland,Grassland,Grassland,Wetland,0,1,0
+Wetland,Wetland,Wetland,Grassland,Grassland,Grassland,Wetland,0,1,0
+Wetland,Grassland,Water,Grassland,Grassland,Grassland,Grassland,0,0,1
+Wetland,Grassland,Shrub cover,Not sure,Not sure,Not sure,Not sure,0,0,1
+Wetland,Wetland,Wetland,Grassland,Grassland,Grassland,Wetland,0,1,0
+Tree cover,Tree cover,Tree cover,Not sure,Tree cover,Tree cover,Tree cover,1,1,1
+Water,Water,Water,Not sure,Water,Water,Water,1,1,1
+Grassland,Shrub cover,Tree cover,Not sure,Not sure,Not sure,Not sure,0,0,1
+Grassland,Wetland,Shrub cover,Grassland,Grassland,Grassland,Wetland,1,0,0
+Grassland,Wetland,Tree cover,Grassland,Grassland,Grassland,Wetland,1,0,0
+Grassland,Not sure,Tree cover,Grassland,Grassland,Grassland,Grassland,1,1,1
+Wetland,Grassland,Tree cover,Grassland,Wetland,Grassland,Wetland,0,1,0
+Cropland,Grassland,Cropland,Cropland,Grassland,Grassland,Cropland,0,1,0
+Grassland,Water,Wetland,Wetland,Grassland,Wetland,Wetland,0,0,1
+Wetland,Wetland,Water,Grassland,Wetland,Wetland,Wetland,1,1,1
+Grassland,Wetland,Shrub cover,Not sure,Grassland,Grassland,Wetland,1,0,0
+Shrub cover,Tree cover,Water,Not sure,Tree cover,Tree cover,Tree cover,0,0,1
+Wetland,Wetland,Wetland,Grassland,Grassland,Grassland,Wetland,0,1,0
+Water,Water,Water,Not sure,Water,Water,Water,1,1,1
+Cropland,Cropland,Cropland,Cropland,Grassland,Cropland,Cropland,1,1,1
+Water,Water,Water,Water,Wetland,Water,Water,1,1,1
+Wetland,Wetland,Wetland,Wetland,Water,Wetland,Wetland,1,1,1
+Wetland,Wetland,Wetland,Wetland,Grassland,Wetland,Wetland,1,1,1
+Bare land/sparse vegetation,Built up,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,1,1,1
+Built up,Shrub cover,Built up,Built up,Built up,Built up,Built up,1,1,1
+Cropland,Grassland,Cropland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Grassland,Cropland,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Shrub cover,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Shrub cover,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Shrub cover,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Tree cover,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Shrub cover,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Tree cover,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Tree cover,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Tree cover,Shrub cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Water,Wetland,Water,Water,Water,Water,Water,1,1,1
+Water,Tree cover,Water,Water,Water,Water,Water,1,1,1
+Water,Built up,Water,Water,Water,Water,Water,1,1,1
+Wetland,Water,Wetland,Wetland,Wetland,Wetland,Wetland,1,1,1
+Wetland,Wetland,Grassland,Grassland,Grassland,Grassland,Grassland,0,0,1
+Built up,Built up,Bare land/sparse vegetation,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Not sure,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Shrub cover,Built up,Built up,Built up,Built up,1,1,1
+Cropland,Cropland,Grassland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Cropland,Cropland,Grassland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Grassland,Grassland,Shrub cover,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Grassland,Shrub cover,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Grassland,Cropland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Grassland,Wetland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Tree cover,Tree cover,Grassland,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Wetland,Wetland,Shrub cover,Wetland,Wetland,Wetland,Wetland,1,1,1
+Wetland,Not sure,Wetland,Not sure,Not sure,Not sure,Not sure,0,0,1
+Wetland,Wetland,Shrub cover,Not sure,Grassland,Grassland,Wetland,0,1,0
+Grassland,Shrub cover,Not sure,Grassland,Grassland,Grassland,Grassland,1,1,1
+Bare land/sparse vegetation,Tree cover,Not sure,Bare land/sparse vegetation,Not sure,Not sure,Not sure,0,0,1
+Cropland,Grassland,Cropland,Shrub cover,Cropland,Cropland,Cropland,1,1,1
+Grassland,Not sure,Shrub cover,Grassland,Shrub cover,Shrub cover,Grassland,0,1,0
+Grassland,Grassland,Tree cover,Not sure,Grassland,Grassland,Grassland,1,1,1
+Grassland,Shrub cover,Shrub cover,Grassland,Grassland,Grassland,Grassland,1,1,1
+Wetland,Wetland,Wetland,Grassland,Grassland,Grassland,Wetland,0,1,0
+Grassland,Grassland,Water,Cropland,Cropland,Cropland,Cropland,0,0,1
+Grassland,Grassland,Cropland,Cropland,Cropland,Cropland,Cropland,0,0,1
+Grassland,Tree cover,Wetland,Not sure,Grassland,Grassland,Wetland,1,0,0
+Wetland,Water,Grassland,Not sure,Shrub cover,Shrub cover,Not sure,0,0,0
+Grassland,Tree cover,Wetland,Grassland,Grassland,Grassland,Wetland,1,0,0
+Wetland,Shrub cover,Wetland,Not sure,Not sure,Not sure,Not sure,0,0,1
+Wetland,Tree cover,Wetland,Not sure,Not sure,Not sure,Not sure,0,0,1
+Wetland,Wetland,Tree cover,Grassland,Wetland,Wetland,Wetland,1,1,1
+Grassland,Grassland,Shrub cover,Wetland,Tree cover,Tree cover,Shrub cover,0,0,0
+Grassland,Tree cover,Not sure,Wetland,Grassland,Grassland,Wetland,1,0,0
+Cropland,Cropland,Grassland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Built up,Built up,Built up,Bare land/sparse vegetation,Built up,Built up,Built up,1,1,1
+Bare land/sparse vegetation,Built up,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,1,1,1
+Grassland,Wetland,Grassland,Not sure,Grassland,Grassland,Wetland,1,0,0
+Tree cover,Tree cover,Not sure,Cropland,Tree cover,Tree cover,Cropland,1,0,0
+Grassland,Wetland,Wetland,Not sure,Grassland,Wetland,Wetland,0,0,1
+Bare land/sparse vegetation,Built up,Built up,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,1,1,1
+Grassland,Wetland,Wetland,Grassland,Grassland,Grassland,Wetland,1,0,0
+Grassland,Wetland,Wetland,Grassland,Grassland,Grassland,Wetland,1,0,0
+Grassland,Wetland,Wetland,Grassland,Grassland,Grassland,Wetland,1,0,0
+Grassland,Wetland,Tree cover,Grassland,Grassland,Grassland,Wetland,1,0,0
+Grassland,Wetland,Tree cover,Grassland,Grassland,Grassland,Wetland,1,0,0
+Grassland,Wetland,Tree cover,Not sure,Grassland,Grassland,Wetland,1,0,0
+Bare land/sparse vegetation,Built up,Grassland,Cropland,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,1,1,1
+Wetland,Wetland,Wetland,Grassland,Shrub cover,Wetland,Wetland,1,1,1
+Tree cover,Tree cover,Tree cover,Tree cover,Wetland,Tree cover,Tree cover,1,1,1
+Wetland,Wetland,Wetland,Wetland,Tree cover,Wetland,Wetland,1,1,1
+Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Tree cover,Not sure,Bare land/sparse vegetation,Not sure,1,0,0
+Grassland,Grassland,Grassland,Shrub cover,Shrub cover,Shrub cover,Shrub cover,0,0,1
+Tree cover,Tree cover,Tree cover,Not sure,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Not sure,Tree cover,Tree cover,Tree cover,1,1,1
+Built up,Not sure,Built up,Built up,Built up,Built up,Built up,1,1,1
+Grassland,Shrub cover,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Not sure,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Shrub cover,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Shrub cover,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Tree cover,Shrub cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Water,Tree cover,Water,Water,Water,Water,Water,1,1,1
+Water,Tree cover,Water,Water,Water,Water,Water,1,1,1
+Water,Tree cover,Water,Water,Water,Water,Water,1,1,1
+Water,Not sure,Water,Water,Water,Water,Water,1,1,1
+Water,Wetland,Water,Water,Water,Water,Water,1,1,1
+Grassland,Grassland,Shrub cover,Grassland,Grassland,Grassland,Grassland,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Grassland,Shrub cover,Tree cover,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Shrub cover,Tree cover,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Tree cover,Shrub cover,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Tree cover,Shrub cover,Grassland,Grassland,Grassland,Grassland,1,1,1
+Not sure,Tree cover,Shrub cover,Not sure,Not sure,Not sure,Not sure,1,1,1
+Shrub cover,Grassland,Wetland,Not sure,Not sure,Not sure,Not sure,0,0,1
+Shrub cover,Tree cover,Wetland,Shrub cover,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Tree cover,Grassland,Tree cover,Tree cover,Not sure,Tree cover,Not sure,1,0,0
+Tree cover,Tree cover,Wetland,Tree cover,Not sure,Tree cover,Not sure,1,0,0
+Grassland,Built up,Built up,Grassland,Not sure,Built up,Built up,0,0,1
+Wetland,Shrub cover,Shrub cover,Wetland,Grassland,Shrub cover,Wetland,0,1,0
+Bare land/sparse vegetation,Built up,Built up,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,1,1,1
+Bare land/sparse vegetation,Built up,Built up,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,1,1,1
+Grassland,Shrub cover,Shrub cover,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Wetland,Wetland,Grassland,Grassland,Grassland,Wetland,1,0,0
+Grassland,Tree cover,Tree cover,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Tree cover,Tree cover,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Tree cover,Tree cover,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Tree cover,Tree cover,Grassland,Grassland,Grassland,Grassland,1,1,1
+Wetland,Wetland,Shrub cover,Not sure,Grassland,Grassland,Wetland,0,1,0
+Bare land/sparse vegetation,Built up,Built up,Bare land/sparse vegetation,Built up,Built up,Built up,0,0,1
+Grassland,Tree cover,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Bare land/sparse vegetation,Built up,Built up,Bare land/sparse vegetation,Built up,Built up,Built up,0,0,1
+Shrub cover,Tree cover,Grassland,Not sure,Shrub cover,Shrub cover,Not sure,1,0,0
+Shrub cover,Tree cover,Cropland,Shrub cover,Cropland,Cropland,Cropland,0,0,1
+Water,Bare land/sparse vegetation,Water,Water,Water,Water,Water,1,1,1
+Grassland,Grassland,Shrub cover,Grassland,Grassland,Grassland,Grassland,1,1,1
+Wetland,Wetland,Tree cover,Not sure,Wetland,Wetland,Wetland,1,1,1
+Grassland,Shrub cover,Wetland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Wetland,Grassland,Wetland,Water,Wetland,Wetland,Wetland,1,1,1
+Water,Shrub cover,Tree cover,Water,Water,Water,mixed,1,0,0
+Bare land/sparse vegetation,Built up,Cropland,Bare land/sparse vegetation,Built up,Built up,Built up,0,0,1
+Grassland,Shrub cover,Wetland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Tree cover,Shrub cover,Tree cover,Grassland,Grassland,Grassland,Grassland,0,0,1
+Grassland,Tree cover,Grassland,Tree cover,Grassland,Grassland,Grassland,1,1,1
+Water,Water,Wetland,Wetland,Water,Water,Wetland,1,0,0
+Water,Wetland,Wetland,Water,Water,Water,mixed,1,0,0
+Shrub cover,Tree cover,Tree cover,Tree cover,Shrub cover,Tree cover,Tree cover,0,0,1
+Wetland,Grassland,Wetland,Not sure,Not sure,Not sure,Not sure,0,0,1
+Grassland,Cropland,Grassland,Tree cover,Grassland,Grassland,Grassland,1,1,1
+Shrub cover,Grassland,Grassland,Grassland,Shrub cover,Grassland,Grassland,0,0,1
+Grassland,Shrub cover,Grassland,Tree cover,Grassland,Grassland,Shrub cover,1,0,0
+Wetland,Wetland,Water,Grassland,Grassland,Grassland,Wetland,0,1,0
+Tree cover,Tree cover,Tree cover,Tree cover,Not sure,Tree cover,Tree cover,1,1,1
+Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,1,1,1
+Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,1,1,1
+Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,1,1,1
+Built up,Built up,Built up,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Built up,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Built up,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Built up,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Built up,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Built up,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Built up,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Built up,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Built up,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Built up,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Built up,Built up,Built up,Built up,Built up,1,1,1
+Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Wetland,Wetland,Wetland,Wetland,Wetland,Wetland,Wetland,1,1,1
+Wetland,Wetland,Wetland,Wetland,Wetland,Wetland,Wetland,1,1,1
+Wetland,Wetland,Wetland,Wetland,Wetland,Wetland,Wetland,1,1,1
+Bare land/sparse vegetation,Wetland,Bare land/sparse vegetation,Water,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,1,1,1
+Grassland,Grassland,Grassland,Cropland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Grassland,Grassland,Bare land/sparse vegetation,Grassland,Grassland,Grassland,1,1,1
+Grassland,Grassland,Grassland,Bare land/sparse vegetation,Grassland,Grassland,Grassland,1,1,1
+Grassland,Grassland,Grassland,Cropland,Grassland,Grassland,Grassland,1,1,1
+Shrub cover,Shrub cover,Shrub cover,Tree cover,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Shrub cover,Shrub cover,Shrub cover,Tree cover,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Shrub cover,Shrub cover,Shrub cover,Tree cover,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Shrub cover,Shrub cover,Shrub cover,Tree cover,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Shrub cover,Shrub cover,Shrub cover,Tree cover,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Shrub cover,Shrub cover,Shrub cover,Tree cover,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Shrub cover,Shrub cover,Shrub cover,Tree cover,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Bare land/sparse vegetation,Not sure,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,1,1,1
+Grassland,Bare land/sparse vegetation,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Not sure,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Not sure,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Not sure,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Not sure,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Shrub cover,Shrub cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,0,0,1
+Shrub cover,Grassland,Shrub cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Grassland,Grassland,Shrub cover,Grassland,Grassland,Grassland,Grassland,1,1,1
+Shrub cover,Shrub cover,Tree cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Shrub cover,Shrub cover,Tree cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Shrub cover,Shrub cover,Grassland,Shrub cover,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Shrub cover,Shrub cover,Tree cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Tree cover,Tree cover,Grassland,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Shrub cover,Bare land/sparse vegetation,Grassland,Shrub cover,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Shrub cover,Tree cover,Not sure,Shrub cover,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Shrub cover,Grassland,Shrub cover,Tree cover,Tree cover,Tree cover,Shrub cover,0,1,0
+Water,Not sure,Water,Shrub cover,Shrub cover,Shrub cover,Bare land/sparse vegetation,0,0,0
+Grassland,Shrub cover,Grassland,Grassland,Bare land/sparse vegetation,Grassland,Grassland,1,1,1
+Grassland,Not sure,Grassland,Shrub cover,Grassland,Grassland,Grassland,1,1,1
+Shrub cover,Grassland,Shrub cover,Tree cover,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Grassland,Wetland,Water,Grassland,Wetland,Wetland,Wetland,0,0,1
+Grassland,Not sure,Not sure,Bare land/sparse vegetation,Grassland,Not sure,Bare land/sparse vegetation,0,0,0
+Shrub cover,Grassland,Grassland,Tree cover,Shrub cover,Grassland,Shrub cover,0,1,0
+Wetland,Water,Water,Tree cover,Wetland,Water,Water,0,0,1
+Shrub cover,Tree cover,Shrub cover,Tree cover,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Shrub cover,Shrub cover,Tree cover,Tree cover,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Shrub cover,Shrub cover,Tree cover,Tree cover,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Shrub cover,Shrub cover,Tree cover,Tree cover,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Grassland,Shrub cover,Shrub cover,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Cropland,Cropland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Shrub cover,Tree cover,Tree cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Shrub cover,Shrub cover,Shrub cover,Not sure,Not sure,Not sure,Not sure,0,0,1
+Tree cover,Shrub cover,Shrub cover,Tree cover,Tree cover,Tree cover,Shrub cover,1,0,0
+Water,Water,Water,Wetland,Wetland,Wetland,Wetland,0,0,1
+Bare land/sparse vegetation,Grassland,Shrub cover,Grassland,Bare land/sparse vegetation,Grassland,Grassland,0,0,1
+Bare land/sparse vegetation,Bare land/sparse vegetation,Grassland,Bare land/sparse vegetation,Grassland,Grassland,Bare land/sparse vegetation,0,1,0
+Cropland,Bare land/sparse vegetation,Grassland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Cropland,Cropland,Shrub cover,Cropland,Cropland,Cropland,Cropland,1,1,1
+Grassland,Wetland,Bare land/sparse vegetation,Bare land/sparse vegetation,Grassland,Bare land/sparse vegetation,Bare land/sparse vegetation,0,0,1
+Tree cover,Shrub cover,Tree cover,Shrub cover,Tree cover,Tree cover,Shrub cover,1,0,0
+Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Grassland,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,1,1,1
+Shrub cover,Shrub cover,Shrub cover,Tree cover,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Shrub cover,Shrub cover,Shrub cover,Tree cover,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Shrub cover,Shrub cover,Shrub cover,Tree cover,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Shrub cover,Shrub cover,Shrub cover,Grassland,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Shrub cover,Shrub cover,Shrub cover,Grassland,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Grassland,Grassland,Grassland,Grassland,Shrub cover,Grassland,Grassland,1,1,1
+Grassland,Grassland,Grassland,Grassland,Bare land/sparse vegetation,Grassland,Grassland,1,1,1
+Grassland,Grassland,Grassland,Grassland,Cropland,Grassland,Grassland,1,1,1
+Shrub cover,Shrub cover,Shrub cover,Shrub cover,Tree cover,Shrub cover,Shrub cover,1,1,1
+Shrub cover,Shrub cover,Shrub cover,Shrub cover,Tree cover,Shrub cover,Shrub cover,1,1,1
+Shrub cover,Shrub cover,Shrub cover,Shrub cover,Tree cover,Shrub cover,Shrub cover,1,1,1
+Grassland,Grassland,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,0,0,1
+Grassland,Shrub cover,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Shrub cover,Grassland,Shrub cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Shrub cover,Tree cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Built up,Built up,Bare land/sparse vegetation,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Grassland,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Grassland,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Cropland,Built up,Built up,Built up,Built up,1,1,1
+Cropland,Cropland,Not sure,Cropland,Cropland,Cropland,Cropland,1,1,1
+Grassland,Grassland,Shrub cover,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Grassland,Tree cover,Grassland,Grassland,Grassland,Grassland,1,1,1
+Shrub cover,Shrub cover,Grassland,Shrub cover,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Shrub cover,Shrub cover,Grassland,Shrub cover,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Shrub cover,Shrub cover,Grassland,Shrub cover,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Shrub cover,Shrub cover,Bare land/sparse vegetation,Shrub cover,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Shrub cover,Shrub cover,Grassland,Shrub cover,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Shrub cover,Shrub cover,Tree cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Tree cover,Tree cover,Grassland,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Shrub cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Shrub cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Wetland,Wetland,Shrub cover,Wetland,Wetland,Wetland,Wetland,1,1,1
+Bare land/sparse vegetation,Not sure,Bare land/sparse vegetation,Grassland,Cropland,Cropland,Grassland,0,0,0
+Built up,Shrub cover,Grassland,Built up,Not sure,Not sure,Not sure,0,0,1
+Grassland,Tree cover,Shrub cover,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Shrub cover,Cropland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Wetland,Water,Grassland,Wetland,Wetland,Wetland,Wetland,1,1,1
+Grassland,Shrub cover,Grassland,Grassland,Bare land/sparse vegetation,Grassland,Grassland,1,1,1
+Shrub cover,Grassland,Shrub cover,Shrub cover,Tree cover,Shrub cover,Shrub cover,1,1,1
+Shrub cover,Grassland,Shrub cover,Tree cover,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Grassland,Grassland,Shrub cover,Grassland,Not sure,Grassland,Grassland,1,1,1
+Shrub cover,Shrub cover,Grassland,Tree cover,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Shrub cover,Shrub cover,Grassland,Tree cover,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Bare land/sparse vegetation,Bare land/sparse vegetation,Cropland,Bare land/sparse vegetation,Cropland,Cropland,Cropland,0,0,1
+Shrub cover,Shrub cover,Tree cover,Shrub cover,Tree cover,Tree cover,Shrub cover,0,1,0
+Shrub cover,Grassland,Shrub cover,Grassland,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Tree cover,Tree cover,Shrub cover,Tree cover,Shrub cover,Shrub cover,Shrub cover,0,0,1
+Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Shrub cover,Shrub cover,Shrub cover,Bare land/sparse vegetation,0,1,0
+Grassland,Grassland,Cropland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Cropland,Water,Bare land/sparse vegetation,Grassland,Grassland,Bare land/sparse vegetation,1,0,0
+Bare land/sparse vegetation,Built up,Grassland,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,1,1,1
+Grassland,Cropland,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Shrub cover,Grassland,Shrub cover,Tree cover,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Bare land/sparse vegetation,Grassland,Built up,Built up,Bare land/sparse vegetation,Built up,Built up,0,0,1
+Shrub cover,Shrub cover,Tree cover,Cropland,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Shrub cover,Tree cover,Shrub cover,Grassland,Not sure,Not sure,Grassland,0,0,0
+Bare land/sparse vegetation,Tree cover,Built up,Grassland,Bare land/sparse vegetation,Bare land/sparse vegetation,Built up,1,0,0
+Shrub cover,Cropland,Cropland,Shrub cover,Cropland,Cropland,Cropland,0,0,1
+Grassland,Not sure,Cropland,Cropland,Grassland,Cropland,Cropland,0,0,1
+Grassland,Wetland,Grassland,Grassland,Bare land/sparse vegetation,Grassland,Grassland,1,1,1
+Bare land/sparse vegetation,Built up,Bare land/sparse vegetation,Grassland,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,1,1,1
+Cropland,Cropland,Grassland,Grassland,Grassland,Grassland,Grassland,0,0,1
+Shrub cover,Tree cover,Built up,Tree cover,Tree cover,Tree cover,Tree cover,0,0,1
+Shrub cover,Tree cover,Shrub cover,Tree cover,Tree cover,Tree cover,Tree cover,0,0,1
+Grassland,Tree cover,Cropland,Shrub cover,Grassland,Grassland,Grassland,1,1,1
+Shrub cover,Grassland,Shrub cover,Tree cover,Tree cover,Tree cover,Shrub cover,0,1,0
+Shrub cover,Wetland,Shrub cover,Tree cover,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Shrub cover,Shrub cover,Grassland,Tree cover,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Shrub cover,Shrub cover,Shrub cover,Tree cover,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Shrub cover,Shrub cover,Shrub cover,Tree cover,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Shrub cover,Shrub cover,Shrub cover,Tree cover,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Shrub cover,Bare land/sparse vegetation,Bare land/sparse vegetation,1,1,1
+Built up,Built up,Built up,Built up,Grassland,Built up,Built up,1,1,1
+Grassland,Grassland,Grassland,Grassland,Bare land/sparse vegetation,Grassland,Grassland,1,1,1
+Tree cover,Tree cover,Tree cover,Tree cover,Shrub cover,Tree cover,Tree cover,1,1,1
+Bare land/sparse vegetation,Not sure,Bare land/sparse vegetation,Tree cover,Not sure,Not sure,Not sure,0,0,1
+Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Built up,Grassland,Bare land/sparse vegetation,Bare land/sparse vegetation,1,1,1
+Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Shrub cover,Shrub cover,Shrub cover,Bare land/sparse vegetation,0,1,0
+Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Grassland,Grassland,Grassland,Bare land/sparse vegetation,0,1,0
+Grassland,Shrub cover,Shrub cover,Grassland,Shrub cover,Shrub cover,Shrub cover,0,0,1
+Grassland,Shrub cover,Shrub cover,Grassland,Shrub cover,Shrub cover,Shrub cover,0,0,1
+Cropland,Grassland,Cropland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Cropland,Grassland,Cropland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Grassland,Not sure,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Cropland,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Grassland,Shrub cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,0,0,1
+Grassland,Cropland,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Shrub cover,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Tree cover,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Not sure,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Shrub cover,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Shrub cover,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Shrub cover,Grassland,Shrub cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Shrub cover,Grassland,Shrub cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Shrub cover,Grassland,Shrub cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Shrub cover,Grassland,Shrub cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Shrub cover,Grassland,Shrub cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Shrub cover,Grassland,Shrub cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Shrub cover,Grassland,Shrub cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Shrub cover,Grassland,Shrub cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Shrub cover,Grassland,Shrub cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Shrub cover,Grassland,Shrub cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Shrub cover,Grassland,Shrub cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Shrub cover,Grassland,Shrub cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Shrub cover,Grassland,Shrub cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Shrub cover,Grassland,Shrub cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Shrub cover,Grassland,Shrub cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Tree cover,Grassland,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Shrub cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Shrub cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Shrub cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Grassland,Grassland,Shrub cover,Grassland,Grassland,Grassland,Grassland,1,1,1
+Shrub cover,Shrub cover,Tree cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Shrub cover,Shrub cover,Grassland,Shrub cover,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Tree cover,Tree cover,Shrub cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+mixed,Shrub cover,Grassland,Not sure,Bare land/sparse vegetation,Bare land/sparse vegetation,Not sure,0,0,0
+Bare land/sparse vegetation,Shrub cover,Grassland,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,1,1,1
+Bare land/sparse vegetation,Shrub cover,Grassland,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,1,1,1
+Built up,Shrub cover,Cropland,Built up,Built up,Built up,Built up,1,1,1
+Grassland,Shrub cover,Not sure,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Not sure,Bare land/sparse vegetation,Grassland,Grassland,Grassland,Grassland,1,1,1
+Shrub cover,Bare land/sparse vegetation,Grassland,Shrub cover,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Shrub cover,Tree cover,Grassland,Shrub cover,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Built up,Shrub cover,Built up,Built up,Bare land/sparse vegetation,Built up,Built up,1,1,1
+Shrub cover,Grassland,Shrub cover,Tree cover,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Shrub cover,Not sure,Grassland,Shrub cover,Grassland,Grassland,Grassland,0,0,1
+Shrub cover,Shrub cover,Tree cover,Shrub cover,Grassland,Shrub cover,Shrub cover,1,1,1
+Shrub cover,Tree cover,Not sure,Tree cover,Shrub cover,Tree cover,Shrub cover,0,1,0
+Shrub cover,Shrub cover,Grassland,Tree cover,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Shrub cover,Grassland,Grassland,Not sure,Shrub cover,Grassland,Not sure,0,0,0
+Shrub cover,Grassland,Grassland,Tree cover,Shrub cover,Grassland,Shrub cover,0,1,0
+Shrub cover,Grassland,Shrub cover,Shrub cover,Grassland,Grassland,Shrub cover,0,1,0
+Bare land/sparse vegetation,Water,Water,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,1,1,1
+Grassland,Shrub cover,Shrub cover,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Grassland,Grassland,Shrub cover,Shrub cover,Shrub cover,Shrub cover,0,0,1
+Grassland,Shrub cover,Shrub cover,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Shrub cover,Shrub cover,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Shrub cover,Shrub cover,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Shrub cover,Shrub cover,Grassland,Grassland,Grassland,Grassland,1,1,1
+mixed,Shrub cover,Shrub cover,Tree cover,Tree cover,Tree cover,Shrub cover,0,0,0
+Shrub cover,Bare land/sparse vegetation,Bare land/sparse vegetation,Shrub cover,Shrub cover,Shrub cover,Bare land/sparse vegetation,1,0,0
+Shrub cover,Grassland,Grassland,Shrub cover,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Shrub cover,Grassland,Grassland,Shrub cover,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Shrub cover,Grassland,Grassland,Shrub cover,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Shrub cover,Grassland,Grassland,Shrub cover,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Shrub cover,Tree cover,Tree cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Tree cover,Shrub cover,Shrub cover,Tree cover,Tree cover,Tree cover,Shrub cover,1,0,0
+Built up,Shrub cover,Not sure,Built up,Built up,Built up,Built up,1,1,1
+Bare land/sparse vegetation,Grassland,Shrub cover,Bare land/sparse vegetation,Grassland,Grassland,Grassland,0,0,1
+Bare land/sparse vegetation,Bare land/sparse vegetation,Wetland,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,1,1,1
+Shrub cover,Grassland,Shrub cover,Bare land/sparse vegetation,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Shrub cover,Grassland,Tree cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Tree cover,Shrub cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Grassland,Shrub cover,Grassland,Shrub cover,Shrub cover,Shrub cover,Shrub cover,0,0,1
+Tree cover,Tree cover,Shrub cover,Tree cover,Shrub cover,Shrub cover,Shrub cover,0,0,1
+Shrub cover,Tree cover,Grassland,Shrub cover,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Shrub cover,Grassland,Bare land/sparse vegetation,Shrub cover,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Tree cover,Shrub cover,Grassland,Tree cover,Tree cover,Tree cover,Shrub cover,1,0,0
+Shrub cover,Grassland,Grassland,Tree cover,Shrub cover,Grassland,Shrub cover,0,1,0
+Grassland,Tree cover,Shrub cover,Tree cover,Shrub cover,Shrub cover,Shrub cover,0,0,1
+Built up,Grassland,Shrub cover,Built up,Built up,Built up,Built up,1,1,1
+Cropland,Grassland,Tree cover,Cropland,Cropland,Cropland,Cropland,1,1,1
+Grassland,Not sure,Wetland,Grassland,Grassland,Grassland,Wetland,1,0,0
+Water,Grassland,Shrub cover,Water,Water,Water,mixed,1,0,0
+Bare land/sparse vegetation,Shrub cover,Grassland,Bare land/sparse vegetation,Grassland,Grassland,Grassland,0,0,1
+Shrub cover,Grassland,Shrub cover,Tree cover,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Shrub cover,Grassland,Shrub cover,Grassland,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Bare land/sparse vegetation,Water,Bare land/sparse vegetation,Bare land/sparse vegetation,Water,Water,Water,0,0,1
+Shrub cover,Shrub cover,Grassland,Grassland,Shrub cover,Shrub cover,Grassland,1,0,0
+Shrub cover,Grassland,Not sure,Cropland,Cropland,Cropland,Cropland,0,0,1
+Shrub cover,Grassland,Grassland,Cropland,Cropland,Cropland,Cropland,0,0,1
+Grassland,Grassland,Tree cover,Grassland,Shrub cover,Grassland,Shrub cover,1,0,0
+Bare land/sparse vegetation,Built up,Built up,Grassland,Bare land/sparse vegetation,Built up,Built up,0,0,1
+Bare land/sparse vegetation,Cropland,Cropland,Built up,Bare land/sparse vegetation,Cropland,Cropland,0,0,1
+Bare land/sparse vegetation,Shrub cover,Shrub cover,Bare land/sparse vegetation,Grassland,Shrub cover,Grassland,0,0,0
+Grassland,Grassland,Shrub cover,Shrub cover,Grassland,Grassland,Shrub cover,1,0,0
+Bare land/sparse vegetation,Grassland,Bare land/sparse vegetation,Bare land/sparse vegetation,Grassland,Grassland,Bare land/sparse vegetation,0,1,0
+Grassland,Bare land/sparse vegetation,Not sure,Bare land/sparse vegetation,Grassland,Bare land/sparse vegetation,Bare land/sparse vegetation,0,0,1
+Shrub cover,Tree cover,Shrub cover,Tree cover,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Shrub cover,Tree cover,Shrub cover,Tree cover,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Shrub cover,Shrub cover,Tree cover,Tree cover,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Shrub cover,Grassland,Grassland,Shrub cover,Grassland,Grassland,Grassland,0,0,1
+Bare land/sparse vegetation,Built up,Built up,Built up,Bare land/sparse vegetation,Built up,Built up,0,0,1
+Bare land/sparse vegetation,Built up,Built up,Built up,Bare land/sparse vegetation,Built up,Built up,0,0,1
+Shrub cover,Grassland,Shrub cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Shrub cover,Grassland,Grassland,Shrub cover,Cropland,Grassland,Grassland,0,0,1
+Bare land/sparse vegetation,Grassland,Bare land/sparse vegetation,Wetland,Shrub cover,Shrub cover,Shrub cover,0,0,1
+Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,1,1,1
+Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,1,1,1
+Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,1,1,1
+Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,1,1,1
+Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,1,1,1
+Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,1,1,1
+Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,1,1,1
+Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,1,1,1
+Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,1,1,1
+Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,1,1,1
+Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,1,1,1
+Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,1,1,1
+Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,1,1,1
+Built up,Built up,Built up,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Built up,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Built up,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Built up,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Built up,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Built up,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Built up,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Built up,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Built up,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Built up,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Built up,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Built up,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Built up,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Built up,Built up,Built up,Built up,Built up,1,1,1
+Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Shrub cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Shrub cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Shrub cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Shrub cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Shrub cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Shrub cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Shrub cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Shrub cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Shrub cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Shrub cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Shrub cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Shrub cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Shrub cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Shrub cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Shrub cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Shrub cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Shrub cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Shrub cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Shrub cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Shrub cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Shrub cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Shrub cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Shrub cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Shrub cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Shrub cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Shrub cover,Tree cover,Shrub cover,Shrub cover,Tree cover,Tree cover,Shrub cover,0,1,0
+Grassland,Grassland,Grassland,Water,Water,Water,mixed,0,0,0
+Shrub cover,Shrub cover,Shrub cover,Cropland,Cropland,Cropland,Cropland,0,0,1
+Shrub cover,Shrub cover,Shrub cover,Grassland,Grassland,Grassland,Grassland,0,0,1
+Grassland,Tree cover,Shrub cover,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Shrub cover,Shrub cover,Grassland,Tree cover,Shrub cover,Shrub cover,0,0,1
+Cropland,Grassland,Cropland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Cropland,Grassland,Cropland,Cropland,Grassland,Grassland,Cropland,0,1,0
+Built up,Built up,Built up,Bare land/sparse vegetation,Built up,Built up,Built up,1,1,1
+Cropland,Grassland,Grassland,Cropland,Grassland,Grassland,Grassland,0,0,1
+Grassland,Grassland,Grassland,Bare land/sparse vegetation,Grassland,Grassland,Grassland,1,1,1
+Grassland,Grassland,Grassland,Cropland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Grassland,Grassland,Cropland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Grassland,Grassland,Cropland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Grassland,Grassland,Cropland,Grassland,Grassland,Grassland,1,1,1
+Shrub cover,Shrub cover,Shrub cover,Cropland,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Shrub cover,Shrub cover,Shrub cover,Tree cover,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Shrub cover,Grassland,Grassland,Tree cover,Grassland,Grassland,Grassland,0,0,1
+Cropland,Grassland,Cropland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Grassland,Bare land/sparse vegetation,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Tree cover,Cropland,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Wetland,Grassland,Wetland,Wetland,Wetland,Wetland,Wetland,1,1,1
+Bare land/sparse vegetation,Bare land/sparse vegetation,Water,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,1,1,1
+Cropland,Cropland,Grassland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Grassland,Grassland,Shrub cover,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Grassland,Cropland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Grassland,Cropland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Grassland,Shrub cover,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Grassland,Cropland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Shrub cover,Grassland,Shrub cover,Grassland,Grassland,Grassland,Grassland,0,0,1
+Tree cover,Tree cover,Grassland,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Shrub cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Shrub cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Bare land/sparse vegetation,Not sure,Wetland,Water,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,1,1,1
+Grassland,Grassland,Tree cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,0,0,1
+Shrub cover,Tree cover,Shrub cover,Grassland,Grassland,Grassland,Grassland,0,0,1
+Shrub cover,Cropland,Grassland,Shrub cover,Grassland,Grassland,Grassland,0,0,1
+Shrub cover,Shrub cover,Grassland,Shrub cover,Not sure,Shrub cover,Shrub cover,1,1,1
+Grassland,Cropland,Cropland,Not sure,Grassland,Cropland,Cropland,0,0,1
+Shrub cover,Tree cover,Tree cover,Shrub cover,Grassland,Tree cover,Shrub cover,0,1,0
+Shrub cover,Tree cover,Tree cover,Not sure,Shrub cover,Tree cover,Tree cover,0,0,1
+Shrub cover,Tree cover,Shrub cover,Tree cover,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Shrub cover,Tree cover,Shrub cover,Tree cover,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Cropland,Grassland,Grassland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Shrub cover,Shrub cover,Shrub cover,Tree cover,Tree cover,Tree cover,Shrub cover,0,1,0
+Shrub cover,Shrub cover,Shrub cover,Grassland,Grassland,Grassland,Grassland,0,0,1
+Tree cover,Shrub cover,Shrub cover,Tree cover,Tree cover,Tree cover,Shrub cover,1,0,0
+Tree cover,Tree cover,Tree cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,0,0,1
+Grassland,Grassland,Grassland,Cropland,Grassland,Grassland,Grassland,1,1,1
+Tree cover,Grassland,Shrub cover,Shrub cover,Grassland,Grassland,Shrub cover,0,0,0
+Shrub cover,Shrub cover,Shrub cover,Grassland,Grassland,Grassland,Grassland,0,0,1
+Cropland,Grassland,Shrub cover,Cropland,Cropland,Cropland,Cropland,1,1,1
+Grassland,Bare land/sparse vegetation,Shrub cover,Grassland,Grassland,Grassland,Grassland,1,1,1
+Shrub cover,Tree cover,Grassland,Tree cover,Shrub cover,Tree cover,Shrub cover,0,1,0
+Shrub cover,Tree cover,Shrub cover,Tree cover,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Shrub cover,Tree cover,Shrub cover,Shrub cover,Tree cover,Tree cover,Shrub cover,0,1,0
+Grassland,Grassland,Shrub cover,Grassland,Shrub cover,Shrub cover,Shrub cover,0,0,1
+Shrub cover,Tree cover,Grassland,Tree cover,Shrub cover,Tree cover,Shrub cover,0,1,0
+Cropland,Grassland,Cropland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Grassland,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,1,1,1
+Bare land/sparse vegetation,Grassland,Grassland,Bare land/sparse vegetation,Grassland,Grassland,Grassland,0,0,1
+Cropland,Cropland,Cropland,Grassland,Cropland,Cropland,Cropland,1,1,1
+Grassland,Grassland,Grassland,Cropland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Grassland,Grassland,Cropland,Grassland,Grassland,Grassland,1,1,1
+Shrub cover,Shrub cover,Shrub cover,Tree cover,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Shrub cover,Shrub cover,Shrub cover,Tree cover,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Shrub cover,Shrub cover,Shrub cover,Tree cover,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Shrub cover,Shrub cover,Shrub cover,Tree cover,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Shrub cover,Shrub cover,Shrub cover,Tree cover,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Cropland,Cropland,Cropland,Cropland,Grassland,Cropland,Cropland,1,1,1
+Cropland,Cropland,Cropland,Cropland,Grassland,Cropland,Cropland,1,1,1
+Cropland,Cropland,Cropland,Cropland,Grassland,Cropland,Cropland,1,1,1
+Cropland,Cropland,Cropland,Cropland,Grassland,Cropland,Cropland,1,1,1
+Cropland,Cropland,Cropland,Cropland,Grassland,Cropland,Cropland,1,1,1
+Cropland,Cropland,Cropland,Cropland,Grassland,Cropland,Cropland,1,1,1
+Grassland,Grassland,Grassland,Grassland,Shrub cover,Grassland,Grassland,1,1,1
+Grassland,Grassland,Grassland,Grassland,Cropland,Grassland,Grassland,1,1,1
+Shrub cover,Shrub cover,Shrub cover,Shrub cover,Grassland,Shrub cover,Shrub cover,1,1,1
+Shrub cover,Shrub cover,Shrub cover,Shrub cover,Grassland,Shrub cover,Shrub cover,1,1,1
+Tree cover,Tree cover,Tree cover,Tree cover,Shrub cover,Tree cover,Tree cover,1,1,1
+Bare land/sparse vegetation,Grassland,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,1,1,1
+Bare land/sparse vegetation,Water,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,1,1,1
+Bare land/sparse vegetation,Water,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,1,1,1
+Cropland,Grassland,Cropland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Cropland,Not sure,Cropland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Grassland,Shrub cover,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Cropland,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Tree cover,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Cropland,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Shrub cover,Grassland,Shrub cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Shrub cover,Grassland,Shrub cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Shrub cover,Grassland,Shrub cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Shrub cover,Tree cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Bare land/sparse vegetation,Bare land/sparse vegetation,Not sure,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,1,1,1
+Bare land/sparse vegetation,Bare land/sparse vegetation,Water,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,1,1,1
+Bare land/sparse vegetation,Bare land/sparse vegetation,Grassland,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,1,1,1
+Cropland,Cropland,Grassland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Cropland,Cropland,Not sure,Cropland,Cropland,Cropland,Cropland,1,1,1
+Cropland,Cropland,Bare land/sparse vegetation,Cropland,Cropland,Cropland,Cropland,1,1,1
+Cropland,Cropland,Grassland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Cropland,Cropland,Grassland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Cropland,Cropland,Grassland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Grassland,Grassland,Bare land/sparse vegetation,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Grassland,Cropland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Grassland,Shrub cover,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Grassland,Tree cover,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Grassland,Cropland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Grassland,Shrub cover,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Grassland,Shrub cover,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Grassland,Bare land/sparse vegetation,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Grassland,Cropland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Grassland,Cropland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Shrub cover,Shrub cover,Grassland,Shrub cover,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Shrub cover,Shrub cover,Grassland,Shrub cover,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Shrub cover,Shrub cover,Grassland,Shrub cover,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Shrub cover,Shrub cover,Grassland,Shrub cover,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Shrub cover,Shrub cover,Grassland,Shrub cover,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Shrub cover,Shrub cover,Grassland,Shrub cover,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Shrub cover,Shrub cover,Grassland,Shrub cover,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Shrub cover,Shrub cover,Grassland,Shrub cover,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Tree cover,Tree cover,Grassland,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Shrub cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Water,Water,Bare land/sparse vegetation,Water,Water,Water,Water,1,1,1
+Bare land/sparse vegetation,Shrub cover,Bare land/sparse vegetation,Grassland,Grassland,Grassland,Grassland,0,0,1
+Cropland,Tree cover,Shrub cover,Cropland,Cropland,Cropland,Cropland,1,1,1
+Grassland,Built up,Cropland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Cropland,Shrub cover,Grassland,Grassland,Grassland,Grassland,1,1,1
+Shrub cover,Grassland,Tree cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Tree cover,Shrub cover,Grassland,Tree cover,Tree cover,Tree cover,Shrub cover,1,0,0
+Grassland,Grassland,Cropland,Cropland,Not sure,Cropland,Cropland,0,0,1
+Grassland,Shrub cover,Grassland,Grassland,Cropland,Grassland,Grassland,1,1,1
+Shrub cover,Cropland,Shrub cover,Shrub cover,Not sure,Shrub cover,Grassland,1,0,0
+Cropland,Shrub cover,Cropland,Grassland,Cropland,Cropland,Grassland,1,0,0
+Grassland,Cropland,Shrub cover,Grassland,Shrub cover,Shrub cover,Grassland,0,1,0
+Grassland,Bare land/sparse vegetation,Grassland,Shrub cover,Grassland,Grassland,Grassland,1,1,1
+Bare land/sparse vegetation,Not sure,Bare land/sparse vegetation,Grassland,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,1,1,1
+Grassland,Grassland,Shrub cover,Grassland,Bare land/sparse vegetation,Grassland,Grassland,1,1,1
+Shrub cover,Shrub cover,Grassland,Tree cover,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Grassland,Cropland,Grassland,Cropland,Grassland,Grassland,Cropland,1,0,0
+Shrub cover,Tree cover,Shrub cover,Shrub cover,Tree cover,Tree cover,Shrub cover,0,1,0
+Cropland,Grassland,Grassland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Grassland,Cropland,Cropland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Shrub cover,Shrub cover,Grassland,Grassland,Grassland,Grassland,1,1,1
+Shrub cover,Grassland,Grassland,Shrub cover,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Tree cover,Tree cover,Tree cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,0,0,1
+Grassland,Grassland,Grassland,Cropland,Cropland,Cropland,Cropland,0,0,1
+Shrub cover,Grassland,Cropland,Tree cover,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Tree cover,Shrub cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Wetland,Tree cover,Grassland,Grassland,Grassland,Grassland,Grassland,0,0,1
+Tree cover,Grassland,Shrub cover,Grassland,Shrub cover,Shrub cover,Shrub cover,0,0,1
+Shrub cover,Grassland,Shrub cover,Tree cover,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Shrub cover,Grassland,Shrub cover,Tree cover,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Bare land/sparse vegetation,Cropland,Built up,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,1,1,1
+Bare land/sparse vegetation,Bare land/sparse vegetation,Cropland,Built up,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,1,1,1
+Tree cover,Grassland,Grassland,Tree cover,Cropland,Grassland,Grassland,0,0,1
+Tree cover,Shrub cover,Grassland,Tree cover,Tree cover,Tree cover,Shrub cover,1,0,0
+Tree cover,Grassland,Shrub cover,Tree cover,Tree cover,Tree cover,Shrub cover,1,0,0
+Grassland,Grassland,Built up,Grassland,Not sure,Grassland,Grassland,1,1,1
+Grassland,Grassland,Wetland,Grassland,Wetland,Wetland,Wetland,0,0,1
+Wetland,Wetland,Grassland,Wetland,Grassland,Grassland,Wetland,0,1,0
+Tree cover,Tree cover,Cropland,Cropland,Tree cover,Tree cover,Cropland,1,0,0
+Grassland,Wetland,Wetland,Grassland,Grassland,Grassland,Wetland,1,0,0
+Grassland,Wetland,Wetland,Grassland,Grassland,Grassland,Wetland,1,0,0
+Shrub cover,Shrub cover,Shrub cover,Tree cover,Tree cover,Tree cover,Shrub cover,0,1,0
+Bare land/sparse vegetation,Built up,Grassland,Built up,Bare land/sparse vegetation,Built up,Built up,0,0,1
+Grassland,Tree cover,Grassland,Cropland,Cropland,Cropland,Cropland,0,0,1
+Grassland,Tree cover,Grassland,Cropland,Grassland,Grassland,Grassland,1,1,1
+Shrub cover,Tree cover,Shrub cover,Tree cover,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Built up,Built up,Built up,Grassland,Built up,Built up,Built up,1,1,1
+mixed,Built up,Built up,Grassland,Built up,Built up,Built up,0,0,1
+Shrub cover,Shrub cover,Shrub cover,Tree cover,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Built up,Built up,Built up,Built up,Not sure,Built up,Built up,1,1,1
+Grassland,Grassland,Grassland,Grassland,Cropland,Grassland,Grassland,1,1,1
+Shrub cover,Shrub cover,Shrub cover,Shrub cover,Grassland,Shrub cover,Shrub cover,1,1,1
+Shrub cover,Shrub cover,Shrub cover,Shrub cover,Grassland,Shrub cover,Shrub cover,1,1,1
+Tree cover,Tree cover,Tree cover,Tree cover,Shrub cover,Tree cover,Tree cover,1,1,1
+Water,Water,Grassland,Water,Water,Water,Water,1,1,1
+mixed,Wetland,Not sure,Grassland,Shrub cover,Shrub cover,Wetland,0,0,0
+Bare land/sparse vegetation,Shrub cover,Bare land/sparse vegetation,Bare land/sparse vegetation,Not sure,Bare land/sparse vegetation,Not sure,1,0,0
+Water,Water,Bare land/sparse vegetation,Bare land/sparse vegetation,Water,Water,Water,1,1,1
+Shrub cover,Shrub cover,Shrub cover,Tree cover,Tree cover,Tree cover,Shrub cover,0,1,0
+Shrub cover,Shrub cover,Shrub cover,Tree cover,Tree cover,Tree cover,Shrub cover,0,1,0
+Shrub cover,Tree cover,Shrub cover,Tree cover,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Grassland,Wetland,Wetland,Grassland,Wetland,Wetland,Wetland,0,0,1
+Grassland,Built up,Built up,Grassland,Built up,Built up,Built up,0,0,1
+Bare land/sparse vegetation,Built up,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,1,1,1
+Bare land/sparse vegetation,Cropland,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,1,1,1
+Bare land/sparse vegetation,Built up,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,1,1,1
+Bare land/sparse vegetation,Shrub cover,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,1,1,1
+Built up,Grassland,Built up,Built up,Built up,Built up,Built up,1,1,1
+Built up,Not sure,Built up,Built up,Built up,Built up,Built up,1,1,1
+Cropland,Grassland,Cropland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Cropland,Grassland,Cropland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Cropland,Shrub cover,Cropland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Cropland,Not sure,Cropland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Grassland,Shrub cover,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Tree cover,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Tree cover,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Shrub cover,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Bare land/sparse vegetation,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Shrub cover,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Shrub cover,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Not sure,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Tree cover,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Shrub cover,Grassland,Shrub cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Shrub cover,Tree cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Shrub cover,Grassland,Shrub cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Shrub cover,Grassland,Shrub cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Shrub cover,Grassland,Shrub cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Shrub cover,Grassland,Shrub cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Tree cover,Shrub cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Shrub cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Water,Not sure,Water,Water,Water,Water,Water,1,1,1
+Grassland,Grassland,Cropland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Grassland,Shrub cover,Grassland,Grassland,Grassland,Grassland,1,1,1
+Shrub cover,Shrub cover,Grassland,Shrub cover,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Cropland,Bare land/sparse vegetation,Built up,Cropland,Cropland,Cropland,Cropland,1,1,1
+Grassland,Tree cover,Shrub cover,Grassland,Grassland,Grassland,Grassland,1,1,1
+Shrub cover,Grassland,Tree cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Shrub cover,Tree cover,Grassland,Shrub cover,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Tree cover,Shrub cover,Grassland,Tree cover,Tree cover,Tree cover,Shrub cover,1,0,0
+Tree cover,Grassland,Shrub cover,Tree cover,Tree cover,Tree cover,Shrub cover,1,0,0
+Water,Tree cover,Wetland,Water,Water,Water,mixed,1,0,0
+Cropland,Shrub cover,Grassland,Grassland,Cropland,Grassland,Grassland,0,0,1
+Shrub cover,Grassland,Shrub cover,Tree cover,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Grassland,Grassland,Built up,Bare land/sparse vegetation,Grassland,Grassland,Bare land/sparse vegetation,1,0,0
+Grassland,Shrub cover,Grassland,Not sure,Shrub cover,Shrub cover,Not sure,0,0,0
+Grassland,Water,Water,Grassland,Not sure,Water,Water,0,0,1
+Bare land/sparse vegetation,Built up,Bare land/sparse vegetation,Built up,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,1,1,1
+mixed,Shrub cover,Grassland,Grassland,Shrub cover,Shrub cover,Grassland,0,0,0
+Bare land/sparse vegetation,Grassland,Grassland,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,1,1,1
+Grassland,Shrub cover,Shrub cover,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Shrub cover,Shrub cover,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Built up,Built up,Grassland,Grassland,Grassland,Built up,1,0,0
+Grassland,Shrub cover,Shrub cover,Grassland,Grassland,Grassland,Grassland,1,1,1
+Shrub cover,Grassland,Grassland,Shrub cover,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Shrub cover,Grassland,Grassland,Shrub cover,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Tree cover,Shrub cover,Shrub cover,Tree cover,Tree cover,Tree cover,Shrub cover,1,0,0
+Tree cover,Shrub cover,Shrub cover,Tree cover,Tree cover,Tree cover,Shrub cover,1,0,0
+Tree cover,Built up,Built up,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Bare land/sparse vegetation,Built up,Grassland,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,1,1,1
+Shrub cover,Grassland,Grassland,Shrub cover,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Tree cover,Tree cover,Shrub cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Bare land/sparse vegetation,Built up,Bare land/sparse vegetation,Grassland,Shrub cover,Shrub cover,Bare land/sparse vegetation,0,1,0
+Cropland,Grassland,Cropland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Shrub cover,Grassland,Tree cover,Cropland,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Bare land/sparse vegetation,Cropland,Cropland,Bare land/sparse vegetation,Cropland,Cropland,Cropland,0,0,1
+Grassland,Built up,Built up,Bare land/sparse vegetation,Built up,Built up,Built up,0,0,1
+Grassland,Tree cover,Tree cover,Built up,Built up,Built up,Built up,0,0,1
+Shrub cover,Shrub cover,Grassland,Tree cover,Tree cover,Tree cover,Shrub cover,0,1,0
+Shrub cover,Shrub cover,Tree cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Bare land/sparse vegetation,Bare land/sparse vegetation,Grassland,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,1,1,1
+Grassland,Grassland,Shrub cover,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Cropland,Shrub cover,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Tree cover,Shrub cover,Cropland,Cropland,Cropland,Cropland,0,0,1
+Grassland,Tree cover,Shrub cover,Grassland,Grassland,Grassland,Grassland,1,1,1
+Shrub cover,Grassland,Grassland,Tree cover,Shrub cover,Grassland,Shrub cover,0,1,0
+Tree cover,Shrub cover,Shrub cover,Tree cover,Tree cover,Tree cover,Shrub cover,1,0,0
+Grassland,Shrub cover,Tree cover,Grassland,Grassland,Grassland,Grassland,1,1,1
+Shrub cover,Grassland,Shrub cover,Tree cover,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Bare land/sparse vegetation,Grassland,Grassland,Cropland,Bare land/sparse vegetation,Grassland,Grassland,0,0,1
+Shrub cover,Grassland,Grassland,Shrub cover,Tree cover,Grassland,Shrub cover,0,1,0
+Shrub cover,Grassland,Grassland,Shrub cover,Tree cover,Grassland,Shrub cover,0,1,0
+Shrub cover,Tree cover,Shrub cover,Shrub cover,Tree cover,Tree cover,Shrub cover,0,1,0
+Tree cover,Not sure,Built up,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Grassland,Shrub cover,Shrub cover,Wetland,Grassland,Shrub cover,Wetland,0,0,0
+Cropland,Grassland,Built up,Grassland,Cropland,Grassland,Grassland,0,0,1
+Grassland,Bare land/sparse vegetation,Built up,Water,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,0,0,1
+Grassland,Grassland,Shrub cover,Tree cover,Shrub cover,Shrub cover,Shrub cover,0,0,1
+Grassland,Shrub cover,Grassland,Tree cover,Grassland,Grassland,Shrub cover,1,0,0
+Bare land/sparse vegetation,Grassland,Shrub cover,Grassland,Bare land/sparse vegetation,Grassland,Grassland,0,0,1
+Built up,Built up,Shrub cover,Built up,Tree cover,Built up,Built up,1,1,1
+Grassland,Shrub cover,Grassland,Shrub cover,Grassland,Grassland,Grassland,1,1,1
+Grassland,Grassland,Shrub cover,Shrub cover,Grassland,Grassland,Shrub cover,1,0,0
+Bare land/sparse vegetation,Grassland,Bare land/sparse vegetation,Bare land/sparse vegetation,Grassland,Grassland,Bare land/sparse vegetation,0,1,0
+Shrub cover,Shrub cover,Grassland,Grassland,Shrub cover,Shrub cover,Grassland,1,0,0
+Bare land/sparse vegetation,Grassland,Bare land/sparse vegetation,Bare land/sparse vegetation,Grassland,Grassland,Bare land/sparse vegetation,0,1,0
+Grassland,Shrub cover,Grassland,Grassland,Shrub cover,Shrub cover,Grassland,0,1,0
+Bare land/sparse vegetation,Built up,Shrub cover,Built up,Built up,Built up,Built up,0,0,1
+Grassland,Grassland,Bare land/sparse vegetation,Bare land/sparse vegetation,Grassland,Grassland,Bare land/sparse vegetation,1,0,0
+Grassland,Built up,Built up,Built up,Grassland,Built up,Built up,0,0,1
+Shrub cover,Grassland,Grassland,Grassland,Shrub cover,Grassland,Grassland,0,0,1
+Grassland,Shrub cover,Grassland,Grassland,Bare land/sparse vegetation,Grassland,Grassland,1,1,1
+Shrub cover,Tree cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Water,Bare land/sparse vegetation,Shrub cover,Not sure,Water,Water,mixed,1,0,0
+mixed,Tree cover,Grassland,Shrub cover,Grassland,Grassland,Grassland,0,0,1
+Cropland,Cropland,Cropland,Cropland,Not sure,Cropland,Cropland,1,1,1
+Cropland,Cropland,Not sure,Cropland,Cropland,Cropland,Cropland,1,1,1
+Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,1,1,1
+Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,1,1,1
+Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,1,1,1
+Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,1,1,1
+Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,1,1,1
+Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,1,1,1
+Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,1,1,1
+Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,1,1,1
+Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,1,1,1
+Built up,Built up,Built up,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Built up,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Built up,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Built up,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Built up,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Built up,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Built up,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Built up,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Built up,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Built up,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Built up,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Built up,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Built up,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Built up,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Built up,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Built up,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Built up,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Built up,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Built up,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Built up,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Built up,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Built up,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Built up,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Built up,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Built up,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Built up,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Built up,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Built up,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Built up,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Built up,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Built up,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Built up,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Built up,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Built up,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Built up,Built up,Built up,Built up,Built up,1,1,1
+Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Shrub cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Shrub cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Shrub cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Shrub cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Shrub cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Shrub cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Shrub cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Shrub cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Shrub cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Shrub cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Shrub cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Shrub cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Shrub cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Shrub cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Shrub cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Shrub cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Wetland,Wetland,Wetland,Wetland,Wetland,Wetland,Wetland,1,1,1
+Grassland,Cropland,Cropland,Shrub cover,Grassland,Cropland,Cropland,0,0,1
+Cropland,Cropland,Grassland,Cropland,Grassland,Grassland,Cropland,0,1,0
+Cropland,Grassland,Cropland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Cropland,Grassland,Grassland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Built up,Built up,Built up,Grassland,Built up,Built up,Built up,1,1,1
+Built up,Built up,Built up,Grassland,Built up,Built up,Built up,1,1,1
+Grassland,Grassland,Grassland,Cropland,Grassland,Grassland,Grassland,1,1,1
+Water,Water,Water,Not sure,Water,Water,Water,1,1,1
+Cropland,Grassland,Cropland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Cropland,Grassland,Cropland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Grassland,Shrub cover,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Not sure,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Water,Not sure,Water,Water,Water,Water,Water,1,1,1
+Water,Not sure,Water,Water,Water,Water,Water,1,1,1
+Wetland,Water,Wetland,Wetland,Wetland,Wetland,Wetland,1,1,1
+Built up,Built up,Cropland,Built up,Built up,Built up,Built up,1,1,1
+Cropland,Cropland,Grassland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Cropland,Cropland,Grassland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Cropland,Cropland,Grassland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Cropland,Cropland,Not sure,Cropland,Cropland,Cropland,Cropland,1,1,1
+Grassland,Grassland,Shrub cover,Grassland,Grassland,Grassland,Grassland,1,1,1
+Wetland,Wetland,Water,Wetland,Wetland,Wetland,Wetland,1,1,1
+Grassland,Tree cover,Not sure,Grassland,Grassland,Grassland,Grassland,1,1,1
+Wetland,Tree cover,Water,Water,Grassland,Water,Wetland,0,1,0
+Cropland,Grassland,Grassland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Grassland,Cropland,Cropland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Tree cover,Tree cover,Grassland,Grassland,Grassland,Grassland,1,1,1
+Shrub cover,Grassland,Grassland,Shrub cover,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Grassland,Grassland,Grassland,Cropland,Grassland,Grassland,Grassland,1,1,1
+Cropland,Tree cover,Tree cover,Grassland,Cropland,Tree cover,Grassland,0,0,0
+Grassland,Cropland,Shrub cover,Grassland,Cropland,Cropland,Grassland,0,1,0
+Shrub cover,Grassland,Cropland,Bare land/sparse vegetation,Grassland,Grassland,Grassland,0,0,1
+Cropland,Wetland,Water,Cropland,Cropland,Cropland,Cropland,1,1,1
+Grassland,Grassland,Grassland,Shrub cover,Grassland,Grassland,Grassland,1,1,1
+Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Built up,Bare land/sparse vegetation,Bare land/sparse vegetation,1,1,1
+Built up,Built up,Built up,Built up,Bare land/sparse vegetation,Built up,Built up,1,1,1
+Tree cover,Cropland,Cropland,Cropland,Tree cover,Cropland,Cropland,0,0,1
+Cropland,Grassland,Cropland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Cropland,Grassland,Cropland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Cropland,Not sure,Cropland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Cropland,Grassland,Cropland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Cropland,Shrub cover,Cropland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Grassland,Shrub cover,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Shrub cover,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Cropland,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Shrub cover,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Bare land/sparse vegetation,Bare land/sparse vegetation,Built up,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,1,1,1
+Bare land/sparse vegetation,Bare land/sparse vegetation,Built up,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,1,1,1
+Built up,Built up,Grassland,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Shrub cover,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Shrub cover,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Grassland,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Tree cover,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Tree cover,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Shrub cover,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Grassland,Built up,Built up,Built up,Built up,1,1,1
+Cropland,Cropland,Grassland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Cropland,Cropland,Grassland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Cropland,Cropland,Shrub cover,Cropland,Cropland,Cropland,Cropland,1,1,1
+Cropland,Cropland,Grassland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Cropland,Cropland,Grassland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Cropland,Cropland,Grassland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Cropland,Cropland,Grassland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Cropland,Cropland,Grassland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Grassland,Grassland,Shrub cover,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Grassland,Cropland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Grassland,Shrub cover,Grassland,Grassland,Grassland,Grassland,1,1,1
+Tree cover,Tree cover,Cropland,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Wetland,Wetland,Water,Wetland,Wetland,Wetland,Wetland,1,1,1
+Bare land/sparse vegetation,Not sure,Grassland,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,1,1,1
+Built up,Built up,Not sure,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,0,0,1
+Cropland,Tree cover,Shrub cover,Cropland,Cropland,Cropland,Cropland,1,1,1
+Cropland,Shrub cover,Grassland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Cropland,Tree cover,Grassland,Grassland,Cropland,Grassland,Grassland,0,0,1
+Grassland,Not sure,Grassland,Grassland,Cropland,Grassland,Grassland,1,1,1
+Grassland,Cropland,Grassland,Shrub cover,Grassland,Grassland,Grassland,1,1,1
+Built up,Built up,Cropland,Built up,Grassland,Built up,Built up,1,1,1
+Cropland,Cropland,Tree cover,Cropland,Grassland,Cropland,Cropland,1,1,1
+Cropland,Cropland,Cropland,Tree cover,Tree cover,Tree cover,Tree cover,0,0,1
+Grassland,Grassland,Grassland,Shrub cover,Shrub cover,Shrub cover,Shrub cover,0,0,1
+Cropland,Cropland,Cropland,Grassland,Cropland,Cropland,Cropland,1,1,1
+Wetland,Wetland,Wetland,Grassland,Wetland,Wetland,Wetland,1,1,1
+Bare land/sparse vegetation,Built up,Built up,Bare land/sparse vegetation,Built up,Built up,Built up,0,0,1
+Grassland,Shrub cover,Grassland,Cropland,Grassland,Grassland,Grassland,1,1,1
+Bare land/sparse vegetation,Bare land/sparse vegetation,Built up,Shrub cover,Grassland,Grassland,Bare land/sparse vegetation,0,1,0
+Cropland,Tree cover,Grassland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Cropland,Grassland,Cropland,Cropland,Grassland,Grassland,Cropland,0,1,0
+Grassland,Grassland,Cropland,Wetland,Grassland,Grassland,Grassland,1,1,1
+Shrub cover,Tree cover,Cropland,Cropland,Tree cover,Tree cover,Cropland,0,0,0
+Grassland,Shrub cover,Built up,Not sure,Grassland,Grassland,Grassland,1,1,1
+Tree cover,Grassland,Cropland,Tree cover,Tree cover,Tree cover,Shrub cover,1,0,0
+Grassland,Tree cover,Cropland,Tree cover,Grassland,Tree cover,Grassland,0,1,0
+Tree cover,Tree cover,Cropland,Cropland,Not sure,Cropland,Cropland,0,0,1
+Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Not sure,Built up,Bare land/sparse vegetation,Bare land/sparse vegetation,1,1,1
+Grassland,Grassland,Cropland,Cropland,Cropland,Cropland,Cropland,0,0,1
+Built up,Built up,Built up,Grassland,Built up,Built up,Built up,1,1,1
+Built up,Built up,Built up,Not sure,Built up,Built up,Built up,1,1,1
+Built up,Built up,Built up,Built up,Bare land/sparse vegetation,Built up,Built up,1,1,1
+Tree cover,Tree cover,Tree cover,Tree cover,Grassland,Tree cover,Tree cover,1,1,1
+Built up,Built up,Tree cover,Built up,Built up,Built up,Built up,1,1,1
+Shrub cover,Grassland,Shrub cover,Tree cover,Tree cover,Tree cover,Shrub cover,0,1,0
+Tree cover,Shrub cover,Cropland,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Grassland,Not sure,Grassland,Shrub cover,Grassland,Grassland,Grassland,1,1,1
+Grassland,Grassland,Not sure,Grassland,Wetland,Grassland,Wetland,1,0,0
+Shrub cover,Shrub cover,Grassland,Tree cover,Shrub cover,Shrub cover,Shrub cover,1,1,1
+mixed,Cropland,Cropland,Built up,Bare land/sparse vegetation,Cropland,Cropland,0,0,1
+Bare land/sparse vegetation,Not sure,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,1,1,1
+Bare land/sparse vegetation,Built up,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,1,1,1
+Bare land/sparse vegetation,Grassland,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,1,1,1
+Built up,Shrub cover,Built up,Built up,Built up,Built up,Built up,1,1,1
+Built up,Tree cover,Built up,Built up,Built up,Built up,Built up,1,1,1
+Built up,Shrub cover,Built up,Built up,Built up,Built up,Built up,1,1,1
+Built up,Not sure,Built up,Built up,Built up,Built up,Built up,1,1,1
+Built up,Shrub cover,Built up,Built up,Built up,Built up,Built up,1,1,1
+Built up,Grassland,Built up,Built up,Built up,Built up,Built up,1,1,1
+Built up,Bare land/sparse vegetation,Built up,Built up,Built up,Built up,Built up,1,1,1
+Cropland,Grassland,Cropland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Cropland,Tree cover,Cropland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Cropland,Grassland,Cropland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Cropland,Tree cover,Cropland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Cropland,Not sure,Cropland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Grassland,Tree cover,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Grassland,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,0,0,1
+Grassland,Tree cover,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Tree cover,Shrub cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Shrub cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Wetland,Tree cover,Wetland,Wetland,Wetland,Wetland,Wetland,1,1,1
+Grassland,Grassland,Tree cover,Grassland,Grassland,Grassland,Grassland,1,1,1
+Bare land/sparse vegetation,Not sure,Built up,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,1,1,1
+Built up,Bare land/sparse vegetation,Not sure,Built up,Built up,Built up,Built up,1,1,1
+Built up,Grassland,Bare land/sparse vegetation,Built up,Built up,Built up,Built up,1,1,1
+Built up,Not sure,Tree cover,Built up,Built up,Built up,Built up,1,1,1
+Built up,Tree cover,Bare land/sparse vegetation,Built up,Built up,Built up,Built up,1,1,1
+Grassland,Tree cover,Shrub cover,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Shrub cover,Not sure,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Shrub cover,Bare land/sparse vegetation,Grassland,Grassland,Grassland,Grassland,1,1,1
+Bare land/sparse vegetation,Built up,Built up,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,1,1,1
+Bare land/sparse vegetation,Built up,Built up,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,1,1,1
+Built up,Shrub cover,Shrub cover,Built up,Built up,Built up,Built up,1,1,1
+Cropland,Tree cover,Tree cover,Cropland,Cropland,Cropland,Cropland,1,1,1
+Grassland,Tree cover,Tree cover,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Built up,Built up,Grassland,Grassland,Grassland,Built up,1,0,0
+Grassland,Built up,Built up,Grassland,Grassland,Grassland,Built up,1,0,0
+Grassland,Built up,Built up,Grassland,Grassland,Grassland,Built up,1,0,0
+Grassland,Cropland,Cropland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Tree cover,Built up,Built up,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Grassland,Grassland,Tree cover,Tree cover,Tree cover,Shrub cover,1,0,0
+Built up,Built up,Grassland,Built up,Built up,Built up,Built up,1,1,1
+Cropland,Grassland,Cropland,Not sure,Built up,Built up,mixed,0,0,0
+Bare land/sparse vegetation,Built up,Built up,Built up,Bare land/sparse vegetation,Built up,Built up,0,0,1
+Grassland,Shrub cover,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Shrub cover,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Built up,Built up,Grassland,Built up,Built up,Built up,0,0,1
+Grassland,Shrub cover,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Bare land/sparse vegetation,Built up,Built up,Built up,Bare land/sparse vegetation,Built up,Built up,0,0,1
+Grassland,Grassland,Cropland,Cropland,Grassland,Grassland,Cropland,1,0,0
+Built up,Grassland,Grassland,Built up,Built up,Built up,Built up,1,1,1
+Grassland,Shrub cover,Water,Grassland,Grassland,Grassland,Wetland,1,0,0
+Grassland,Tree cover,Shrub cover,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Shrub cover,Grassland,Grassland,Cropland,Grassland,Grassland,1,1,1
+Shrub cover,Tree cover,Not sure,Shrub cover,Tree cover,Tree cover,Shrub cover,0,1,0
+Shrub cover,Grassland,Grassland,Tree cover,Shrub cover,Grassland,Shrub cover,0,1,0
+Grassland,Cropland,Tree cover,Tree cover,Grassland,Tree cover,Tree cover,0,0,1
+Built up,Cropland,Grassland,Built up,Grassland,Grassland,Cropland,0,0,0
+Tree cover,Built up,Built up,Tree cover,Not sure,Built up,Built up,0,0,1
+Built up,Built up,Tree cover,Tree cover,Built up,Built up,Built up,1,1,1
+Shrub cover,Shrub cover,Grassland,Grassland,Shrub cover,Shrub cover,Grassland,1,0,0
+Cropland,Built up,Shrub cover,Grassland,Cropland,Cropland,Grassland,1,0,0
+mixed,Shrub cover,Shrub cover,Grassland,Not sure,Shrub cover,Grassland,0,0,0
+Grassland,Built up,Bare land/sparse vegetation,Grassland,Grassland,Grassland,Bare land/sparse vegetation,1,0,0
+Bare land/sparse vegetation,Grassland,Bare land/sparse vegetation,Cropland,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,1,1,1
+Cropland,Tree cover,Grassland,Cropland,Grassland,Grassland,Grassland,0,0,1
+Wetland,Tree cover,Shrub cover,Wetland,Wetland,Wetland,Wetland,1,1,1
+mixed,Shrub cover,Cropland,Not sure,Built up,Built up,mixed,0,1,0
+mixed,Bare land/sparse vegetation,Built up,Built up,Grassland,Built up,Built up,0,0,1
+Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,1,1,1
+Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,1,1,1
+Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,1,1,1
+Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,1,1,1
+Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,1,1,1
+Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,1,1,1
+Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,1,1,1
+Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,1,1,1
+Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,1,1,1
+Built up,Built up,Built up,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Built up,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Built up,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Built up,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Built up,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Built up,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Built up,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Built up,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Built up,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Built up,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Built up,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Built up,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Built up,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Built up,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Built up,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Built up,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Built up,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Built up,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Built up,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Built up,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Built up,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Built up,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Built up,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Built up,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Built up,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Built up,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Built up,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Built up,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Built up,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Built up,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Built up,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Built up,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Built up,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Built up,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Built up,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Built up,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Built up,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Built up,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Built up,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Built up,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Built up,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Built up,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Built up,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Built up,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Built up,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Built up,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Built up,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Built up,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Built up,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Built up,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Built up,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Built up,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Built up,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Built up,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Built up,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Built up,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Built up,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Built up,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Built up,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Built up,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Built up,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Built up,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Built up,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Built up,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Built up,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Built up,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Built up,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Built up,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Built up,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Built up,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Built up,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Built up,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Built up,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Built up,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Built up,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Built up,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Built up,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Built up,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Built up,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Built up,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Built up,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Built up,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Built up,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Built up,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Built up,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Built up,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Built up,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Built up,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Built up,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Built up,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Built up,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Built up,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Built up,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Built up,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Built up,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Built up,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Built up,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Built up,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Built up,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Built up,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Built up,Built up,Built up,Built up,Built up,1,1,1
+Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Wetland,Wetland,Wetland,Wetland,Wetland,Wetland,0,0,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Cropland,Cropland,Cropland,Water,Cropland,Cropland,Cropland,1,1,1
+Grassland,Grassland,Grassland,Cropland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Grassland,Grassland,Cropland,Grassland,Grassland,Grassland,1,1,1
+Water,Water,Water,Not sure,Water,Water,Water,1,1,1
+Water,Water,Water,Not sure,Water,Water,Water,1,1,1
+Water,Water,Water,Not sure,Water,Water,Water,1,1,1
+Water,Water,Water,Not sure,Water,Water,Water,1,1,1
+Cropland,Grassland,Cropland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Grassland,Grassland,Cropland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Wetland,Wetland,Grassland,Wetland,Wetland,Wetland,Wetland,1,1,1
+Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Water,Wetland,Bare land/sparse vegetation,Bare land/sparse vegetation,1,1,1
+Cropland,Wetland,Tree cover,Cropland,Cropland,Cropland,Cropland,1,1,1
+Grassland,Shrub cover,Wetland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Cropland,Cropland,Cropland,Cropland,Grassland,Cropland,Cropland,1,1,1
+Cropland,Cropland,Cropland,Cropland,Grassland,Cropland,Cropland,1,1,1
+Cropland,Cropland,Grassland,Grassland,Grassland,Grassland,Grassland,0,0,1
+Cropland,Grassland,Cropland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Cropland,Tree cover,Cropland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Grassland,Shrub cover,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Shrub cover,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Tree cover,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Shrub cover,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Water,Wetland,Water,Water,Water,Water,Water,1,1,1
+Cropland,Cropland,Shrub cover,Cropland,Cropland,Cropland,Cropland,1,1,1
+Grassland,Grassland,Shrub cover,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Grassland,Cropland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Wetland,Wetland,Bare land/sparse vegetation,Wetland,Wetland,Wetland,Wetland,1,1,1
+Wetland,Wetland,Water,Wetland,Wetland,Wetland,Wetland,1,1,1
+Bare land/sparse vegetation,Cropland,Not sure,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,1,1,1
+Water,Cropland,Cropland,Water,Water,Water,mixed,1,0,0
+Grassland,Grassland,Grassland,Cropland,Cropland,Cropland,Cropland,0,0,1
+Cropland,Cropland,Shrub cover,Grassland,Grassland,Grassland,Grassland,0,0,1
+Built up,Tree cover,Built up,Built up,Built up,Built up,Built up,1,1,1
+Grassland,Tree cover,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Water,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Tree cover,Built up,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Cropland,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Water,Bare land/sparse vegetation,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Grassland,Water,Water,Water,Water,1,1,1
+Wetland,Wetland,Cropland,Wetland,Wetland,Wetland,Wetland,1,1,1
+Wetland,Wetland,Grassland,Wetland,Wetland,Wetland,Wetland,1,1,1
+Wetland,Cropland,Tree cover,Wetland,Wetland,Wetland,Wetland,1,1,1
+Cropland,Grassland,Grassland,Cropland,Grassland,Grassland,Grassland,0,0,1
+Grassland,Shrub cover,Grassland,Shrub cover,Grassland,Grassland,Grassland,1,1,1
+Water,Water,Water,Water,Not sure,Water,Water,1,1,1
+Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,1,1,1
+Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,1,1,1
+Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,1,1,1
+Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,1,1,1
+Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,1,1,1
+Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,1,1,1
+Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,1,1,1
+Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,1,1,1
+Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,1,1,1
+Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,1,1,1
+Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,1,1,1
+Built up,Built up,Built up,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Built up,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Built up,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Built up,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Built up,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Built up,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Built up,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Built up,Built up,Built up,Built up,Built up,1,1,1
+Built up,Built up,Built up,Built up,Built up,Built up,Built up,1,1,1
+Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,Cropland,1,1,1
+Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Wetland,Wetland,Wetland,Wetland,Wetland,Wetland,Wetland,1,1,1
+Wetland,Wetland,Wetland,Wetland,Wetland,Wetland,Wetland,1,1,1
+Wetland,Grassland,Wetland,Grassland,Grassland,Grassland,Grassland,0,0,1
+Wetland,Wetland,Wetland,Grassland,Grassland,Grassland,Wetland,0,1,0
+Grassland,Grassland,Grassland,Wetland,Grassland,Grassland,Grassland,1,1,1
+Water,Water,Water,Wetland,Water,Water,Water,1,1,1
+Water,Water,Water,Wetland,Water,Water,Water,1,1,1
+Grassland,Wetland,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Water,Not sure,Water,Wetland,Wetland,Wetland,Wetland,0,0,1
+Water,Wetland,Grassland,Water,Water,Water,mixed,1,0,0
+Grassland,Grassland,Tree cover,Tree cover,Shrub cover,Tree cover,Shrub cover,0,0,0
+Wetland,Wetland,Wetland,Grassland,Shrub cover,Wetland,Wetland,1,1,1
+Shrub cover,Grassland,Grassland,Shrub cover,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Tree cover,Shrub cover,Shrub cover,Tree cover,Tree cover,Tree cover,Shrub cover,1,0,0
+Wetland,Wetland,Wetland,Grassland,Grassland,Grassland,Wetland,0,1,0
+Wetland,Wetland,Wetland,Grassland,Grassland,Grassland,Wetland,0,1,0
+Wetland,Wetland,Wetland,Grassland,Grassland,Grassland,Wetland,0,1,0
+Grassland,Wetland,Tree cover,Wetland,Grassland,Wetland,Wetland,0,0,1
+Grassland,Grassland,Shrub cover,Shrub cover,Grassland,Grassland,Shrub cover,1,0,0
+Shrub cover,Tree cover,Shrub cover,Wetland,Tree cover,Tree cover,Shrub cover,0,1,0
+Grassland,Grassland,Wetland,Shrub cover,Grassland,Grassland,Grassland,1,1,1
+Tree cover,Shrub cover,Shrub cover,Tree cover,Tree cover,Tree cover,Shrub cover,1,0,0
+Grassland,Wetland,Shrub cover,Grassland,Grassland,Grassland,Wetland,1,0,0
+Wetland,Wetland,Wetland,Wetland,Grassland,Wetland,Wetland,1,1,1
+Wetland,Wetland,Wetland,Wetland,Grassland,Wetland,Wetland,1,1,1
+Wetland,Wetland,Wetland,Wetland,Grassland,Wetland,Wetland,1,1,1
+Wetland,Wetland,Wetland,Wetland,Grassland,Wetland,Wetland,1,1,1
+Wetland,Wetland,Wetland,Wetland,Grassland,Wetland,Wetland,1,1,1
+Wetland,Wetland,Wetland,Wetland,Grassland,Wetland,Wetland,1,1,1
+Grassland,Wetland,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Wetland,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Wetland,Grassland,Wetland,Wetland,Wetland,Wetland,Wetland,1,1,1
+Wetland,Wetland,Grassland,Wetland,Wetland,Wetland,Wetland,1,1,1
+Grassland,Shrub cover,Wetland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Wetland,Shrub cover,Tree cover,Wetland,Wetland,Wetland,Wetland,1,1,1
+Wetland,Bare land/sparse vegetation,Water,Wetland,Wetland,Wetland,Wetland,1,1,1
+Wetland,Wetland,Wetland,Not sure,Shrub cover,Wetland,Wetland,1,1,1
+Grassland,Shrub cover,Shrub cover,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Shrub cover,Shrub cover,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Tree cover,Tree cover,Grassland,Grassland,Grassland,Grassland,1,1,1
+Wetland,Wetland,Wetland,Shrub cover,Shrub cover,Shrub cover,Wetland,0,1,0
+Tree cover,Shrub cover,Tree cover,Wetland,Grassland,Grassland,Wetland,0,0,0
+Tree cover,Wetland,Shrub cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Grassland,Wetland,Grassland,Grassland,Shrub cover,Grassland,Grassland,1,1,1
+Shrub cover,Grassland,Shrub cover,Grassland,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Grassland,Tree cover,Shrub cover,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Tree cover,Wetland,Grassland,Grassland,Grassland,Wetland,1,0,0
+Grassland,Tree cover,Wetland,Grassland,Grassland,Grassland,Wetland,1,0,0
+Grassland,Tree cover,Wetland,Wetland,Grassland,Wetland,Wetland,0,0,1
+Grassland,Tree cover,Shrub cover,Wetland,Grassland,Grassland,Wetland,1,0,0
+Shrub cover,Shrub cover,Shrub cover,Tree cover,Grassland,Shrub cover,Shrub cover,1,1,1
+Shrub cover,Shrub cover,Shrub cover,Tree cover,Grassland,Shrub cover,Shrub cover,1,1,1
+Grassland,Grassland,Wetland,Shrub cover,Shrub cover,Shrub cover,Shrub cover,0,0,1
+Grassland,Grassland,Wetland,Grassland,Wetland,Wetland,Wetland,0,0,1
+Shrub cover,Shrub cover,Wetland,Shrub cover,Wetland,Wetland,Wetland,0,0,1
+Grassland,Grassland,Wetland,Wetland,Grassland,Grassland,Wetland,1,0,0
+Grassland,Wetland,Wetland,Grassland,Grassland,Grassland,Wetland,1,0,0
+Grassland,Wetland,Wetland,Grassland,Grassland,Grassland,Wetland,1,0,0
+Grassland,Wetland,Wetland,Grassland,Grassland,Grassland,Wetland,1,0,0
+Grassland,Wetland,Wetland,Grassland,Grassland,Grassland,Wetland,1,0,0
+Shrub cover,Wetland,Tree cover,Wetland,Shrub cover,Wetland,Wetland,0,0,1
+Grassland,Grassland,Grassland,Wetland,Shrub cover,Grassland,Shrub cover,1,0,0
+Shrub cover,Shrub cover,Shrub cover,Wetland,Tree cover,Shrub cover,Shrub cover,1,1,1
+Shrub cover,Shrub cover,Wetland,Grassland,Shrub cover,Shrub cover,Wetland,1,0,0
+Grassland,Grassland,Shrub cover,Wetland,Grassland,Grassland,Wetland,1,0,0
+Shrub cover,Shrub cover,Shrub cover,Shrub cover,Grassland,Shrub cover,Shrub cover,1,1,1
+Wetland,Shrub cover,Wetland,Shrub cover,Shrub cover,Shrub cover,Shrub cover,0,0,1
+Grassland,Shrub cover,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Shrub cover,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Shrub cover,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Shrub cover,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Shrub cover,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Shrub cover,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Shrub cover,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Not sure,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Wetland,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Shrub cover,Shrub cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,0,0,1
+Tree cover,Shrub cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Wetland,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Wetland,Shrub cover,Wetland,Wetland,Wetland,Wetland,Wetland,1,1,1
+Tree cover,Tree cover,Shrub cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Grassland,Shrub cover,Wetland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Wetland,Tree cover,Grassland,Grassland,Grassland,Wetland,1,0,0
+Grassland,Wetland,Shrub cover,Grassland,Grassland,Grassland,Wetland,1,0,0
+Grassland,Not sure,Cropland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Shrub cover,Wetland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Tree cover,Wetland,Grassland,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Shrub cover,Tree cover,Shrub cover,Tree cover,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Grassland,Shrub cover,Shrub cover,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Shrub cover,Shrub cover,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Shrub cover,Shrub cover,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Shrub cover,Shrub cover,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Shrub cover,Shrub cover,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Grassland,Shrub cover,Grassland,Grassland,Grassland,Grassland,1,1,1
+Shrub cover,Shrub cover,Tree cover,Shrub cover,Grassland,Shrub cover,Shrub cover,1,1,1
+Grassland,Shrub cover,Not sure,Grassland,Wetland,Wetland,Wetland,0,0,1
+Tree cover,Wetland,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Shrub cover,Tree cover,Wetland,Tree cover,Shrub cover,Tree cover,Shrub cover,0,1,0
+Grassland,Tree cover,Wetland,Shrub cover,Grassland,Grassland,Wetland,1,0,0
+Grassland,Shrub cover,Water,Grassland,Grassland,Grassland,Wetland,1,0,0
+Shrub cover,Shrub cover,Wetland,Tree cover,Tree cover,Tree cover,Shrub cover,0,1,0
+Grassland,Wetland,Shrub cover,Wetland,Grassland,Wetland,Wetland,0,0,1
+Grassland,Shrub cover,Tree cover,Wetland,Shrub cover,Shrub cover,Shrub cover,0,0,1
+Grassland,Shrub cover,Shrub cover,Tree cover,Grassland,Shrub cover,Shrub cover,0,0,1
+Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,Grassland,1,1,1
+Shrub cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Shrub cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,Shrub cover,1,1,1
+Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,Tree cover,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Wetland,Wetland,Wetland,Wetland,Wetland,Wetland,Wetland,1,1,1
+Wetland,Wetland,Wetland,Wetland,Wetland,Wetland,Wetland,1,1,1
+Wetland,Wetland,Wetland,Wetland,Wetland,Wetland,Wetland,1,1,1
+Wetland,Wetland,Wetland,Wetland,Wetland,Wetland,Wetland,1,1,1
+Bare land/sparse vegetation,Water,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,1,1,1
+Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,Bare land/sparse vegetation,1,1,1
+Built up,Built up,Built up,Built up,Built up,Built up,Built up,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1
+Water,Water,Water,Water,Water,Water,Water,1,1,1

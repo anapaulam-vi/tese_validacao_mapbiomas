@@ -1,0 +1,4 @@
+earthengine-api
+openpyxl  # só para o .xlsx do 04_resumo_colecoes.py
+pandas
+numpy

@@ -1,0 +1,43 @@
+﻿colecao,fonte,estatistica,estimativa,ep,ic_inf,ic_sup
+c11,amostragem,brasil_l1,92.2304,0.0705,92.1444,92.4112
+c11,amostragem,brasil_l2,87.814,0.0877,87.7002,88.04
+c11,amostragem,Amazônia_l1,96.8205,0.0824,96.7193,97.0146
+c11,amostragem,Amazônia_l2,95.6357,0.0911,95.5116,95.8555
+c11,amostragem,Caatinga_l1,85.7681,0.2567,85.3159,86.3302
+c11,amostragem,Caatinga_l2,79.3755,0.3235,78.8135,80.0091
+c11,amostragem,Cerrado_l1,86.7014,0.1991,86.3167,87.0999
+c11,amostragem,Cerrado_l2,77.7037,0.2406,77.3133,78.2341
+c11,amostragem,Mata Atlântica_l1,91.818,0.1789,91.5266,92.2153
+c11,amostragem,Mata Atlântica_l2,85.1773,0.2276,84.7673,85.6398
+c11,amostragem,Pampa_l1,89.937,0.4024,89.1018,90.7289
+c11,amostragem,Pampa_l2,88.7328,0.4444,87.907,89.5975
+c11,amostragem,Pantanal_l1,82.4952,0.7699,80.9892,84.0634
+c11,amostragem,Pantanal_l2,73.5371,0.8953,71.738,75.2735
+c11,conjunta,brasil_l1,92.2304,0.2153,90.8713,91.7271
+c11,conjunta,brasil_l2,87.814,0.2961,85.4221,86.571
+c11,conjunta,Amazônia_l1,96.8205,0.1001,96.3431,96.721
+c11,conjunta,Amazônia_l2,95.6357,0.1217,94.9113,95.3958
+c11,conjunta,Caatinga_l1,85.7681,0.3921,83.7127,85.2503
+c11,conjunta,Caatinga_l2,79.3755,0.7566,74.1645,77.0899
+c11,conjunta,Cerrado_l1,86.7014,0.6193,83.4634,85.826
+c11,conjunta,Cerrado_l2,77.7037,0.7565,72.5901,75.4578
+c11,conjunta,Mata Atlântica_l1,91.818,0.4402,89.7329,91.3846
+c11,conjunta,Mata Atlântica_l2,85.1773,0.5482,81.9242,84.0802
+c11,conjunta,Pampa_l1,89.937,0.9785,86.8932,90.2905
+c11,conjunta,Pampa_l2,88.7328,2.2419,80.0439,88.6495
+c11,conjunta,Pantanal_l1,82.4952,1.443,78.8708,84.4471
+c11,conjunta,Pantanal_l2,73.5371,1.5077,68.0583,74.3532
+c11,interpretes,brasil_l1,92.2304,0.2028,90.834,91.6463
+c11,interpretes,brasil_l2,87.814,0.2864,85.3705,86.4662
+c11,interpretes,Amazônia_l1,96.8205,0.0534,96.371,96.5787
+c11,interpretes,Amazônia_l2,95.6357,0.0816,94.9414,95.2389
+c11,interpretes,Caatinga_l1,85.7681,0.288,83.9246,85.0409
+c11,interpretes,Caatinga_l2,79.3755,0.6901,74.275,76.9377
+c11,interpretes,Cerrado_l1,86.7014,0.5869,83.51,85.7936
+c11,interpretes,Cerrado_l2,77.7037,0.7385,72.5851,75.4621
+c11,interpretes,Mata Atlântica_l1,91.818,0.3879,89.7042,91.1947
+c11,interpretes,Mata Atlântica_l2,85.1773,0.4919,81.8912,83.8302
+c11,interpretes,Pampa_l1,89.937,0.8268,87.3969,90.0198
+c11,interpretes,Pampa_l2,88.7328,2.1213,79.971,88.3381
+c11,interpretes,Pantanal_l1,82.4952,1.1988,79.2326,83.4849
+c11,interpretes,Pantanal_l2,73.5371,1.2099,68.9264,73.4371

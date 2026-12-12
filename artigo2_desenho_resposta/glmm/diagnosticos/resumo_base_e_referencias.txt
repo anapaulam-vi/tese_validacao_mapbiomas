@@ -1,0 +1,11 @@
+Linhas na base original: 2000
+Pontos unicos na base original: 2000
+Linhas longas esperadas (4 por registro): 8000
+Linhas longas geradas: 8000
+Pontos com exatamente quatro fontes: 2000
+Pontos com alguma fonte ausente: 0
+Linhas na analise principal: 7956
+Pontos na analise principal: 1989
+Interpretes na analise principal: 5
+Referencias: fonte = Landsat ; bioma = Amazônia ; classe = Tree cover
+Nota: a analise principal exclui true_class igual a mixed ou Not sure; previsoes dessas categorias em outras classes validas sao erros.

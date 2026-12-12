@@ -1,0 +1,194 @@
+Generalized linear mixed model fit by maximum likelihood (Laplace Approximation) [
+glmerMod]
+ Family: binomial  ( logit )
+Formula: acerto ~ fonte * bioma + true_class * bioma + fonte * true_class +  
+    (1 | fid) + (1 | interprete_uid)
+   Data: dados_long
+Control: glmerControl(optimizer = "bobyqa", optCtrl = list(maxfun = 2e+05))
+
+      AIC       BIC    logLik -2*log(L)  df.resid 
+   7396.6    7990.1   -3613.3    7226.6      7871 
+
+Scaled residuals: 
+    Min      1Q  Median      3Q     Max 
+-6.3343  0.1232  0.2907  0.5062  3.2111 
+
+Random effects:
+ Groups         Name        Variance Std.Dev.
+ fid            (Intercept) 0.55137  0.7425  
+ interprete_uid (Intercept) 0.06823  0.2612  
+Number of obs: 7956, groups:  fid, 1989; interprete_uid, 5
+
+Fixed effects:
+                                                           Estimate Std. Error
+(Intercept)                                                2.646537   0.262436
+fonteSentinel                                              0.131746   0.282909
+fonteGE                                                   -0.536220   0.272351
+fonteGE_Info                                               1.250368   0.346162
+biomaCaatinga                                             -2.137908   0.388638
+biomaCerrado                                              -1.920180   0.304368
+biomaMata Atlântica                                       -2.035364   0.398345
+biomaPampa                                                -1.316813   0.957011
+biomaPantanal                                             -2.041453   0.458135
+true_classBare land/sparse vegetation                     -2.907848   0.412910
+true_classBuilt up                                        -0.324674   0.542853
+true_classCropland                                        -0.834039   0.453718
+true_classGrassland                                       -2.556903   0.271397
+true_classShrub cover                                     -4.087131   0.552916
+true_classWater                                            0.035490   0.338030
+true_classWetland                                         -2.320163   0.342684
+fonteSentinel:biomaCaatinga                               -0.003003   0.274262
+fonteGE:biomaCaatinga                                      1.111608   0.283318
+fonteGE_Info:biomaCaatinga                                 0.079060   0.311619
+fonteSentinel:biomaCerrado                                -0.114254   0.251068
+fonteGE:biomaCerrado                                       0.990728   0.260732
+fonteGE_Info:biomaCerrado                                 -0.274537   0.287131
+fonteSentinel:biomaMata Atlântica                         -0.066980   0.281312
+fonteGE:biomaMata Atlântica                                1.223851   0.304925
+fonteGE_Info:biomaMata Atlântica                           0.566451   0.341085
+fonteSentinel:biomaPampa                                  -0.026041   0.443652
+fonteGE:biomaPampa                                         0.722743   0.463810
+fonteGE_Info:biomaPampa                                    0.152736   0.530411
+fonteSentinel:biomaPantanal                                0.155589   0.331873
+fonteGE:biomaPantanal                                      1.129424   0.339382
+fonteGE_Info:biomaPantanal                                 0.059714   0.362246
+biomaCaatinga:true_classBare land/sparse vegetation        1.891147   0.507870
+biomaCerrado:true_classBare land/sparse vegetation         2.032477   0.457731
+biomaMata Atlântica:true_classBare land/sparse vegetation  2.266975   0.552884
+biomaPampa:true_classBare land/sparse vegetation           3.692223   1.134755
+biomaCaatinga:true_classBuilt up                           1.272837   0.664547
+biomaCerrado:true_classBuilt up                            2.766465   0.670572
+biomaMata Atlântica:true_classBuilt up                     1.940257   0.606399
+biomaPampa:true_classBuilt up                              2.611385   1.463357
+biomaCaatinga:true_classCropland                           0.665340   0.688185
+biomaCerrado:true_classCropland                            1.808885   0.491642
+biomaMata Atlântica:true_classCropland                     1.080684   0.547561
+biomaPampa:true_classCropland                              0.073450   1.053032
+biomaCaatinga:true_classGrassland                          1.882248   0.408604
+biomaCerrado:true_classGrassland                           1.849352   0.321698
+biomaMata Atlântica:true_classGrassland                    1.688728   0.422846
+biomaPampa:true_classGrassland                             1.620527   0.997845
+biomaPantanal:true_classGrassland                          1.360219   0.468076
+biomaCaatinga:true_classShrub cover                        3.693010   0.612926
+biomaCerrado:true_classShrub cover                         3.523303   0.571051
+biomaMata Atlântica:true_classShrub cover                  1.589612   0.790727
+biomaPantanal:true_classShrub cover                        2.828464   0.714822
+biomaCaatinga:true_classWater                              1.211603   0.616366
+biomaCerrado:true_classWater                               1.324458   0.496804
+biomaMata Atlântica:true_classWater                        1.991911   0.586317
+biomaPampa:true_classWater                                 1.191266   1.004456
+biomaPantanal:true_classWater                             -0.268499   0.730124
+biomaCaatinga:true_classWetland                            2.116561   0.849214
+biomaCerrado:true_classWetland                             2.154099   0.736928
+biomaMata Atlântica:true_classWetland                      2.274781   0.643750
+biomaPampa:true_classWetland                               2.618315   1.074457
+biomaPantanal:true_classWetland                            2.600339   0.530392
+fonteSentinel:true_classBare land/sparse vegetation        0.577590   0.368774
+fonteGE:true_classBare land/sparse vegetation              0.861852   0.378466
+fonteGE_Info:true_classBare land/sparse vegetation         0.140836   0.416668
+fonteSentinel:true_classBuilt up                          -0.383221   0.407735
+fonteGE:true_classBuilt up                                 0.643509   0.497978
+fonteGE_Info:true_classBuilt up                           -0.455813   0.517740
+fonteSentinel:true_classCropland                           0.090690   0.352177
+fonteGE:true_classCropland                                 1.306551   0.417112
+fonteGE_Info:true_classCropland                           -0.117201   0.421192
+fonteSentinel:true_classGrassland                          0.133552   0.286991
+fonteGE:true_classGrassland                                1.101226   0.290939
+fonteGE_Info:true_classGrassland                           0.764146   0.344542
+fonteSentinel:true_classShrub cover                        0.324255   0.330464
+fonteGE:true_classShrub cover                             -0.230073   0.334193
+fonteGE_Info:true_classShrub cover                         0.125685   0.376697
+fonteSentinel:true_classWater                              0.590139   0.430681
+fonteGE:true_classWater                                   -0.207667   0.383676
+fonteGE_Info:true_classWater                              -0.129626   0.500147
+fonteSentinel:true_classWetland                           -0.425709   0.403339
+fonteGE:true_classWetland                                 -0.723280   0.403684
+fonteGE_Info:true_classWetland                            -1.871607   0.441878
+                                                          z value Pr(>|z|)    
+(Intercept)                                                10.085  < 2e-16 ***
+fonteSentinel                                               0.466 0.641443    
+fonteGE                                                    -1.969 0.048970 *  
+fonteGE_Info                                                3.612 0.000304 ***
+biomaCaatinga                                              -5.501 3.78e-08 ***
+biomaCerrado                                               -6.309 2.81e-10 ***
+biomaMata Atlântica                                        -5.110 3.23e-07 ***
+biomaPampa                                                 -1.376 0.168833    
+biomaPantanal                                              -4.456 8.35e-06 ***
+true_classBare land/sparse vegetation                      -7.042 1.89e-12 ***
+true_classBuilt up                                         -0.598 0.549781    
+true_classCropland                                         -1.838 0.066028 .  
+true_classGrassland                                        -9.421  < 2e-16 ***
+true_classShrub cover                                      -7.392 1.45e-13 ***
+true_classWater                                             0.105 0.916384    
+true_classWetland                                          -6.771 1.28e-11 ***
+fonteSentinel:biomaCaatinga                                -0.011 0.991263    
+fonteGE:biomaCaatinga                                       3.924 8.73e-05 ***
+fonteGE_Info:biomaCaatinga                                  0.254 0.799723    
+fonteSentinel:biomaCerrado                                 -0.455 0.649058    
+fonteGE:biomaCerrado                                        3.800 0.000145 ***
+fonteGE_Info:biomaCerrado                                  -0.956 0.339003    
+fonteSentinel:biomaMata Atlântica                          -0.238 0.811805    
+fonteGE:biomaMata Atlântica                                 4.014 5.98e-05 ***
+fonteGE_Info:biomaMata Atlântica                            1.661 0.096767 .  
+fonteSentinel:biomaPampa                                   -0.059 0.953193    
+fonteGE:biomaPampa                                          1.558 0.119168    
+fonteGE_Info:biomaPampa                                     0.288 0.773379    
+fonteSentinel:biomaPantanal                                 0.469 0.639198    
+fonteGE:biomaPantanal                                       3.328 0.000875 ***
+fonteGE_Info:biomaPantanal                                  0.165 0.869066    
+biomaCaatinga:true_classBare land/sparse vegetation         3.724 0.000196 ***
+biomaCerrado:true_classBare land/sparse vegetation          4.440 8.98e-06 ***
+biomaMata Atlântica:true_classBare land/sparse vegetation   4.100 4.13e-05 ***
+biomaPampa:true_classBare land/sparse vegetation            3.254 0.001139 ** 
+biomaCaatinga:true_classBuilt up                            1.915 0.055449 .  
+biomaCerrado:true_classBuilt up                             4.126 3.70e-05 ***
+biomaMata Atlântica:true_classBuilt up                      3.200 0.001376 ** 
+biomaPampa:true_classBuilt up                               1.785 0.074340 .  
+biomaCaatinga:true_classCropland                            0.967 0.333642    
+biomaCerrado:true_classCropland                             3.679 0.000234 ***
+biomaMata Atlântica:true_classCropland                      1.974 0.048424 *  
+biomaPampa:true_classCropland                               0.070 0.944392    
+biomaCaatinga:true_classGrassland                           4.607 4.09e-06 ***
+biomaCerrado:true_classGrassland                            5.749 8.99e-09 ***
+biomaMata Atlântica:true_classGrassland                     3.994 6.50e-05 ***
+biomaPampa:true_classGrassland                              1.624 0.104370    
+biomaPantanal:true_classGrassland                           2.906 0.003661 ** 
+biomaCaatinga:true_classShrub cover                         6.025 1.69e-09 ***
+biomaCerrado:true_classShrub cover                          6.170 6.84e-10 ***
+biomaMata Atlântica:true_classShrub cover                   2.010 0.044398 *  
+biomaPantanal:true_classShrub cover                         3.957 7.59e-05 ***
+biomaCaatinga:true_classWater                               1.966 0.049331 *  
+biomaCerrado:true_classWater                                2.666 0.007677 ** 
+biomaMata Atlântica:true_classWater                         3.397 0.000680 ***
+biomaPampa:true_classWater                                  1.186 0.235630    
+biomaPantanal:true_classWater                              -0.368 0.713063    
+biomaCaatinga:true_classWetland                             2.492 0.012689 *  
+biomaCerrado:true_classWetland                              2.923 0.003466 ** 
+biomaMata Atlântica:true_classWetland                       3.534 0.000410 ***
+biomaPampa:true_classWetland                                2.437 0.014815 *  
+biomaPantanal:true_classWetland                             4.903 9.45e-07 ***
+fonteSentinel:true_classBare land/sparse vegetation         1.566 0.117292    
+fonteGE:true_classBare land/sparse vegetation               2.277 0.022773 *  
+fonteGE_Info:true_classBare land/sparse vegetation          0.338 0.735359    
+fonteSentinel:true_classBuilt up                           -0.940 0.347280    
+fonteGE:true_classBuilt up                                  1.292 0.196273    
+fonteGE_Info:true_classBuilt up                            -0.880 0.378648    
+fonteSentinel:true_classCropland                            0.258 0.796784    
+fonteGE:true_classCropland                                  3.132 0.001734 ** 
+fonteGE_Info:true_classCropland                            -0.278 0.780812    
+fonteSentinel:true_classGrassland                           0.465 0.641680    
+fonteGE:true_classGrassland                                 3.785 0.000154 ***
+fonteGE_Info:true_classGrassland                            2.218 0.026564 *  
+fonteSentinel:true_classShrub cover                         0.981 0.326488    
+fonteGE:true_classShrub cover                              -0.688 0.491173    
+fonteGE_Info:true_classShrub cover                          0.334 0.738643    
+fonteSentinel:true_classWater                               1.370 0.170610    
+fonteGE:true_classWater                                    -0.541 0.588332    
+fonteGE_Info:true_classWater                               -0.259 0.795500    
+fonteSentinel:true_classWetland                            -1.055 0.291214    
+fonteGE:true_classWetland                                  -1.792 0.073181 .  
+fonteGE_Info:true_classWetland                             -4.236 2.28e-05 ***
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+fit warnings:
+fixed-effect model matrix is rank deficient so dropping 4 columns / coefficients

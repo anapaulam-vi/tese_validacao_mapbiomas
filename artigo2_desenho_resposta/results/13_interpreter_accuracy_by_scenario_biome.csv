@@ -1,0 +1,103 @@
+interpreter,scenario,biome,n,n_correct,accuracy_pct
+I3,GE_Info,Amazon,120,94,78.3
+I3,GE_Info,Atlantic Forest,95,82,86.3
+I3,GE_Info,Caatinga,85,62,72.9
+I3,GE_Info,Cerrado,117,94,80.3
+I3,GE_Info,Pampa,33,30,90.9
+I3,GE_Info,Pantanal,49,38,77.6
+I3,Landsat,Amazon,134,108,80.6
+I3,Landsat,Atlantic Forest,99,72,72.7
+I3,Landsat,Caatinga,82,49,59.8
+I3,Landsat,Cerrado,122,94,77.0
+I3,Landsat,Pampa,33,29,87.9
+I3,Landsat,Pantanal,37,23,62.2
+I3,Sentinel,Amazon,142,120,84.5
+I3,Sentinel,Atlantic Forest,93,69,74.2
+I3,Sentinel,Caatinga,93,66,71.0
+I3,Sentinel,Cerrado,115,85,73.9
+I3,Sentinel,Pampa,30,26,86.7
+I3,Sentinel,Pantanal,28,12,42.9
+I1,GE,Amazon,291,209,71.8
+I1,GE,Atlantic Forest,168,153,91.1
+I1,GE,Caatinga,186,135,72.6
+I1,GE,Cerrado,239,194,81.2
+I1,GE,Pampa,55,48,87.3
+I1,GE,Pantanal,72,49,68.1
+I1,GE_Info,Amazon,136,123,90.4
+I1,GE_Info,Atlantic Forest,102,97,95.1
+I1,GE_Info,Caatinga,92,81,88.0
+I1,GE_Info,Cerrado,120,95,79.2
+I1,GE_Info,Pampa,25,24,96.0
+I1,GE_Info,Pantanal,24,19,79.2
+I1,Landsat,Amazon,131,106,80.9
+I1,Landsat,Atlantic Forest,92,71,77.2
+I1,Landsat,Caatinga,86,54,62.8
+I1,Landsat,Cerrado,116,84,72.4
+I1,Landsat,Pampa,27,22,81.5
+I1,Landsat,Pantanal,25,7,28.0
+I1,Sentinel,Amazon,129,114,88.4
+I1,Sentinel,Atlantic Forest,98,75,76.5
+I1,Sentinel,Caatinga,84,58,69.0
+I1,Sentinel,Cerrado,117,86,73.5
+I1,Sentinel,Pampa,28,26,92.9
+I1,Sentinel,Pantanal,42,27,64.3
+I5,GE,Amazon,63,43,68.3
+I5,GE,Atlantic Forest,51,37,72.5
+I5,GE,Caatinga,32,23,71.9
+I5,GE,Cerrado,56,38,67.9
+I5,GE,Pampa,15,15,100.0
+I5,GE,Pantanal,13,8,61.5
+I5,GE_Info,Amazon,143,129,90.2
+I5,GE_Info,Atlantic Forest,86,75,87.2
+I5,GE_Info,Caatinga,91,70,76.9
+I5,GE_Info,Cerrado,119,98,82.4
+I5,GE_Info,Pampa,29,26,89.7
+I5,GE_Info,Pantanal,34,22,64.7
+I5,Landsat,Amazon,91,65,71.4
+I5,Landsat,Atlantic Forest,46,28,60.9
+I5,Landsat,Caatinga,54,25,46.3
+I5,Landsat,Cerrado,82,46,56.1
+I5,Landsat,Pampa,16,9,56.2
+I5,Landsat,Pantanal,22,11,50.0
+I5,Sentinel,Amazon,160,103,64.4
+I5,Sentinel,Atlantic Forest,94,50,53.2
+I5,Sentinel,Caatinga,78,41,52.6
+I5,Sentinel,Cerrado,116,71,61.2
+I5,Sentinel,Pampa,29,22,75.9
+I5,Sentinel,Pantanal,24,9,37.5
+I2,GE,Amazon,101,91,90.1
+I2,GE,Atlantic Forest,78,72,92.3
+I2,GE,Caatinga,46,31,67.4
+I2,GE,Cerrado,77,64,83.1
+I2,GE,Pampa,20,19,95.0
+I2,GE,Pantanal,17,12,70.6
+I2,GE_Info,Amazon,167,153,91.6
+I2,GE_Info,Atlantic Forest,100,93,93.0
+I2,GE_Info,Caatinga,63,54,85.7
+I2,GE_Info,Cerrado,129,115,89.1
+I2,GE_Info,Pampa,22,21,95.5
+I2,GE_Info,Pantanal,19,14,73.7
+I2,Landsat,Amazon,105,80,76.2
+I2,Landsat,Atlantic Forest,71,49,69.0
+I2,Landsat,Caatinga,47,25,53.2
+I2,Landsat,Cerrado,94,56,59.6
+I2,Landsat,Pampa,15,12,80.0
+I2,Landsat,Pantanal,18,6,33.3
+I2,Sentinel,Amazon,135,113,83.7
+I2,Sentinel,Atlantic Forest,98,79,80.6
+I2,Sentinel,Caatinga,76,37,48.7
+I2,Sentinel,Cerrado,137,89,65.0
+I2,Sentinel,Pampa,22,17,77.3
+I2,Sentinel,Pantanal,32,22,68.8
+I4,GE,Amazon,111,82,73.9
+I4,GE,Atlantic Forest,86,73,84.9
+I4,GE,Caatinga,67,50,74.6
+I4,GE,Cerrado,113,92,81.4
+I4,GE,Pampa,19,15,78.9
+I4,GE,Pantanal,24,18,75.0
+I4,Landsat,Amazon,105,81,77.1
+I4,Landsat,Atlantic Forest,75,51,68.0
+I4,Landsat,Caatinga,62,25,40.3
+I4,Landsat,Cerrado,71,35,49.3
+I4,Landsat,Pampa,18,16,88.9
+I4,Landsat,Pantanal,24,13,54.2

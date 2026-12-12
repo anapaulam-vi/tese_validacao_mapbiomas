@@ -1,0 +1,41 @@
+Nome,Prop,EP,IC_inf,IC_sup,Area_km2,Area_EP,Area_ICinf,Area_ICsup,agreement,reason_cat
+Full Agreement (4/4) || None,0.444,0.011,0.4235,0.4655,3781001,93262,3606214,3964090,Full Agreement (4/4),None
+Full Agreement (4/4) || Interpreter error,0,0,0,0,0,0,0,0,Full Agreement (4/4),Interpreter error
+Full Agreement (4/4) || Lack of information,0,0,0,0,0,0,0,0,Full Agreement (4/4),Lack of information
+Full Agreement (4/4) || Spatial resolution,5e-04,5e-04,0,0.0015,4258,4192,0,12774,Full Agreement (4/4),Spatial resolution
+Full Agreement (4/4) || Combined,0,0,0,0,0,0,0,0,Full Agreement (4/4),Combined
+Full Agreement (4/4) || Mixed,0,0,0,0,0,0,0,0,Full Agreement (4/4),Mixed
+Full Agreement (4/4) || Temporal change,0,0,0,0,0,0,0,0,Full Agreement (4/4),Temporal change
+Full Agreement (4/4) || Others,0,0,0,0,0,0,0,0,Full Agreement (4/4),Others
+Majority (3/4) || None,0.002,0.001,5e-04,0.004,17032,8577,4258,34063,Majority (3/4),None
+Majority (3/4) || Interpreter error,0.098,0.0067,0.085,0.1115,834545,57082,723840,949614,Majority (3/4),Interpreter error
+Majority (3/4) || Lack of information,0.0815,0.0063,0.069,0.0935,694035,53234,587588,796224,Majority (3/4),Lack of information
+Majority (3/4) || Spatial resolution,0.0655,0.0055,0.055,0.0765,557783,47029,468367,651456,Majority (3/4),Spatial resolution
+Majority (3/4) || Combined,0.022,0.0032,0.016,0.0285,187347,27403,136252,242699,Majority (3/4),Combined
+Majority (3/4) || Mixed,0.0125,0.0025,0.008,0.0175,106447,21540,68126,149026,Majority (3/4),Mixed
+Majority (3/4) || Temporal change,0,0,0,0,0,0,0,0,Majority (3/4),Temporal change
+Majority (3/4) || Others,0.001,7e-04,0,0.0025,8516,6012,0,21289,Majority (3/4),Others
+Two Pairs || None,5e-04,5e-04,0,0.0015,4258,4259,0,12774,Two Pairs,None
+Two Pairs || Interpreter error,0.0195,0.0031,0.014,0.026,166057,25991,119221,221410,Two Pairs,Interpreter error
+Two Pairs || Lack of information,0.0255,0.0036,0.0185,0.032,217152,30433,157542,272611,Two Pairs,Lack of information
+Two Pairs || Spatial resolution,0.027,0.0036,0.02,0.034,229926,30891,170315,289536,Two Pairs,Spatial resolution
+Two Pairs || Combined,0.024,0.0036,0.017,0.0315,204378,30482,144768,268247,Two Pairs,Combined
+Two Pairs || Mixed,0.003,0.0012,0.001,0.0055,25547,10059,8516,46837,Two Pairs,Mixed
+Two Pairs || Temporal change,0.0015,9e-04,0,0.0035,12774,7365,0,29805,Two Pairs,Temporal change
+Two Pairs || Others,0,0,0,0,0,0,0,0,Two Pairs,Others
+One Pair || None,0,0,0,0,0,0,0,0,One Pair,None
+One Pair || Interpreter error,0.0335,0.0039,0.026,0.0415,285278,33515,221410,353404,One Pair,Interpreter error
+One Pair || Lack of information,0.0235,0.0033,0.0175,0.03,200121,28283,149026,255473,One Pair,Lack of information
+One Pair || Spatial resolution,0.027,0.0037,0.02,0.035,229926,31474,170315,298052,One Pair,Spatial resolution
+One Pair || Combined,0.066,0.0055,0.055,0.0775,562041,46651,468367,659972,One Pair,Combined
+One Pair || Mixed,0.005,0.0016,0.002,0.008,42579,13376,17032,68233,One Pair,Mixed
+One Pair || Temporal change,5e-04,5e-04,0,0.0015,4258,4358,0,12774,One Pair,Temporal change
+One Pair || Others,0,0,0,0,0,0,0,0,One Pair,Others
+Completely Divergent || None,0,0,0,0,0,0,0,0,Completely Divergent,None
+Completely Divergent || Interpreter error,0.0025,0.0012,5e-04,0.005,21289,9838,4258,42579,Completely Divergent,Interpreter error
+Completely Divergent || Lack of information,5e-04,5e-04,0,0.0015,4258,4397,0,12774,Completely Divergent,Lack of information
+Completely Divergent || Spatial resolution,5e-04,5e-04,0,0.0015,4258,4157,0,12774,Completely Divergent,Spatial resolution
+Completely Divergent || Combined,0.0125,0.0024,0.008,0.017,106447,20599,68020,144768,Completely Divergent,Combined
+Completely Divergent || Mixed,5e-04,5e-04,0,0.0015,4258,4374,0,12774,Completely Divergent,Mixed
+Completely Divergent || Temporal change,0,0,0,0,0,0,0,0,Completely Divergent,Temporal change
+Completely Divergent || Others,0,0,0,0,0,0,0,0,Completely Divergent,Others

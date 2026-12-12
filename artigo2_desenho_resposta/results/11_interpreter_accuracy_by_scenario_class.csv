@@ -1,0 +1,154 @@
+interpreter,scenario,class,n,n_correct,accuracy_pct
+I3,GE_Info,Bare land/sparse vegetation,38,17,44.7
+I3,GE_Info,Built up,41,41,100.0
+I3,GE_Info,Cropland,70,65,92.9
+I3,GE_Info,Grassland,125,101,80.8
+I3,GE_Info,Shrub cover,73,57,78.1
+I3,GE_Info,Tree cover,51,47,92.2
+I3,GE_Info,Water,54,51,94.4
+I3,GE_Info,Wetland,42,21,50.0
+I3,GE_Info,mixed,5,0,0.0
+I3,Landsat,Bare land/sparse vegetation,40,18,45.0
+I3,Landsat,Built up,70,62,88.6
+I3,Landsat,Cropland,56,42,75.0
+I3,Landsat,Grassland,103,69,67.0
+I3,Landsat,Shrub cover,68,46,67.6
+I3,Landsat,Tree cover,59,48,81.4
+I3,Landsat,Water,74,69,93.2
+I3,Landsat,Wetland,32,21,65.6
+I3,Landsat,mixed,5,0,0.0
+I3,Sentinel,Bare land/sparse vegetation,49,27,55.1
+I3,Sentinel,Built up,53,49,92.5
+I3,Sentinel,Cropland,49,43,87.8
+I3,Sentinel,Grassland,122,75,61.5
+I3,Sentinel,Shrub cover,60,39,65.0
+I3,Sentinel,Tree cover,75,63,84.0
+I3,Sentinel,Water,73,68,93.2
+I3,Sentinel,Wetland,18,14,77.8
+I3,Sentinel,mixed,2,0,0.0
+I1,GE,Bare land/sparse vegetation,65,43,66.2
+I1,GE,Built up,115,115,100.0
+I1,GE,Cropland,116,115,99.1
+I1,GE,Grassland,227,171,75.3
+I1,GE,Shrub cover,152,97,63.8
+I1,GE,Tree cover,138,110,79.7
+I1,GE,Water,137,109,79.6
+I1,GE,Wetland,57,28,49.1
+I1,GE,mixed,4,0,0.0
+I1,GE_Info,Bare land/sparse vegetation,37,30,81.1
+I1,GE_Info,Built up,66,65,98.5
+I1,GE_Info,Cropland,65,65,100.0
+I1,GE_Info,Grassland,102,82,80.4
+I1,GE_Info,Shrub cover,73,59,80.8
+I1,GE_Info,Tree cover,64,62,96.9
+I1,GE_Info,Water,63,57,90.5
+I1,GE_Info,Wetland,27,19,70.4
+I1,GE_Info,mixed,2,0,0.0
+I1,Landsat,Bare land/sparse vegetation,40,20,50.0
+I1,Landsat,Built up,45,44,97.8
+I1,Landsat,Cropland,61,54,88.5
+I1,Landsat,Grassland,117,65,55.6
+I1,Landsat,Shrub cover,59,40,67.8
+I1,Landsat,Tree cover,67,47,70.1
+I1,Landsat,Water,56,50,89.3
+I1,Landsat,Wetland,32,24,75.0
+I1,Sentinel,Bare land/sparse vegetation,28,18,64.3
+I1,Sentinel,Built up,67,66,98.5
+I1,Sentinel,Cropland,58,46,79.3
+I1,Sentinel,Grassland,104,62,59.6
+I1,Sentinel,Shrub cover,76,57,75.0
+I1,Sentinel,Tree cover,57,40,70.2
+I1,Sentinel,Water,65,62,95.4
+I1,Sentinel,Wetland,41,35,85.4
+I1,Sentinel,mixed,2,0,0.0
+I5,GE,Bare land/sparse vegetation,16,11,68.8
+I5,GE,Built up,28,23,82.1
+I5,GE,Cropland,23,14,60.9
+I5,GE,Grassland,60,50,83.3
+I5,GE,Shrub cover,33,13,39.4
+I5,GE,Tree cover,29,20,69.0
+I5,GE,Water,31,30,96.8
+I5,GE,Wetland,10,3,30.0
+I5,GE_Info,Bare land/sparse vegetation,31,27,87.1
+I5,GE_Info,Built up,50,44,88.0
+I5,GE_Info,Cropland,60,46,76.7
+I5,GE_Info,Grassland,126,110,87.3
+I5,GE_Info,Shrub cover,54,35,64.8
+I5,GE_Info,Tree cover,78,72,92.3
+I5,GE_Info,Water,78,78,100.0
+I5,GE_Info,Wetland,24,8,33.3
+I5,GE_Info,mixed,1,0,0.0
+I5,Landsat,Bare land/sparse vegetation,13,7,53.8
+I5,Landsat,Built up,31,24,77.4
+I5,Landsat,Cropland,40,30,75.0
+I5,Landsat,Grassland,74,16,21.6
+I5,Landsat,Not sure,1,0,0.0
+I5,Landsat,Shrub cover,47,19,40.4
+I5,Landsat,Tree cover,39,38,97.4
+I5,Landsat,Water,49,44,89.8
+I5,Landsat,Wetland,12,6,50.0
+I5,Landsat,mixed,5,0,0.0
+I5,Sentinel,Bare land/sparse vegetation,39,24,61.5
+I5,Sentinel,Built up,52,30,57.7
+I5,Sentinel,Cropland,60,35,58.3
+I5,Sentinel,Grassland,116,33,28.4
+I5,Sentinel,Not sure,1,0,0.0
+I5,Sentinel,Shrub cover,61,43,70.5
+I5,Sentinel,Tree cover,73,66,90.4
+I5,Sentinel,Water,70,65,92.9
+I5,Sentinel,Wetland,25,0,0.0
+I5,Sentinel,mixed,4,0,0.0
+I2,GE,Bare land/sparse vegetation,20,15,75.0
+I2,GE,Built up,49,47,95.9
+I2,GE,Cropland,46,46,100.0
+I2,GE,Grassland,74,64,86.5
+I2,GE,Shrub cover,23,2,8.7
+I2,GE,Tree cover,62,61,98.4
+I2,GE,Water,51,51,100.0
+I2,GE,Wetland,13,3,23.1
+I2,GE,mixed,1,0,0.0
+I2,GE_Info,Bare land/sparse vegetation,36,34,94.4
+I2,GE_Info,Built up,72,69,95.8
+I2,GE_Info,Cropland,44,40,90.9
+I2,GE_Info,Grassland,110,99,90.0
+I2,GE_Info,Not sure,1,1,100.0
+I2,GE_Info,Shrub cover,62,49,79.0
+I2,GE_Info,Tree cover,86,77,89.5
+I2,GE_Info,Water,77,76,98.7
+I2,GE_Info,Wetland,10,5,50.0
+I2,GE_Info,mixed,2,0,0.0
+I2,Landsat,Bare land/sparse vegetation,19,10,52.6
+I2,Landsat,Built up,41,37,90.2
+I2,Landsat,Cropland,48,32,66.7
+I2,Landsat,Grassland,83,42,50.6
+I2,Landsat,Shrub cover,46,13,28.3
+I2,Landsat,Tree cover,58,49,84.5
+I2,Landsat,Water,47,43,91.5
+I2,Landsat,Wetland,8,2,25.0
+I2,Sentinel,Bare land/sparse vegetation,26,19,73.1
+I2,Sentinel,Built up,57,51,89.5
+I2,Sentinel,Cropland,72,60,83.3
+I2,Sentinel,Grassland,121,77,63.6
+I2,Sentinel,Shrub cover,65,16,24.6
+I2,Sentinel,Tree cover,74,62,83.8
+I2,Sentinel,Water,64,62,96.9
+I2,Sentinel,Wetland,19,10,52.6
+I2,Sentinel,mixed,2,0,0.0
+I4,GE,Bare land/sparse vegetation,41,35,85.4
+I4,GE,Built up,37,35,94.6
+I4,GE,Cropland,54,49,90.7
+I4,GE,Grassland,102,67,65.7
+I4,GE,Not sure,1,1,100.0
+I4,GE,Shrub cover,54,38,70.4
+I4,GE,Tree cover,50,41,82.0
+I4,GE,Water,53,49,92.5
+I4,GE,Wetland,23,15,65.2
+I4,GE,mixed,5,0,0.0
+I4,Landsat,Bare land/sparse vegetation,30,16,53.3
+I4,Landsat,Built up,42,37,88.1
+I4,Landsat,Cropland,34,22,64.7
+I4,Landsat,Grassland,86,33,38.4
+I4,Landsat,Shrub cover,42,14,33.3
+I4,Landsat,Tree cover,56,47,83.9
+I4,Landsat,Water,46,39,84.8
+I4,Landsat,Wetland,19,13,68.4

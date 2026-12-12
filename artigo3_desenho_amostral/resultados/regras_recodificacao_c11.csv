@@ -1,0 +1,321 @@
+﻿ano,regra,pares,area_pct,vira_acerto
+1985,"Geral: mapa mosaico de usos, referência pastagem ou agricultura → mosaico",1206,1.5110211168010994,1206
+1985,Pampa: referência pastagem → mosaico,1,0.0009538219301736133,0
+1985,Pampa: referência formação savânica → campestre,1,0.0011115252930120351,1
+1985,"Mata Atlântica: mapa campestre, referência pastagem → campestre",372,0.39730170790100977,372
+1985,"Pantanal: mapa campo alagado, campestre ou água, referência campo alagado ou campestre → mapa",572,0.572030949905065,572
+1985,"Pantanal: mapa campo alagado ou campestre, referência água → mapa",1,0.0008383261658797162,1
+1985,"Pantanal: mapa savana alagada, referência campo alagado, savânica ou água → mapa",48,0.04528721664587351,48
+1985,Caatinga: referência campo alagado → campestre,16,0.02077936821729781,0
+1986,"Geral: mapa mosaico de usos, referência pastagem ou agricultura → mosaico",1021,1.2121231285873972,1021
+1986,Pampa: referência pastagem → mosaico,1,0.0009393140992223949,0
+1986,Pampa: referência formação savânica → campestre,1,0.0011194169902636816,1
+1986,"Mata Atlântica: mapa campestre, referência pastagem → campestre",367,0.3898317758223103,367
+1986,"Pantanal: mapa campo alagado, campestre ou água, referência campo alagado ou campestre → mapa",492,0.4737199167755936,492
+1986,"Pantanal: mapa campo alagado ou campestre, referência água → mapa",1,0.0006602215455756078,1
+1986,"Pantanal: mapa savana alagada, referência campo alagado, savânica ou água → mapa",26,0.027111367924613057,26
+1986,Caatinga: referência campo alagado → campestre,17,0.020846570894353097,0
+1987,"Geral: mapa mosaico de usos, referência pastagem ou agricultura → mosaico",922,1.0898056384600512,922
+1987,Pampa: referência pastagem → mosaico,1,0.0009440821910966202,0
+1987,Pampa: referência formação savânica → campestre,1,0.0011247858966918047,1
+1987,"Mata Atlântica: mapa campestre, referência pastagem → campestre",366,0.39415583720730024,366
+1987,"Pantanal: mapa campo alagado, campestre ou água, referência campo alagado ou campestre → mapa",428,0.4289059095100578,428
+1987,"Pantanal: mapa campo alagado ou campestre, referência água → mapa",1,0.0008304418472082364,1
+1987,"Pantanal: mapa savana alagada, referência campo alagado, savânica ou água → mapa",26,0.025733129172149087,26
+1987,Caatinga: referência campo alagado → campestre,18,0.022147865451769718,0
+1988,"Geral: mapa mosaico de usos, referência pastagem ou agricultura → mosaico",867,1.0313329826285669,867
+1988,Pampa: referência pastagem → mosaico,1,0.0009393108711531105,0
+1988,Pampa: referência formação savânica → campestre,1,0.0011220911651222975,1
+1988,"Mata Atlântica: mapa campestre, referência pastagem → campestre",362,0.39560016668164477,362
+1988,"Pantanal: mapa campo alagado, campestre ou água, referência campo alagado ou campestre → mapa",594,0.5718663517196193,594
+1988,"Pantanal: mapa campo alagado ou campestre, referência água → mapa",0,0.0,0
+1988,"Pantanal: mapa savana alagada, referência campo alagado, savânica ou água → mapa",39,0.03299215402262563,39
+1988,Caatinga: referência campo alagado → campestre,18,0.022139142269416393,0
+1989,"Geral: mapa mosaico de usos, referência pastagem ou agricultura → mosaico",848,0.9857931917391073,848
+1989,Pampa: referência pastagem → mosaico,1,0.0009393096573539262,1
+1989,Pampa: referência formação savânica → campestre,1,0.001135674336378749,1
+1989,"Mata Atlântica: mapa campestre, referência pastagem → campestre",366,0.403439460937658,366
+1989,"Pantanal: mapa campo alagado, campestre ou água, referência campo alagado ou campestre → mapa",494,0.4883219245197397,494
+1989,"Pantanal: mapa campo alagado ou campestre, referência água → mapa",1,0.0006463057747209772,1
+1989,"Pantanal: mapa savana alagada, referência campo alagado, savânica ou água → mapa",41,0.034808673371557394,41
+1989,Caatinga: referência campo alagado → campestre,17,0.020488345463532252,0
+1990,"Geral: mapa mosaico de usos, referência pastagem ou agricultura → mosaico",798,0.9482025223604432,798
+1990,Pampa: referência pastagem → mosaico,1,0.000944077726680596,1
+1990,Pampa: referência formação savânica → campestre,1,0.001135674336378749,1
+1990,"Mata Atlântica: mapa campestre, referência pastagem → campestre",369,0.4112311229054479,369
+1990,"Pantanal: mapa campo alagado, campestre ou água, referência campo alagado ou campestre → mapa",484,0.4467806434524386,484
+1990,"Pantanal: mapa campo alagado ou campestre, referência água → mapa",1,0.0006438389587869275,1
+1990,"Pantanal: mapa savana alagada, referência campo alagado, savânica ou água → mapa",23,0.021893298484711294,23
+1990,Caatinga: referência campo alagado → campestre,20,0.02510169999842904,0
+1991,"Geral: mapa mosaico de usos, referência pastagem ou agricultura → mosaico",713,0.8555877086960214,713
+1991,Pampa: referência pastagem → mosaico,1,0.000944077726680596,1
+1991,Pampa: referência formação savânica → campestre,1,0.001135674336378749,1
+1991,"Mata Atlântica: mapa campestre, referência pastagem → campestre",372,0.4104309709607618,372
+1991,"Pantanal: mapa campo alagado, campestre ou água, referência campo alagado ou campestre → mapa",523,0.5001937841248745,523
+1991,"Pantanal: mapa campo alagado ou campestre, referência água → mapa",0,0.0,0
+1991,"Pantanal: mapa savana alagada, referência campo alagado, savânica ou água → mapa",30,0.02589889249577618,30
+1991,Caatinga: referência campo alagado → campestre,20,0.025122600906250916,0
+1992,"Geral: mapa mosaico de usos, referência pastagem ou agricultura → mosaico",714,0.8495105679113695,714
+1992,Pampa: referência pastagem → mosaico,1,0.0009393096573539262,0
+1992,Pampa: referência formação savânica → campestre,1,0.0011167464307724364,1
+1992,"Mata Atlântica: mapa campestre, referência pastagem → campestre",373,0.41138174949653783,373
+1992,"Pantanal: mapa campo alagado, campestre ou água, referência campo alagado ou campestre → mapa",496,0.4688912896788452,496
+1992,"Pantanal: mapa campo alagado ou campestre, referência água → mapa",1,0.0006317820494463485,1
+1992,"Pantanal: mapa savana alagada, referência campo alagado, savânica ou água → mapa",34,0.029171322782365394,34
+1992,Caatinga: referência campo alagado → campestre,20,0.024465243285988224,0
+1993,"Geral: mapa mosaico de usos, referência pastagem ou agricultura → mosaico",720,0.8536426254329942,720
+1993,Pampa: referência pastagem → mosaico,1,0.000944077726680596,0
+1993,Pampa: referência formação savânica → campestre,1,0.0011194116967170008,1
+1993,"Mata Atlântica: mapa campestre, referência pastagem → campestre",376,0.4079215722460352,376
+1993,"Pantanal: mapa campo alagado, campestre ou água, referência campo alagado ou campestre → mapa",523,0.5012790848848555,523
+1993,"Pantanal: mapa campo alagado ou campestre, referência água → mapa",0,0.0,0
+1993,"Pantanal: mapa savana alagada, referência campo alagado, savânica ou água → mapa",26,0.021937075218813662,26
+1993,Caatinga: referência campo alagado → campestre,20,0.024355452203306805,0
+1994,"Geral: mapa mosaico de usos, referência pastagem ou agricultura → mosaico",746,0.8788304166885249,746
+1994,Pampa: referência pastagem → mosaico,1,0.000934589508321997,0
+1994,Pampa: referência formação savânica → campestre,1,0.0011140938264238083,1
+1994,"Mata Atlântica: mapa campestre, referência pastagem → campestre",370,0.39937833512787696,370
+1994,"Pantanal: mapa campo alagado, campestre ou água, referência campo alagado ou campestre → mapa",472,0.4357129545176402,472
+1994,"Pantanal: mapa campo alagado ou campestre, referência água → mapa",1,0.000623607420340758,1
+1994,"Pantanal: mapa savana alagada, referência campo alagado, savânica ou água → mapa",21,0.01871701181864983,21
+1994,Caatinga: referência campo alagado → campestre,21,0.025407118729237125,0
+1995,"Geral: mapa mosaico de usos, referência pastagem ou agricultura → mosaico",790,0.9383016351753811,790
+1995,Pampa: referência pastagem → mosaico,1,0.0009299193376100579,0
+1995,Pampa: referência formação savânica → campestre,1,0.0011140971532263668,1
+1995,"Mata Atlântica: mapa campestre, referência pastagem → campestre",369,0.39515640915816147,369
+1995,"Pantanal: mapa campo alagado, campestre ou água, referência campo alagado ou campestre → mapa",486,0.4490947722967038,486
+1995,"Pantanal: mapa campo alagado ou campestre, referência água → mapa",0,0.0,0
+1995,"Pantanal: mapa savana alagada, referência campo alagado, savânica ou água → mapa",29,0.025906785101183674,29
+1995,Caatinga: referência campo alagado → campestre,21,0.02602223585403223,0
+1996,"Geral: mapa mosaico de usos, referência pastagem ou agricultura → mosaico",814,0.9699845797091724,814
+1996,Pampa: referência pastagem → mosaico,1,0.0009207122154555029,0
+1996,Pampa: referência formação savânica → campestre,1,0.0011140971532263668,1
+1996,"Mata Atlântica: mapa campestre, referência pastagem → campestre",361,0.38347356629449214,361
+1996,"Pantanal: mapa campo alagado, campestre ou água, referência campo alagado ou campestre → mapa",423,0.39408169238678886,423
+1996,"Pantanal: mapa campo alagado ou campestre, referência água → mapa",0,0.0,0
+1996,"Pantanal: mapa savana alagada, referência campo alagado, savânica ou água → mapa",32,0.028059805457816705,32
+1996,Caatinga: referência campo alagado → campestre,22,0.026571344772794738,0
+1997,"Geral: mapa mosaico de usos, referência pastagem ou agricultura → mosaico",795,0.9453342361235637,795
+1997,Pampa: referência pastagem → mosaico,1,0.0009299262996766632,0
+1997,Pampa: referência formação savânica → campestre,1,0.0011167581263138591,1
+1997,"Mata Atlântica: mapa campestre, referência pastagem → campestre",358,0.3830109923816638,358
+1997,"Pantanal: mapa campo alagado, campestre ou água, referência campo alagado ou campestre → mapa",408,0.39154569810626966,408
+1997,"Pantanal: mapa campo alagado ou campestre, referência água → mapa",1,0.0006294312456227259,1
+1997,"Pantanal: mapa savana alagada, referência campo alagado, savânica ou água → mapa",34,0.029038092707220797,34
+1997,Caatinga: referência campo alagado → campestre,20,0.0244789969135388,0
+1998,"Geral: mapa mosaico de usos, referência pastagem ou agricultura → mosaico",766,0.9024082374830734,766
+1998,Pampa: referência pastagem → mosaico,1,0.0009161835464794712,0
+1998,Pampa: referência formação savânica → campestre,1,0.00111942342017141,1
+1998,"Mata Atlântica: mapa campestre, referência pastagem → campestre",353,0.3763828797715134,353
+1998,"Pantanal: mapa campo alagado, campestre ou água, referência campo alagado ou campestre → mapa",522,0.49277253214062633,522
+1998,"Pantanal: mapa campo alagado ou campestre, referência água → mapa",1,0.0006259279177250113,1
+1998,"Pantanal: mapa savana alagada, referência campo alagado, savânica ou água → mapa",17,0.016783691073984808,17
+1998,Caatinga: referência campo alagado → campestre,20,0.023846022318877773,0
+1999,"Geral: mapa mosaico de usos, referência pastagem ou agricultura → mosaico",778,0.9099147957940008,778
+1999,Pampa: referência pastagem → mosaico,1,0.0009161835464794712,0
+1999,Pampa: referência formação savânica → campestre,1,0.00110883785591447,1
+1999,"Mata Atlântica: mapa campestre, referência pastagem → campestre",351,0.3721077040721827,351
+1999,"Pantanal: mapa campo alagado, campestre ou água, referência campo alagado ou campestre → mapa",452,0.42710097644581363,452
+1999,"Pantanal: mapa campo alagado ou campestre, referência água → mapa",1,0.0006145266806079801,1
+1999,"Pantanal: mapa savana alagada, referência campo alagado, savânica ou água → mapa",21,0.018489579540211472,21
+1999,Caatinga: referência campo alagado → campestre,22,0.025802154016353718,0
+2000,"Geral: mapa mosaico de usos, referência pastagem ou agricultura → mosaico",780,0.9001220377775372,780
+2000,Pampa: referência pastagem → mosaico,1,0.0009252998006732966,0
+2000,Pampa: referência formação savânica → campestre,1,0.0011010291386192978,1
+2000,"Mata Atlântica: mapa campestre, referência pastagem → campestre",353,0.3779430533957726,353
+2000,"Pantanal: mapa campo alagado, campestre ou água, referência campo alagado ou campestre → mapa",435,0.4054008295696383,435
+2000,"Pantanal: mapa campo alagado ou campestre, referência água → mapa",1,0.0006134093593705111,1
+2000,"Pantanal: mapa savana alagada, referência campo alagado, savânica ou água → mapa",21,0.02023845654128384,21
+2000,Caatinga: referência campo alagado → campestre,21,0.02527828411007822,0
+2001,"Geral: mapa mosaico de usos, referência pastagem ou agricultura → mosaico",805,0.92640398911863,805
+2001,Pampa: referência pastagem → mosaico,1,0.0009299262996766632,0
+2001,Pampa: referência formação savânica → campestre,1,0.0011062226722920302,1
+2001,"Mata Atlântica: mapa campestre, referência pastagem → campestre",348,0.3699198841971466,348
+2001,"Pantanal: mapa campo alagado, campestre ou água, referência campo alagado ou campestre → mapa",496,0.4747263327494491,496
+2001,"Pantanal: mapa campo alagado ou campestre, referência água → mapa",1,0.0006167735788917386,1
+2001,"Pantanal: mapa savana alagada, referência campo alagado, savânica ou água → mapa",9,0.009354499776922143,9
+2001,Caatinga: referência campo alagado → campestre,22,0.025689679027463937,0
+2002,"Geral: mapa mosaico de usos, referência pastagem ou agricultura → mosaico",827,0.9674366488855717,827
+2002,Pampa: referência pastagem → mosaico,1,0.0009252998006732966,0
+2002,Pampa: referência formação savânica → campestre,1,0.0011036197954160487,1
+2002,"Mata Atlântica: mapa campestre, referência pastagem → campestre",336,0.35736677426428465,336
+2002,"Pantanal: mapa campo alagado, campestre ou água, referência campo alagado ou campestre → mapa",454,0.44140910623447,454
+2002,"Pantanal: mapa campo alagado ou campestre, referência água → mapa",1,0.0005228429711341318,1
+2002,"Pantanal: mapa savana alagada, referência campo alagado, savânica ou água → mapa",19,0.017234282697573575,19
+2002,Caatinga: referência campo alagado → campestre,22,0.026354756595933695,0
+2003,"Geral: mapa mosaico de usos, referência pastagem ou agricultura → mosaico",945,1.097443454379288,945
+2003,Pampa: referência pastagem → mosaico,1,0.0009207191085907556,0
+2003,Pampa: referência formação savânica → campestre,1,0.001095884142644441,1
+2003,"Mata Atlântica: mapa campestre, referência pastagem → campestre",324,0.34465858794367693,324
+2003,"Pantanal: mapa campo alagado, campestre ou água, referência campo alagado ou campestre → mapa",418,0.4052714661376673,418
+2003,"Pantanal: mapa campo alagado ou campestre, referência água → mapa",2,0.002627105612290217,2
+2003,"Pantanal: mapa savana alagada, referência campo alagado, savânica ou água → mapa",30,0.022252004165309303,30
+2003,Caatinga: referência campo alagado → campestre,20,0.023720456348088267,0
+2004,"Geral: mapa mosaico de usos, referência pastagem ou agricultura → mosaico",909,1.055385088345703,909
+2004,Pampa: referência pastagem → mosaico,1,0.0009072451296288031,0
+2004,Pampa: referência formação savânica → campestre,1,0.001098450566662851,1
+2004,"Mata Atlântica: mapa campestre, referência pastagem → campestre",330,0.3450683151405659,330
+2004,"Pantanal: mapa campo alagado, campestre ou água, referência campo alagado ou campestre → mapa",434,0.4072561975176331,434
+2004,"Pantanal: mapa campo alagado ou campestre, referência água → mapa",1,0.0005189167177338497,1
+2004,"Pantanal: mapa savana alagada, referência campo alagado, savânica ou água → mapa",12,0.015197380712261751,12
+2004,Caatinga: referência campo alagado → campestre,19,0.023142733668608747,0
+2005,"Geral: mapa mosaico de usos, referência pastagem ou agricultura → mosaico",883,1.0220743777974446,883
+2005,Pampa: referência pastagem → mosaico,1,0.0009116853998253239,0
+2005,Pampa: referência formação savânica → campestre,1,0.0011114568379316917,1
+2005,"Mata Atlântica: mapa campestre, referência pastagem → campestre",332,0.3470792755073578,332
+2005,"Pantanal: mapa campo alagado, campestre ou água, referência campo alagado ou campestre → mapa",474,0.4383369578020862,474
+2005,"Pantanal: mapa campo alagado ou campestre, referência água → mapa",2,0.002605728207647449,2
+2005,"Pantanal: mapa savana alagada, referência campo alagado, savânica ou água → mapa",8,0.00844282772609232,8
+2005,Caatinga: referência campo alagado → campestre,19,0.02312814313496483,0
+2006,"Geral: mapa mosaico de usos, referência pastagem ou agricultura → mosaico",843,0.985173475399049,843
+2006,Pampa: referência pastagem → mosaico,0,0.0,0
+2006,Pampa: referência formação savânica → campestre,1,0.001119414762785618,1
+2006,"Mata Atlântica: mapa campestre, referência pastagem → campestre",317,0.3311399503268884,317
+2006,"Pantanal: mapa campo alagado, campestre ou água, referência campo alagado ou campestre → mapa",436,0.4199964967768774,436
+2006,"Pantanal: mapa campo alagado ou campestre, referência água → mapa",2,0.0025948112596763783,2
+2006,"Pantanal: mapa savana alagada, referência campo alagado, savânica ou água → mapa",31,0.026697929449149713,31
+2006,Caatinga: referência campo alagado → campestre,19,0.02317153550216364,0
+2007,"Geral: mapa mosaico de usos, referência pastagem ou agricultura → mosaico",805,0.9498015105210799,805
+2007,Pampa: referência pastagem → mosaico,0,0.0,0
+2007,Pampa: referência formação savânica → campestre,1,0.001124783658530393,1
+2007,"Mata Atlântica: mapa campestre, referência pastagem → campestre",303,0.3124008327034454,303
+2007,"Pantanal: mapa campo alagado, campestre ou água, referência campo alagado ou campestre → mapa",441,0.42414857218026947,441
+2007,"Pantanal: mapa campo alagado ou campestre, referência água → mapa",2,0.002702732437134786,2
+2007,"Pantanal: mapa savana alagada, referência campo alagado, savânica ou água → mapa",22,0.01851579572608579,22
+2007,Caatinga: referência campo alagado → campestre,19,0.023188295899375155,0
+2008,"Geral: mapa mosaico de usos, referência pastagem ou agricultura → mosaico",806,0.9529996652227558,806
+2008,Pampa: referência pastagem → mosaico,0,0.0,0
+2008,Pampa: referência formação savânica → campestre,1,0.0011356774469907362,1
+2008,"Mata Atlântica: mapa campestre, referência pastagem → campestre",291,0.3011529244209843,291
+2008,"Pantanal: mapa campo alagado, campestre ou água, referência campo alagado ou campestre → mapa",403,0.38599020001697226,403
+2008,"Pantanal: mapa campo alagado ou campestre, referência água → mapa",2,0.0026244546461749304,2
+2008,"Pantanal: mapa savana alagada, referência campo alagado, savânica ou água → mapa",22,0.019875964230812088,22
+2008,Caatinga: referência campo alagado → campestre,20,0.023821050762676432,0
+2009,"Geral: mapa mosaico de usos, referência pastagem ou agricultura → mosaico",808,0.9523963642485178,808
+2009,Pampa: referência pastagem → mosaico,0,0.0,0
+2009,Pampa: referência formação savânica → campestre,1,0.0011412038579249975,1
+2009,"Mata Atlântica: mapa campestre, referência pastagem → campestre",283,0.29206718737893245,283
+2009,"Pantanal: mapa campo alagado, campestre ou água, referência campo alagado ou campestre → mapa",449,0.4183552852130106,449
+2009,"Pantanal: mapa campo alagado ou campestre, referência água → mapa",3,0.0034516828898176785,3
+2009,"Pantanal: mapa savana alagada, referência campo alagado, savânica ou água → mapa",4,0.005607516356129251,4
+2009,Caatinga: referência campo alagado → campestre,20,0.023731597233134602,0
+2010,"Geral: mapa mosaico de usos, referência pastagem ou agricultura → mosaico",780,0.9158864632940319,780
+2010,Pampa: referência pastagem → mosaico,0,0.0,0
+2010,Pampa: referência formação savânica → campestre,1,0.0011495950627626811,1
+2010,"Mata Atlântica: mapa campestre, referência pastagem → campestre",284,0.29435306228056207,284
+2010,"Pantanal: mapa campo alagado, campestre ou água, referência campo alagado ou campestre → mapa",403,0.3732948998699317,403
+2010,"Pantanal: mapa campo alagado ou campestre, referência água → mapa",1,0.0020904933567971544,1
+2010,"Pantanal: mapa savana alagada, referência campo alagado, savânica ou água → mapa",14,0.013367293841279859,14
+2010,Caatinga: referência campo alagado → campestre,20,0.02377729832894033,0
+2011,"Geral: mapa mosaico de usos, referência pastagem ou agricultura → mosaico",789,0.9267347572027832,789
+2011,Pampa: referência pastagem → mosaico,0,0.0,0
+2011,Pampa: referência formação savânica → campestre,1,0.001152419620656447,1
+2011,"Mata Atlântica: mapa campestre, referência pastagem → campestre",282,0.2874781119999244,282
+2011,"Pantanal: mapa campo alagado, campestre ou água, referência campo alagado ou campestre → mapa",480,0.45066985859932784,480
+2011,"Pantanal: mapa campo alagado ou campestre, referência água → mapa",1,0.0020861652132013013,1
+2011,"Pantanal: mapa savana alagada, referência campo alagado, savânica ou água → mapa",47,0.043638477662417414,47
+2011,Caatinga: referência campo alagado → campestre,19,0.021821658534901135,0
+2012,"Geral: mapa mosaico de usos, referência pastagem ou agricultura → mosaico",798,0.9282878155908544,798
+2012,Pampa: referência pastagem → mosaico,0,0.0,0
+2012,Pampa: referência formação savânica → campestre,1,0.001152419620656447,1
+2012,"Mata Atlântica: mapa campestre, referência pastagem → campestre",283,0.2876362356029759,283
+2012,"Pantanal: mapa campo alagado, campestre ou água, referência campo alagado ou campestre → mapa",483,0.43936837511139565,483
+2012,"Pantanal: mapa campo alagado ou campestre, referência água → mapa",3,0.003434670435840253,3
+2012,"Pantanal: mapa savana alagada, referência campo alagado, savânica ou água → mapa",12,0.013298192875530648,12
+2012,Caatinga: referência campo alagado → campestre,20,0.023418422543872816,0
+2013,"Geral: mapa mosaico de usos, referência pastagem ou agricultura → mosaico",786,0.9205337151885183,786
+2013,Pampa: referência pastagem → mosaico,0,0.0,0
+2013,Pampa: referência formação savânica → campestre,1,0.0011581105817461085,1
+2013,"Mata Atlântica: mapa campestre, referência pastagem → campestre",282,0.2882542535038109,282
+2013,"Pantanal: mapa campo alagado, campestre ou água, referência campo alagado ou campestre → mapa",422,0.39346153165444814,422
+2013,"Pantanal: mapa campo alagado ou campestre, referência água → mapa",3,0.003423667022088026,3
+2013,"Pantanal: mapa savana alagada, referência campo alagado, savânica ou água → mapa",16,0.016946441342087806,16
+2013,Caatinga: referência campo alagado → campestre,20,0.02341232378927558,0
+2014,"Geral: mapa mosaico de usos, referência pastagem ou agricultura → mosaico",802,0.9444936702994191,802
+2014,Pampa: referência pastagem → mosaico,0,0.0,0
+2014,Pampa: referência formação savânica → campestre,1,0.0011581105817461085,1
+2014,"Mata Atlântica: mapa campestre, referência pastagem → campestre",272,0.2803425262876221,272
+2014,"Pantanal: mapa campo alagado, campestre ou água, referência campo alagado ou campestre → mapa",433,0.40284078650011923,433
+2014,"Pantanal: mapa campo alagado ou campestre, referência água → mapa",2,0.002595468090418846,2
+2014,"Pantanal: mapa savana alagada, referência campo alagado, savânica ou água → mapa",30,0.02701422718287863,30
+2014,Caatinga: referência campo alagado → campestre,19,0.022818307624729497,0
+2015,"Geral: mapa mosaico de usos, referência pastagem ou agricultura → mosaico",779,0.9139500720964137,779
+2015,Pampa: referência pastagem → mosaico,0,0.0,0
+2015,Pampa: referência formação savânica → campestre,1,0.0011552580926285072,1
+2015,"Mata Atlântica: mapa campestre, referência pastagem → campestre",259,0.26874367601611426,259
+2015,"Pantanal: mapa campo alagado, campestre ou água, referência campo alagado ou campestre → mapa",432,0.40445466607653546,432
+2015,"Pantanal: mapa campo alagado ou campestre, referência água → mapa",3,0.0032068636509777915,3
+2015,"Pantanal: mapa savana alagada, referência campo alagado, savânica ou água → mapa",9,0.008417326361249627,9
+2015,Caatinga: referência campo alagado → campestre,19,0.02303451389444786,0
+2016,"Geral: mapa mosaico de usos, referência pastagem ou agricultura → mosaico",768,0.9085842734946733,768
+2016,Pampa: referência pastagem → mosaico,0,0.0,0
+2016,Pampa: referência formação savânica → campestre,1,0.0011495950627626811,1
+2016,"Mata Atlântica: mapa campestre, referência pastagem → campestre",250,0.2579161024248001,250
+2016,"Pantanal: mapa campo alagado, campestre ou água, referência campo alagado ou campestre → mapa",441,0.41858471314155166,441
+2016,"Pantanal: mapa campo alagado ou campestre, referência água → mapa",2,0.002615982925324437,2
+2016,"Pantanal: mapa savana alagada, referência campo alagado, savânica ou água → mapa",7,0.006218758035147615,7
+2016,Caatinga: referência campo alagado → campestre,19,0.02318335530080788,0
+2017,"Geral: mapa mosaico de usos, referência pastagem ou agricultura → mosaico",756,0.9051611262246287,756
+2017,Pampa: referência pastagem → mosaico,0,0.0,0
+2017,Pampa: referência formação savânica → campestre,1,0.001143987281968717,1
+2017,"Mata Atlântica: mapa campestre, referência pastagem → campestre",247,0.25394807035479455,247
+2017,"Pantanal: mapa campo alagado, campestre ou água, referência campo alagado ou campestre → mapa",433,0.39276128488957585,433
+2017,"Pantanal: mapa campo alagado ou campestre, referência água → mapa",3,0.0032329616682621734,3
+2017,"Pantanal: mapa savana alagada, referência campo alagado, savânica ou água → mapa",10,0.007144008747273512,10
+2017,Caatinga: referência campo alagado → campestre,19,0.02328876104383689,0
+2018,"Geral: mapa mosaico de usos, referência pastagem ou agricultura → mosaico",788,0.9358801021128633,788
+2018,Pampa: referência pastagem → mosaico,0,0.0,0
+2018,Pampa: referência formação savânica → campestre,1,0.001130204302667889,1
+2018,"Mata Atlântica: mapa campestre, referência pastagem → campestre",241,0.24668235027255833,241
+2018,"Pantanal: mapa campo alagado, campestre ou água, referência campo alagado ou campestre → mapa",415,0.39504341125236464,415
+2018,"Pantanal: mapa campo alagado ou campestre, referência água → mapa",2,0.0011424683114650185,2
+2018,"Pantanal: mapa savana alagada, referência campo alagado, savânica ou água → mapa",19,0.01727746080483276,19
+2018,Caatinga: referência campo alagado → campestre,19,0.02338092050244621,0
+2019,"Geral: mapa mosaico de usos, referência pastagem ou agricultura → mosaico",827,0.9448302373647101,827
+2019,Pampa: referência pastagem → mosaico,0,0.0,0
+2019,Pampa: referência formação savânica → campestre,1,0.001138357307613602,1
+2019,"Mata Atlântica: mapa campestre, referência pastagem → campestre",232,0.22753203740953024,232
+2019,"Pantanal: mapa campo alagado, campestre ou água, referência campo alagado ou campestre → mapa",450,0.4101349412020074,450
+2019,"Pantanal: mapa campo alagado ou campestre, referência água → mapa",1,0.0006167272887431836,1
+2019,"Pantanal: mapa savana alagada, referência campo alagado, savânica ou água → mapa",7,0.005800709798903885,7
+2019,Caatinga: referência campo alagado → campestre,19,0.023315344437425674,0
+2020,"Geral: mapa mosaico de usos, referência pastagem ou agricultura → mosaico",904,1.0653055125825024,904
+2020,Pampa: referência pastagem → mosaico,0,0.0,0
+2020,Pampa: referência formação savânica → campestre,1,0.0011467071167159022,1
+2020,"Mata Atlântica: mapa campestre, referência pastagem → campestre",225,0.21898013480146655,225
+2020,"Pantanal: mapa campo alagado, campestre ou água, referência campo alagado ou campestre → mapa",515,0.4613441540387287,515
+2020,"Pantanal: mapa campo alagado ou campestre, referência água → mapa",4,0.0040865976667358896,4
+2020,"Pantanal: mapa savana alagada, referência campo alagado, savânica ou água → mapa",4,0.00403724137340832,4
+2020,Caatinga: referência campo alagado → campestre,17,0.021769805932351546,0
+2021,"Geral: mapa mosaico de usos, referência pastagem ou agricultura → mosaico",1021,1.202214931748772,1021
+2021,Pampa: referência pastagem → mosaico,0,0.0,0
+2021,Pampa: referência formação savânica → campestre,1,0.001138357307613602,1
+2021,"Mata Atlântica: mapa campestre, referência pastagem → campestre",214,0.20526185233772826,214
+2021,"Pantanal: mapa campo alagado, campestre ou água, referência campo alagado ou campestre → mapa",492,0.4439198675694898,492
+2021,"Pantanal: mapa campo alagado ou campestre, referência água → mapa",1,0.001435256362294336,1
+2021,"Pantanal: mapa savana alagada, referência campo alagado, savânica ou água → mapa",2,0.0032773160384132905,2
+2021,Caatinga: referência campo alagado → campestre,17,0.021321833208566014,0
+2022,"Geral: mapa mosaico de usos, referência pastagem ou agricultura → mosaico",1153,1.3931355072519123,1153
+2022,Pampa: referência pastagem → mosaico,0,0.0,0
+2022,Pampa: referência formação savânica → campestre,1,0.0011411270334228808,1
+2022,"Mata Atlântica: mapa campestre, referência pastagem → campestre",204,0.19660464906422495,204
+2022,"Pantanal: mapa campo alagado, campestre ou água, referência campo alagado ou campestre → mapa",468,0.420733428036219,468
+2022,"Pantanal: mapa campo alagado ou campestre, referência água → mapa",1,0.0014414162608449555,1
+2022,"Pantanal: mapa savana alagada, referência campo alagado, savânica ou água → mapa",5,0.005631928690188165,5
+2022,Caatinga: referência campo alagado → campestre,18,0.02286931968246006,0
+2023,"Geral: mapa mosaico de usos, referência pastagem ou agricultura → mosaico",1217,1.4989431593146603,1217
+2023,Pampa: referência pastagem → mosaico,0,0.0,0
+2023,Pampa: referência formação savânica → campestre,1,0.00113839875330506,1
+2023,"Mata Atlântica: mapa campestre, referência pastagem → campestre",229,0.22752498366305976,229
+2023,"Pantanal: mapa campo alagado, campestre ou água, referência campo alagado ou campestre → mapa",420,0.3865423937543106,420
+2023,"Pantanal: mapa campo alagado ou campestre, referência água → mapa",2,0.0021477910579817882,2
+2023,"Pantanal: mapa savana alagada, referência campo alagado, savânica ou água → mapa",16,0.0160362685461482,16
+2023,Caatinga: referência campo alagado → campestre,18,0.022591223622719484,1
+2024,"Geral: mapa mosaico de usos, referência pastagem ou agricultura → mosaico",1335,1.6233295032440536,1335
+2024,Pampa: referência pastagem → mosaico,0,0.0,0
+2024,Pampa: referência formação savânica → campestre,1,0.0011328992424195282,1
+2024,"Mata Atlântica: mapa campestre, referência pastagem → campestre",224,0.22306333947356236,224
+2024,"Pantanal: mapa campo alagado, campestre ou água, referência campo alagado ou campestre → mapa",530,0.4790310098609368,530
+2024,"Pantanal: mapa campo alagado ou campestre, referência água → mapa",1,0.0014960455078617603,1
+2024,"Pantanal: mapa savana alagada, referência campo alagado, savânica ou água → mapa",3,0.0026510472012999066,3
+2024,Caatinga: referência campo alagado → campestre,18,0.022771447175937435,1

@@ -1,0 +1,7 @@
+.libPaths(c(Sys.getenv('R_LIBS_USER'), .libPaths()))
+suppressMessages({library(lme4); library(emmeans)})
+L <- readRDS("./glmm/glmm_novos_modelos.rds")
+emm_options(rg.limit=500000)
+e <- emmeans(L$mN, ~ fonte | bioma, type="response"); print(pairs(e, adjust="tukey"), digits=3)
+d <- read.csv("./glmm/tabelas/00_base_longa_analise_principal.csv", encoding="UTF-8")
+print(with(subset(d, pred=="Not sure"), table(bioma, fonte)))

@@ -1,0 +1,5 @@
+source,n,OA_pct,Quantity_pct,Allocation_pct,QplusA_pct
+Landsat,2000,67.6,8.7,23.7,32.4
+Sentinel,2000,70.85,5.65,23.5,29.15
+GE,2000,78.55,9.35,12.1,21.45
+GE_Info,2000,85.45,4.1,10.45,14.55

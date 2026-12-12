@@ -1,0 +1,106 @@
+tipo,dominio,cenario,est,li,ls
+OA,Brasil,Landsat,74.4,71.3,77.2
+OA,Amazônia,Landsat,87.9,83.8,91
+OA,Caatinga,Landsat,55.2,46.3,63.7
+OA,Cerrado,Landsat,65.4,58.4,71.8
+OA,Mata Atlântica,Landsat,59.5,49.8,68.4
+OA,Pampa,Landsat,58.7,38.3,76.6
+OA,Pantanal,Landsat,61.2,36.4,81.2
+OA,Brasil,Sentinel-2,77.9,75,80.6
+OA,Amazônia,Sentinel-2,90.4,86.8,93.1
+OA,Caatinga,Sentinel-2,63.1,54.3,71.2
+OA,Cerrado,Sentinel-2,68.5,61.7,74.6
+OA,Mata Atlântica,Sentinel-2,58.3,48.4,67.5
+OA,Pampa,Sentinel-2,84.7,70.1,92.8
+OA,Pantanal,Sentinel-2,75.8,56.9,88.1
+OA,Brasil,VHR,78.6,75.2,81.6
+OA,Amazônia,VHR,77.7,72,82.5
+OA,Caatinga,VHR,76.8,70.1,82.4
+OA,Cerrado,VHR,80.4,74.2,85.4
+OA,Mata Atlântica,VHR,78.3,68.5,85.6
+OA,Pampa,VHR,88.3,75.6,94.9
+OA,Pantanal,VHR,77.2,50,92
+OA,Brasil,Multifonte,89.2,86.8,91.2
+OA,Amazônia,Multifonte,95.4,92.6,97.2
+OA,Caatinga,Multifonte,81.6,72.8,88
+OA,Cerrado,Multifonte,81.6,75.3,86.6
+OA,Mata Atlântica,Multifonte,86.3,77.3,92.1
+OA,Pampa,Multifonte,91.4,81.4,96.2
+OA,Pantanal,Multifonte,78.9,50.7,93.1
+PLENA,Brasil,4/4,50.6,46.9,54.3
+PLENA,Amazônia,4/4,66.7,60.8,72.1
+PLENA,Caatinga,4/4,24.4,17.6,32.8
+PLENA,Cerrado,4/4,38.8,32.2,45.9
+PLENA,Mata Atlântica,4/4,37.1,28.5,46.6
+PLENA,Pampa,4/4,38.1,22,57.2
+PLENA,Pantanal,4/4,34.9,14.2,63.3
+PAR,Brasil,Landsat x Sentinel-2,69.6,66.4,72.7
+PAR,Brasil,Landsat x VHR,62.3,58.6,65.8
+PAR,Brasil,Landsat x Multifonte,70.3,67.1,73.3
+PAR,Brasil,Sentinel-2 x VHR,65.3,61.6,68.7
+PAR,Brasil,Sentinel-2 x Multifonte,73.5,70.4,76.4
+PAR,Brasil,VHR x Multifonte,76.7,73.3,79.8
+ES,Shrub cover,Landsat,42.8,34.7,51.4
+EA,Shrub cover,Landsat,43,35,51.3
+ES,Water,Landsat,88.2,76.9,94.4
+EA,Water,Landsat,94.8,91.7,96.7
+ES,Grassland,Landsat,56.3,50,62.4
+EA,Grassland,Landsat,68.6,62.3,74.2
+ES,Built up,Landsat,89.8,85.1,93.1
+EA,Built up,Landsat,39.2,18,65.6
+ES,Tree cover,Landsat,91.2,87.2,94
+EA,Tree cover,Landsat,86.4,82.5,89.5
+ES,Wetland,Landsat,48.9,25.9,72.3
+EA,Wetland,Landsat,39,21.6,59.8
+ES,Cropland,Landsat,72.8,64.8,79.5
+EA,Cropland,Landsat,78.5,67.8,86.4
+ES,Bare land/sparse vegetation,Landsat,15.9,4.9,41.1
+EA,Bare land/sparse vegetation,Landsat,13,3.8,36.1
+ES,Shrub cover,Sentinel-2,58,49,66.5
+EA,Shrub cover,Sentinel-2,55.5,46.7,63.8
+ES,Water,Sentinel-2,92.9,78.4,97.9
+EA,Water,Sentinel-2,81.4,67.2,90.3
+ES,Grassland,Sentinel-2,61.7,55.4,67.7
+EA,Grassland,Sentinel-2,70.7,64.4,76.2
+ES,Built up,Sentinel-2,86.6,81.4,90.4
+EA,Built up,Sentinel-2,54.2,29.4,77.1
+ES,Tree cover,Sentinel-2,91.9,88.1,94.6
+EA,Tree cover,Sentinel-2,92.4,89.1,94.7
+ES,Wetland,Sentinel-2,46.4,24.4,70
+EA,Wetland,Sentinel-2,36.4,19.7,57.2
+ES,Cropland,Sentinel-2,71.4,62.7,78.7
+EA,Cropland,Sentinel-2,68.1,58.3,76.6
+ES,Bare land/sparse vegetation,Sentinel-2,15.6,5.2,38.5
+EA,Bare land/sparse vegetation,Sentinel-2,16.7,5.1,42.7
+ES,Shrub cover,VHR,52.1,43.2,60.9
+EA,Shrub cover,VHR,80.6,71.3,87.3
+ES,Water,VHR,89,84.5,92.2
+EA,Water,VHR,93.7,76.6,98.6
+ES,Grassland,VHR,81,75.6,85.3
+EA,Grassland,VHR,89.6,84.1,93.3
+ES,Built up,VHR,96.7,93.4,98.4
+EA,Built up,VHR,64.1,31.7,87.3
+ES,Tree cover,VHR,82.1,76.6,86.6
+EA,Tree cover,VHR,89.4,85.9,92
+ES,Wetland,VHR,59.7,36.6,79.2
+EA,Wetland,VHR,64,37.6,84
+ES,Cropland,VHR,92.3,84.4,96.3
+EA,Cropland,VHR,77.1,68.3,84.1
+ES,Bare land/sparse vegetation,VHR,23.9,7.4,55.3
+EA,Bare land/sparse vegetation,VHR,15.2,2.7,53.6
+ES,Shrub cover,Multifonte,68.8,59.2,77
+EA,Shrub cover,Multifonte,80.1,70.3,87.3
+ES,Water,Multifonte,96.6,93.6,98.2
+EA,Water,Multifonte,99.1,97.4,99.7
+ES,Grassland,Multifonte,88.6,84.2,91.9
+EA,Grassland,Multifonte,86.3,80.8,90.5
+ES,Built up,Multifonte,96.2,92.8,98
+EA,Built up,Multifonte,70.9,37.1,91
+ES,Tree cover,Multifonte,95.3,92,97.3
+EA,Tree cover,Multifonte,95.6,92.9,97.3
+ES,Wetland,Multifonte,43,22.2,66.7
+EA,Wetland,Multifonte,67.9,39.2,87.4
+ES,Cropland,Multifonte,90.6,85.5,94.1
+EA,Cropland,Multifonte,86.8,78.6,92.2
+ES,Bare land/sparse vegetation,Multifonte,92.5,79.3,97.6
+EA,Bare land/sparse vegetation,Multifonte,53.7,17.8,86.1

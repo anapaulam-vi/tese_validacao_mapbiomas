@@ -1,0 +1,49 @@
+bioma,nome_bioma,classe,nome_classe,pixels
+1,Amazonia,10,Arvores,35008709167
+1,Amazonia,20,Arbustos,53469059
+1,Amazonia,30,Campo/Pastagem,5280904932
+1,Amazonia,40,Agricultura,655473666
+1,Amazonia,50,Area construida,24476457
+1,Amazonia,60,Solo exposto/Vegetacao esparsa,6361803
+1,Amazonia,80,Agua,892204384
+1,Amazonia,90,Area umida herbacea,408770637
+2,Caatinga,10,Arvores,1233613731
+2,Caatinga,20,Arbustos,4844126756
+2,Caatinga,30,Campo/Pastagem,2157851809
+2,Caatinga,40,Agricultura,371043599
+2,Caatinga,50,Area construida,31179469
+2,Caatinga,60,Solo exposto/Vegetacao esparsa,21110214
+2,Caatinga,80,Agua,82305147
+2,Caatinga,90,Area umida herbacea,10591922
+3,Cerrado,10,Arvores,7058326297
+3,Cerrado,20,Arbustos,3147363192
+3,Cerrado,30,Campo/Pastagem,6470663331
+3,Cerrado,40,Agricultura,3810891036
+3,Cerrado,50,Area construida,69814040
+3,Cerrado,60,Solo exposto/Vegetacao esparsa,21080708
+3,Cerrado,80,Agua,144534613
+3,Cerrado,90,Area umida herbacea,28236607
+4,Mata Atlantica,10,Arvores,5175241231
+4,Mata Atlantica,20,Arbustos,26581819
+4,Mata Atlantica,30,Campo/Pastagem,3795225324
+4,Mata Atlantica,40,Agricultura,2285213665
+4,Mata Atlantica,50,Area construida,185230366
+4,Mata Atlantica,60,Solo exposto/Vegetacao esparsa,8236233
+4,Mata Atlantica,80,Agua,221024941
+4,Mata Atlantica,90,Area umida herbacea,33057834
+5,Pampa,10,Arvores,455222581
+5,Pampa,20,Arbustos,279894
+5,Pampa,30,Campo/Pastagem,771285885
+5,Pampa,40,Agricultura,743573496
+5,Pampa,50,Area construida,13137554
+5,Pampa,60,Solo exposto/Vegetacao esparsa,8965942
+5,Pampa,80,Agua,202092892
+5,Pampa,90,Area umida herbacea,55276610
+6,Pantanal,10,Arvores,596542877
+6,Pantanal,20,Arbustos,1195380
+6,Pantanal,30,Campo/Pastagem,381855419
+6,Pantanal,40,Agricultura,2173934
+6,Pantanal,50,Area construida,453814
+6,Pantanal,60,Solo exposto/Vegetacao esparsa,47451
+6,Pantanal,80,Agua,18854042
+6,Pantanal,90,Area umida herbacea,591073969

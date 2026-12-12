@@ -1,0 +1,25 @@
+﻿rotulo_referencia,n2,n2_nome,n1,n1_nome
+FORMAÇÃO FLORESTAL,3,Formação Florestal,1,Floresta
+FORMAÇÃO SAVÂNICA,4,Formação Savânica,1,Floresta
+MANGUE,5,Mangue,1,Floresta
+FLORESTA INUNDÁVEL,6,Floresta Alagável,1,Floresta
+CAMPO ALAGADO E ÁREA PANTANOSA,11,Campo Alagado e Área Pantanosa,10,Formação Natural não Florestal
+FORMAÇÃO CAMPESTRE,12,Formação Campestre,10,Formação Natural não Florestal
+APICUM,32,Apicum,10,Formação Natural não Florestal
+AFLORAMENTO ROCHOSO,29,Afloramento Rochoso,10,Formação Natural não Florestal
+RESTINGA HERBÁCEA,50,Restinga Herbácea,10,Formação Natural não Florestal
+PASTAGEM,15,Pastagem,14,Agropecuária
+LAVOURA TEMPORÁRIA,18,Agricultura,14,Agropecuária
+CANA,18,Agricultura,14,Agropecuária
+LAVOURA PERENE,18,Agricultura,14,Agropecuária
+FLORESTA PLANTADA,9,Silvicultura,14,Agropecuária
+PRAIA E DUNA,23,"Praia, Duna e Areal",22,Área não Vegetada
+INFRAESTRUTURA URBANA,24,Área Urbanizada,22,Área não Vegetada
+VEGETAÇÃO URBANA,24,Área Urbanizada,22,Área não Vegetada
+MINERAÇÃO,30,Mineração,22,Área não Vegetada
+OUTRA ÁREA NÃO VEGETADA,25,Outras Áreas não Vegetadas,22,Área não Vegetada
+"RIO, LAGO E OCEANO",33,"Rio, Lago e Oceano",26,Corpo d'Água
+AQUICULTURA,31,Aquicultura,26,Corpo d'Água
+NÃO OBSERVADO,27,Não Observado,27,Não Observado
+FORMAÇ??O FLORESTAL,3,Formação Florestal,1,Floresta
+FORMAÇÃO SAV��NICA,4,Formação Savânica,1,Floresta

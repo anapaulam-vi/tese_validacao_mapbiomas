@@ -1,0 +1,6 @@
+interpreter,odds_ratio_vs_ANA,accuracy_adjusted_pct,accuracy_raw_pct,ci95_low,ci95_high,p_value
+I1,ref,79.0,79.0,-,-,-
+I3,0.96,78.4,77.1,0.8,1.15,0.6447
+I2,0.86,76.8,78.6,0.73,1.02,0.0783
+I4,0.77,74.9,71.5,0.63,0.94,0.0089
+I5,0.53,68.5,69.5,0.45,0.63,0.0

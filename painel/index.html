@@ -1,0 +1,730 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Acurácia do MapBiomas Brasil com o novo cálculo</title>
+<script src="https://cdn.jsdelivr.net/npm/d3@7"></script>
+<style>
+:root {
+  --font-anthropic-sans: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-anthropic-serif: Georgia, "Times New Roman", serif;
+  --color-bg: #faf9f6; --color-panel: #ffffff; --color-fg: #1f1e1c; --color-fg-muted: #6b6862; --color-border-line: #e3e0d8;
+  --cds-text-secondary: #5c5a55; --cds-chart-grid: #ebe8e1; --cds-chart-axis: #c9c5bb; --cds-chart-baseline: #8c887f;
+  --cds-chart-muted: #a8a49b; --cds-chart-reference: #4a4843; --cds-surface-popover: #ffffff; --cds-border: #ddd9cf;
+  --cds-shadow-popover: 0 4px 16px rgba(0,0,0,.12); --cds-radius: 8px; --cds-gap-sm: 8px; --cds-gap-md: 16px; --cds-gap-lg: 24px;
+  --cds-pad-md: 12px; --cds-pad-lg: 20px; --cds-font-size-title: 1.9rem; --cds-font-size-heading: 1.1rem; --cds-font-size-body: .95rem;
+  --cds-font-size-caption: .8rem; --cds-font-weight-medium: 600;
+}
+@media (prefers-color-scheme: dark) { :root {
+  --color-bg: #1c1b19; --color-panel: #262522; --color-fg: #ece9e2; --color-fg-muted: #a39f96; --color-border-line: #3a3834;
+  --cds-text-secondary: #b3afa6; --cds-chart-grid: #34322e; --cds-chart-axis: #55524c; --cds-chart-baseline: #8c887f;
+  --cds-chart-muted: #77736b; --cds-chart-reference: #d6d2c8; --cds-surface-popover: #2e2d29; --cds-border: #45423d; } }
+body { margin: 0; padding: 28px clamp(12px, 4vw, 48px); background: var(--color-bg); color: var(--color-fg); font-family: var(--font-anthropic-sans); font-size: var(--cds-font-size-body); }
+.dash-select { font: inherit; padding: 5px 8px; border: 1px solid var(--color-border-line); border-radius: 6px; background: var(--color-panel); color: var(--color-fg); }
+.pn-fonte { color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); margin-top: 32px; }
+</style>
+<script src="dash.js"></script>
+</head>
+<body>
+<style>
+.pn { display: flex; flex-direction: column; gap: var(--cds-gap-lg); }
+.pn-title { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: var(--cds-font-size-title); margin: 0; }
+.pn-lede { color: var(--color-fg-muted); margin: 6px 0 0; max-width: 78ch; }
+.pn-lede b { color: var(--color-fg); font-weight: var(--cds-font-weight-medium); font-variant-numeric: tabular-nums; }
+.pn-filters { display: flex; flex-wrap: wrap; gap: var(--cds-gap-md); align-items: center; }
+.pn-filters label { display: inline-flex; gap: 6px; align-items: center; color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); }
+.pn-seg { display: inline-flex; border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); overflow: hidden; }
+.pn-seg button { border: 0; background: transparent; color: var(--color-fg); padding: 6px 14px; font: inherit; cursor: pointer; }
+.pn-seg button[aria-pressed="true"] { background: var(--color-fg); color: var(--color-bg); }
+.pn-tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: var(--cds-gap-md); }
+.pn-grid2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: var(--cds-gap-md); }
+.pn-card { background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: var(--cds-pad-lg); position: relative; min-width: 0; }
+.pn-card h2 { font-size: var(--cds-font-size-heading); font-weight: var(--cds-font-weight-medium); margin: 0 0 4px; }
+.pn-card h3 { font-size: var(--cds-font-size-body); font-weight: var(--cds-font-weight-medium); margin: 0; color: var(--color-fg-muted); }
+.pn-sub { color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); margin: 0 0 var(--cds-gap-sm); }
+.pn-big { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: 2.5rem; line-height: 1.15; font-variant-numeric: tabular-nums; margin: 6px 0; }
+.pn-line { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); font-variant-numeric: tabular-nums; margin: 2px 0; }
+.pn-line b { color: var(--color-fg); font-weight: var(--cds-font-weight-medium); }
+.pn-chart { position: relative; min-height: 280px; }
+.pn-chart.pn-tall { min-height: 420px; }
+.pn-chart svg { display: block; overflow: visible; }
+.pn-chart text { fill: var(--cds-text-secondary); font-size: var(--cds-font-size-caption); font-family: var(--font-anthropic-sans); }
+.pn-chart .tick line { stroke: var(--cds-chart-grid); }
+.pn-chart .domain { stroke: var(--cds-chart-axis); }
+.pn-tip { position: absolute; pointer-events: none; background: var(--cds-surface-popover); border: 1px solid var(--cds-border); box-shadow: var(--cds-shadow-popover); border-radius: var(--cds-radius); padding: 8px 10px; font-size: var(--cds-font-size-caption); line-height: 1.45; min-width: 150px; max-width: 280px; z-index: 5; font-variant-numeric: tabular-nums; }
+.pn-tip .t { font-weight: var(--cds-font-weight-medium); margin-bottom: 2px; color: var(--color-fg); }
+.pn-tip .r { display: flex; justify-content: space-between; gap: 12px; color: var(--cds-text-secondary); }
+.pn-tip .r span:last-child { color: var(--color-fg); }
+.pn-legend { display: flex; flex-wrap: wrap; gap: 6px 16px; font-size: var(--cds-font-size-caption); color: var(--cds-text-secondary); margin: 4px 0 8px; }
+.pn-legend i { display: inline-block; width: 14px; height: 10px; border-radius: 2px; margin-right: 6px; vertical-align: -1px; }
+.pn-legend i.ln { height: 2px; vertical-align: 3px; }
+.pn-legend i.ds { height: 0; border-top: 2px dashed var(--cds-chart-muted); vertical-align: 3px; }
+.pn-multi { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: var(--cds-gap-md); }
+.pn-mcell { position: relative; min-width: 0; }
+.pn-mcell h4 { margin: 0 0 2px; font-size: var(--cds-font-size-caption); font-weight: var(--cds-font-weight-medium); display: flex; align-items: center; gap: 6px; }
+.pn-mcell h4 i { width: 10px; height: 10px; border-radius: 2px; display: inline-block; box-shadow: inset 0 0 0 1px var(--color-border-line); }
+.pn-row { display: flex; flex-wrap: wrap; gap: var(--cds-gap-sm); align-items: center; margin-bottom: var(--cds-gap-sm); }
+.pn-msg { color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); padding: var(--cds-pad-md) 0; }
+.pn details { color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); max-width: 90ch; }
+.pn details summary { cursor: pointer; color: var(--color-fg); }
+.pn details p { margin: 6px 0; }
+</style>
+
+<div class="pn">
+  <header id="topo">
+    <h1 class="pn-title">Acurácia do MapBiomas Brasil com o novo cálculo</h1>
+    <p class="pn-lede" id="resumo">Na <b data-draw="lede-col">—</b>, <b data-draw="lede-niv">—</b>, <b data-draw="lede-reg">—</b>, o novo cálculo estima acurácia média de <b data-draw="lede-acc">—</b> no período, <b data-draw="lede-dif">—</b> ponto percentual em relação ao procedimento atual.</p>
+  </header>
+
+  <div class="pn-filters" id="filtros">
+    <div class="pn-seg" role="group" aria-label="Nível da legenda">
+      <button type="button" data-nivel="Nível 1" aria-pressed="true">Nível 1</button>
+      <button type="button" data-nivel="Nível 2" aria-pressed="false">Nível 2</button>
+    </div>
+    <label>Coleção
+      <select class="dash-select" id="f-colecao" aria-label="Coleção">
+        <option>Coleção 11</option><option>Coleção 10.1</option><option>Coleção 10</option><option>Coleção 9</option>
+        <option>Coleção 8</option><option>Coleção 7.1</option><option>Coleção 7</option><option>Coleção 6</option>
+        <option>Coleção 5</option><option>Coleção 4.1</option><option>Coleção 4</option><option>Coleção 3.1</option>
+      </select>
+    </label>
+    <label>Região
+      <select class="dash-select" id="f-regiao" aria-label="Região">
+        <option>Brasil</option><option>Amazônia</option><option>Caatinga</option><option>Cerrado</option>
+        <option>Mata Atlântica</option><option>Pampa</option><option>Pantanal</option>
+      </select>
+    </label>
+    <div class="pn-seg" role="group" aria-label="Pontos de borda">
+      <button type="button" data-borda="sem" aria-pressed="true">Sem pontos de borda</button>
+      <button type="button" data-borda="com" aria-pressed="false">Com pontos de borda</button>
+    </div>
+    <label><input type="checkbox" id="f-atual"> Mostrar o procedimento atual</label>
+  </div>
+
+  <div class="pn-tiles" id="destaques">
+    <div class="pn-card" id="card-acuracia" data-embeddable>
+      <h3>Acurácia geral</h3>
+      <div class="pn-big" data-draw="t-acc">—</div>
+      <p class="pn-line" data-draw="t-acc-m1">—</p>
+      <p class="pn-line" data-draw="t-acc-m2">—</p>
+      <p class="pn-line" data-draw="t-acc-at">—</p>
+    </div>
+    <div class="pn-card" id="card-alocacao" data-embeddable>
+      <h3>Discordância de alocação</h3>
+      <div class="pn-big" data-draw="t-alo">—</div>
+      <p class="pn-line" data-draw="t-alo-at">—</p>
+    </div>
+    <div class="pn-card" id="card-quantidade" data-embeddable>
+      <h3>Discordância de quantidade</h3>
+      <div class="pn-big" data-draw="t-qua">—</div>
+      <p class="pn-line" data-draw="t-qua-at">—</p>
+    </div>
+  </div>
+
+  <section class="pn-card" id="acuracia-anual" data-embeddable>
+    <h2>Acurácia global ano a ano</h2>
+    <p class="pn-sub">Faixa escura: margem de erro de 95% da amostragem. Faixa clara (só Coleção 11): margem com a variação entre intérpretes.</p>
+    <div class="pn-chart" data-draw="g-anual" data-source="acuracia acuracia_borda" role="img" aria-label="Acurácia global por ano"></div>
+  </section>
+
+  <section class="pn-card" id="erros-classes" data-embeddable>
+    <h2>Erros por classe ao longo dos anos</h2>
+    <p class="pn-sub">Erro de comissão: área mapeada na classe que a referência atribui a outra (100 − acurácia do usuário). Erro de omissão: área da classe na referência mapeada como outra (100 − acurácia do produtor). Faixa: margem de erro de 95% da amostragem.</p>
+    <div class="pn-row">
+      <div class="pn-seg" role="group" aria-label="Erro">
+        <button type="button" data-erro="erro_inclusao" aria-pressed="true">Comissão</button>
+        <button type="button" data-erro="erro_omissao" aria-pressed="false">Omissão</button>
+      </div>
+    </div>
+    <div class="pn-chart pn-tall" data-draw="g-classes" data-source="classes classes_borda" role="img" aria-label="Erro por classe e ano"></div>
+  </section>
+
+  <div class="pn-grid2" id="usuario-produtor">
+    <section class="pn-card" id="usuario" data-embeddable>
+      <h2>Erros de comissão e acurácia do usuário</h2>
+      <p class="pn-sub">Média do período, por classe do mapa. À esquerda, a classe que a referência atribui à área incluída por engano.</p>
+      <div class="pn-chart" data-draw="g-usuario" data-source="matriz matriz_borda" role="img" aria-label="Acurácia do usuário por classe"></div>
+    </section>
+    <section class="pn-card" id="produtor" data-embeddable>
+      <h2>Erros de omissão e acurácia do produtor</h2>
+      <p class="pn-sub">Média do período, por classe de referência. À esquerda, a classe em que a área omitida foi mapeada.</p>
+      <div class="pn-chart" data-draw="g-produtor" data-source="matriz matriz_borda" role="img" aria-label="Acurácia do produtor por classe"></div>
+    </section>
+  </div>
+
+  <section class="pn-card" id="colecoes" data-embeddable>
+    <h2>Comparação entre coleções</h2>
+    <p class="pn-sub">Coleções mais recentes em tons mais escuros. Mesmo eixo para os dois cálculos.</p>
+    <div class="pn-row">
+      <select class="dash-select" id="c-medida" aria-label="Medida">
+        <option value="acuracia">Acurácia global</option>
+        <option value="erro_inclusao">Erro de comissão da classe</option>
+        <option value="erro_omissao">Erro de omissão da classe</option>
+      </select>
+      <select class="dash-select" data-draw="c-classe" aria-label="Classe" data-source="classes classes_borda"></select>
+      <select class="dash-select" id="c-calculo" aria-label="Cálculo">
+        <option>Novo cálculo</option><option>Procedimento atual</option>
+      </select>
+    </div>
+    <div class="pn-chart pn-tall" data-draw="g-colecoes" data-source="acuracia classes acuracia_borda classes_borda" role="img" aria-label="Medida por coleção e ano"></div>
+  </section>
+
+  <section class="pn-card" id="variancia" data-embeddable>
+    <h2>Incerteza da acurácia: amostragem e intérpretes</h2>
+    <p class="pn-sub">Método novo: a variância da proporção de acerto das interpretações individuais é decomposta, por um bootstrap cruzado (300 conjuntos de multiplicadores de pontos × 300 de intérpretes), na componente da amostragem dos pontos e na dos intérpretes. Coleção 11, Brasil, 1985–2024; segue o nível e a opção de borda escolhidos acima. Intérpretes anônimos.</p>
+    <div class="pn-row"><label class="pn-sub" style="margin:0">Ano <select class="dash-select" data-draw="v-ano" aria-label="Ano" data-source="variancia"></select></label></div>
+    <div class="pn-tiles" id="variancia-destaques">
+      <div id="v-pi"><h3>Parcela dos intérpretes</h3><div class="pn-big" data-draw="v-t-pi">—</div><p class="pn-line" data-draw="v-t-pi-s">—</p></div>
+      <div id="v-ep"><h3>Erro-padrão dos intérpretes</h3><div class="pn-big" data-draw="v-t-ep">—</div><p class="pn-line" data-draw="v-t-ep-s">—</p></div>
+      <div id="v-mg"><h3>Margem de erro (95%)</h3><div class="pn-big" data-draw="v-t-mg">—</div><p class="pn-line" data-draw="v-t-mg-s">—</p></div>
+      <div id="v-ne"><h3>Número efetivo de intérpretes</h3><div class="pn-big" data-draw="v-t-ne">—</div><p class="pn-line" data-draw="v-t-ne-s">—</p></div>
+    </div>
+  </section>
+
+  <div class="pn-grid2" id="variancia-graficos">
+    <section class="pn-card" id="v-componentes" data-embeddable>
+      <h2>Amostragem × intérpretes, ano a ano</h2>
+      <p class="pn-sub">Erro-padrão de cada componente, em pontos percentuais. As mudanças em 2019 e 2021 acompanham as campanhas de interpretação que produziram os rótulos desses anos.</p>
+      <div class="pn-chart" data-draw="g-v-ep" data-source="variancia" role="img" aria-label="Erro-padrão das componentes por ano"></div>
+    </section>
+    <section class="pn-card" id="v-acerto" data-embeddable>
+      <h2>Proporção de acerto das interpretações</h2>
+      <p class="pn-sub">Proporção das interpretações individuais que coincidem com o mapa, com o intervalo de 95% que soma as duas componentes.</p>
+      <div class="pn-chart" data-draw="g-v-acerto" data-source="variancia" role="img" aria-label="Proporção de acerto por ano"></div>
+    </section>
+  </div>
+
+  <section class="pn-card" id="v-concentracao" data-embeddable>
+    <h2>Concentração e perfis dos intérpretes</h2>
+    <p class="pn-sub">Como a componente dos intérpretes se distribui entre eles (Figura 4.10 do Artigo 3). Segue o nível e a opção de borda escolhidos acima; as bolhas seguem o ano escolhido. Intérpretes anônimos.</p>
+    <div class="pn-grid2">
+      <div class="pn-mcell" id="v-top1">
+        <h3>(a) Participação do intérprete de maior participação</h3>
+        <p class="pn-sub">Em % da componente dos intérpretes, por ano.</p>
+        <div class="pn-chart" data-draw="g-v-top1" data-source="variancia" role="img" aria-label="Participação do intérprete de maior participação por ano"></div>
+      </div>
+      <div class="pn-mcell" id="v-numero">
+        <h3>(b) Número efetivo de intérpretes</h3>
+        <p class="pn-sub">Inverso do índice de Herfindahl-Hirschman, ao lado de quantos intérpretes trabalharam no ano e de quantos explicam 80% da componente.</p>
+        <div class="pn-chart" data-draw="g-v-conc" data-source="variancia" role="img" aria-label="Concentração da componente dos intérpretes por ano"></div>
+      </div>
+    </div>
+    <div class="pn-mcell" id="v-interpretes">
+      <h3>(c) Perfil de cada intérprete no ano escolhido</h3>
+      <p class="pn-sub">Parcela das interpretações do ano e diferença de acerto em relação aos demais nos mesmos pontos; o tamanho do círculo é a participação na componente dos intérpretes.</p>
+      <div class="pn-chart" data-draw="g-v-interpretes" data-source="variancia_interpretes" role="img" aria-label="Volume e acerto de cada intérprete"></div>
+    </div>
+  </section>
+
+  <section class="pn-card" id="area" data-embeddable>
+    <h2>Área por classe</h2>
+    <p class="pn-sub">Área mapeada (soma dos pixels do mapa) e área estimada pela amostra (estimador de Olofsson et al., 2014, com o peso pós-estratificado pela classe do mapa), com margem de 95%. Vale para a coleção, o nível, a região e a opção de borda escolhidos acima.</p>
+    <div class="pn-row">
+      <label>Classe <select class="dash-select" data-draw="ar-classe" data-source="area area_borda" aria-label="Classe"></select></label>
+      <label>Ano <select class="dash-select" data-draw="ar-ano" data-source="area area_borda" aria-label="Ano"></select></label>
+      <label>Cálculo <select class="dash-select" data-draw="ar-calculo" aria-label="Cálculo da área">
+        <option>Novo cálculo</option><option>Procedimento atual</option></select></label>
+    </div>
+    <div class="pn-tiles" id="area-destaques">
+      <div id="ar-mapa"><h3>Área mapeada</h3><div class="pn-big" data-draw="ar-t-mapa">—</div><p class="pn-line" data-draw="ar-t-mapa-s">—</p></div>
+      <div id="ar-est"><h3>Área estimada</h3><div class="pn-big" data-draw="ar-t-est">—</div><p class="pn-line" data-draw="ar-t-est-s">—</p></div>
+      <div id="ar-dif"><h3>Mapa − estimada</h3><div class="pn-big" data-draw="ar-t-dif">—</div><p class="pn-line" data-draw="ar-t-dif-s">—</p></div>
+    </div>
+  </section>
+
+  <div class="pn-grid2" id="area-graficos">
+    <section class="pn-card" id="ar-serie" data-embeddable>
+      <h2>Área da classe ao longo da série</h2>
+      <p class="pn-sub">Em milhões de hectares. Linha tracejada: área mapeada; linha cheia e faixa: área estimada e margem de 95%.</p>
+      <div class="pn-chart" data-draw="g-ar-serie" data-source="area area_borda" role="img" aria-label="Área mapeada e estimada por ano"></div>
+    </section>
+    <section class="pn-card" id="ar-classes" data-embeddable>
+      <h2>Mapa menos estimativa, por classe</h2>
+      <p class="pn-sub">No ano escolhido, em milhões de hectares. A barra passa do traço da margem quando a diferença é maior que a incerteza da amostra. Clique numa classe para ver a série dela.</p>
+      <div class="pn-chart pn-tall" data-draw="g-ar-classes" data-source="area area_borda" role="img" aria-label="Área mapeada menos área estimada por classe"></div>
+    </section>
+  </div>
+
+  <section class="pn-card" id="alternacao" data-embeddable>
+    <h2>Mudanças ao longo da série: Alternação</h2>
+    <p class="pn-sub">A Alternação (Matos et al., 2025a) é a área das mudanças de classe nos locais com mais de uma transição, descontada a mudança entre o primeiro e o último ano. É calculada para a série inteira, separadamente no mapa e na referência, com os mesmos pontos e pesos. Vale para a coleção, o nível e a região escolhidos acima.</p>
+    <div class="pn-row">
+      <div class="pn-seg" role="group" aria-label="Período">
+        <button type="button" data-periodo="Série completa" aria-pressed="true">Série completa</button>
+        <button type="button" data-periodo="1985–2017" aria-pressed="false">1985–2017 (comum)</button>
+      </div>
+    </div>
+    <div class="pn-tiles" id="alt-destaques">
+      <div id="alt-mapa"><h3>Alternação do mapa</h3><div class="pn-big" data-draw="a-mapa">—</div><p class="pn-line" data-draw="a-mapa-p">—</p></div>
+      <div id="alt-ref"><h3>Alternação da referência</h3><div class="pn-big" data-draw="a-ref">—</div><p class="pn-line" data-draw="a-ref-p">—</p></div>
+      <div id="alt-razao"><h3>Mapa ÷ referência</h3><div class="pn-big" data-draw="a-razao">—</div><p class="pn-line">vezes a Alternação da referência</p></div>
+    </div>
+  </section>
+
+  <div class="pn-grid2" id="alternacao-graficos">
+    <section class="pn-card" id="alt-colecoes" data-embeddable>
+      <h2>Mudança total por coleção</h2>
+      <p class="pn-sub">Em milhões de hectares, no período escolhido. Em cada coleção, a barra de cima é o mapa e a de baixo, a referência.</p>
+      <div class="pn-chart pn-tall" data-draw="g-alt-colecoes" data-source="alternacao alternacao_borda" role="img" aria-label="Quantidade, Alocação e Alternação por coleção"></div>
+    </section>
+    <section class="pn-card" id="alt-transicoes" data-embeddable>
+      <h2>Transições com mais Alternação</h2>
+      <p class="pn-sub">Série completa da coleção escolhida, em milhões de hectares: as dez transições com mais Alternação no mapa, ao lado da referência.</p>
+      <div class="pn-chart pn-tall" data-draw="g-alt-transicoes" data-source="alternacao_transicoes alternacao_transicoes_borda" role="img" aria-label="Alternação por transição"></div>
+    </section>
+  </div>
+
+  <div class="pn-grid2" id="alternacao-graficos2">
+    <section class="pn-card" id="alt-anual" data-embeddable>
+      <h2>Mudanças a cada par de anos</h2>
+      <p class="pn-sub">Em % da área, série completa da coleção escolhida. Falso alarme: só o mapa muda; mudança omitida: só a referência muda; acerto: os dois mudam para a mesma classe; mudança errada: os dois mudam, para classes diferentes.</p>
+      <div class="pn-chart" data-draw="g-alt-anual" data-source="alternacao_anuais alternacao_anuais_borda" role="img" aria-label="Componentes da mudança por par de anos"></div>
+    </section>
+    <section class="pn-card" id="alt-acuracia" data-embeddable>
+      <h2>Acurácia e Alternação por coleção</h2>
+      <p class="pn-sub">Acurácia média do novo cálculo e Alternação do mapa, no período escolhido. Coleções com acurácia parecida podem ter Alternação muito diferente.</p>
+      <div class="pn-chart" data-draw="g-alt-acuracia" data-source="acuracia acuracia_borda alternacao alternacao_borda" role="img" aria-label="Acurácia média e Alternação do mapa por coleção"></div>
+    </section>
+  </div>
+
+  <details id="notas">
+    <summary>Como os números foram calculados</summary>
+    <p>Novo cálculo: mesmos 85.152 pontos, sem os de treinamento, de borda e de classes raras; peso do desenho reajustado ao limite atual e à declividade recalculada, pós-estratificado pela supercarta e pela classe do mapa de cada coleção e ano; sem multiplicação do peso pelo número de votos; regras de harmonização mantidas. Procedimento atual: reprodução do cálculo oficial (peso multiplicado pelos votos, estratos originais).</p>
+    <p>Acurácia do período: média das estimativas anuais. Margem de erro de 95%: 1,96 vez o erro-padrão. A da amostragem trata os pesos pós-estratificados como fixos (ano a ano, linearização nos estratos; no período, o ponto como conglomerado, ou o bootstrap na Coleção 11). A margem com os intérpretes vem de 300 réplicas com multiplicadores dos pontos e dos intérpretes, calculada para a Coleção 11.</p>
+    <p>Discordâncias (Pontius; Millones, 2011): quantidade é metade da soma, entre as classes, da diferença absoluta entre a área mapeada e a área de referência; alocação é o restante da discordância total (100 − acurácia).</p>
+    <p>Alternação: mesmo método e dados de Matos et al. (2025a), anos não observados desconsiderados, com o peso do desenho reajustado ao limite atual e à declividade recalculada, fixo no tempo (a trajetória de cada ponto precisa de um peso único; o ajuste anual pela classe do mapa vale só para as métricas de cada ano), sem os pontos de treinamento, com o peso recalibrado no estrato, e com a vegetação urbana da referência em área urbanizada.</p>
+    <p>Área: área mapeada = soma dos pesos dos pontos mapeados na classe; no novo cálculo, no Brasil, é a contagem de pixels do mapa nos pós-estratos com ponto válido. Área estimada = soma dos pesos dos pontos com referência na classe (Olofsson et al., 2014). Margem = 1,96 × erro-padrão da linearização do total, com o resíduo em relação ao pós-estrato (carta × classe do mapa) e a variância nos estratos do desenho. No procedimento atual o peso não é ajustado à área do mapa, e a estimativa serve só para comparação.</p>
+    <p>Pontos de borda: sem eles (padrão), como na estimativa oficial, o ponto sai do cálculo no ano em que foi marcado como borda e, na Alternação, esse ano é desconsiderado como não observado. Com eles, entram todos os anos de todos os pontos. A margem com os intérpretes da acurácia global foi calculada só sem os pontos de borda; a decomposição da variância tem as duas versões.</p>
+    <p>Incerteza: proporção de acerto das interpretações individuais (cada classe atribuída por um intérprete a um ponto e ano, comparada ao mapa), com os pesos do desenho. A componente da amostragem vem de multiplicadores gama sorteados por ponto no seu estrato; a dos intérpretes, de multiplicadores sorteados por intérprete, comuns a todos os seus pontos. A variância das médias por conjunto de pontos é a componente da amostragem; a das médias por conjunto de intérpretes, a dos intérpretes. A participação de cada intérprete vem das derivadas da linearização.</p>
+  </details>
+</div>
+
+<script>
+(() => {
+  const L = d3.formatLocale({ decimal: ',', thousands: '.', grouping: [3], currency: ['', ''] });
+  const f1 = L.format('.1f'), f2 = L.format('.2f'), sg2 = L.format('+.2f');
+  const COR = {
+    'Formação Florestal': '#1f8d49', 'Formação Savânica': '#7dc975', 'Mangue': '#04381d', 'Floresta Alagável': '#026975',
+    'Restinga Arbórea': '#02d659', 'Campo Alagado e Área Pantanosa': '#519799', 'Formação Campestre': '#d6bc74', 'Apicum': '#fc8114',
+    'Afloramento Rochoso': '#ffaa5f', 'Restinga Herbácea': '#ad5100', 'Outras Formações não Florestais': '#d89f5c', 'Pastagem': '#edde8e',
+    'Agricultura': '#e974ed', 'Silvicultura': '#7a5900', 'Mosaico de Usos': '#ffefc3', 'Praia, Duna e Areal': '#ffa07a',
+    'Área Urbanizada': '#d4271e', 'Mineração': '#9c0027', 'Outras Áreas não Vegetadas': '#db4d4f', 'Rio, Lago e Oceano': '#2532e4',
+    'Aquicultura': '#091077', 'Floresta': '#1f8d49', 'Formação Natural não Florestal': '#d6bc74', 'Agropecuária': '#ffefc3',
+    'Área não Vegetada': '#d4271e', "Corpo d'Água": '#2532e4'
+  };
+  const ORDEM = Object.keys(COR);
+  const COLS = ['Coleção 3.1', 'Coleção 4', 'Coleção 4.1', 'Coleção 5', 'Coleção 6', 'Coleção 7', 'Coleção 7.1', 'Coleção 8', 'Coleção 9', 'Coleção 10', 'Coleção 10.1', 'Coleção 11'];
+  const P = () => {
+    const p = dash.params();
+    return { nivel: p.nivel || 'Nível 1', colecao: p.colecao || 'Coleção 11', regiao: p.regiao || 'Brasil', atual: p.atual === true,
+      erro: p.erro || 'erro_inclusao', medida: p.medida || 'acuracia', classe: p.classe || '', calculo: p.calculo || 'Novo cálculo', ano: p.ano || null };
+  };
+  const enc = (v) => encodeURIComponent(v);
+  const where = (o) => Object.entries(o).map(([k, v]) => enc(k) + '=' + enc(v)).join('&');
+  const num = (v) => (v === null || v === undefined || v === '' ? null : +v);
+  // erro de inclusão = 100 − acurácia do usuário; erro de omissão = 100 − acurácia do produtor
+  const val = (r, campo) => campo === 'erro_inclusao' ? (num(r.usuario) === null ? null : 100 - r.usuario)
+    : campo === 'erro_omissao' ? (num(r.produtor) === null ? null : 100 - r.produtor) : num(r[campo]);
+  window.pnU = { L, f1, f2, sg2, COR, ORDEM, COLS, P, where, num, val };
+  // pontos de borda: cada fonte tem uma versão _borda, escolhida pelo filtro
+  const COM_BORDA = new Set(['acuracia', 'periodo', 'classes', 'matriz', 'diferenca_periodo', 'alternacao', 'alternacao_transicoes', 'alternacao_anuais']);
+  window.pnD = (id) => (dash.params().borda === 'com' && COM_BORDA.has(id) ? id + '_borda' : id);
+  window.pnData = (id) => dash.data(window.pnD(id));
+  const conv = ({ answer }) => {
+    if (!answer || !Array.isArray(answer.rows)) throw new Error('Arquivo sem linhas');
+    const c = answer.columns;
+    return { columns: c, data: answer.rows.map((r) => Object.fromEntries(c.map((k, i) => [k, r[i]]))), meta: answer.meta };
+  };
+  ['acuracia_borda', 'periodo_borda', 'classes_borda', 'matriz_borda', 'alternacao_borda', 'alternacao_transicoes_borda', 'alternacao_anuais_borda']
+    .forEach((id) => dash.loader(id, { description: 'Converte as linhas do arquivo (listas) em registros pelas colunas.', fn: conv }));
+  dash.calc('diferenca_periodo_borda', {
+    title: 'Novo cálculo menos procedimento atual, com pontos de borda',
+    description: 'Diferença, em pontos percentuais, entre o novo cálculo e o procedimento atual na média do período, com os pontos de borda.',
+    inputs: ['periodo_borda'],
+    fn: (periodo_borda) => {
+      const k = (r) => [r.colecao, r.nivel, r.regiao].join('|');
+      const at = new Map(periodo_borda.filter((r) => r.calculo === 'Procedimento atual').map((r) => [k(r), r]));
+      return periodo_borda.filter((r) => r.calculo === 'Novo cálculo' && at.has(k(r))).map((r) => {
+        const a = at.get(k(r));
+        return { colecao: r.colecao, nivel: r.nivel, regiao: r.regiao,
+          dif_acuracia: +(r.acuracia - a.acuracia).toFixed(3), dif_alocacao: +(r.alocacao - a.alocacao).toFixed(3),
+          dif_quantidade: +(r.quantidade - a.quantidade).toFixed(3) };
+      });
+    }
+  });
+  const syncB = () => document.querySelectorAll('[data-borda]').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.borda === (dash.params().borda === 'com' ? 'com' : 'sem'))));
+  document.querySelectorAll('[data-borda]').forEach((b) => b.addEventListener('click', () => { dash.setParams({ borda: b.dataset.borda }); syncB(); }));
+  dash.onData(syncB);
+
+  const toRows = (description) => ({ description, fn: ({ answer }) => {
+    if (!answer || !Array.isArray(answer.rows)) throw new Error('Arquivo sem linhas');
+    const c = answer.columns;
+    return { columns: c, data: answer.rows.map((r) => Object.fromEntries(c.map((k, i) => [k, r[i]]))), meta: answer.meta };
+  } });
+  dash.loader('acuracia', toRows('Converte as linhas do arquivo (listas) em registros pelas colunas.'));
+  dash.loader('periodo', toRows('Converte as linhas do arquivo (listas) em registros pelas colunas.'));
+  dash.loader('classes', toRows('Converte as linhas do arquivo (listas) em registros pelas colunas.'));
+  dash.loader('matriz', toRows('Converte as linhas do arquivo (listas) em registros pelas colunas.'));
+  dash.loader('concordancia', toRows('Converte as linhas do arquivo (listas) em registros pelas colunas.'));
+
+  dash.calc('diferenca_periodo', {
+    title: 'Novo cálculo menos procedimento atual',
+    description: 'Diferença, em pontos percentuais, entre o novo cálculo e o procedimento atual na média do período.',
+    inputs: ['periodo'],
+    fn: (periodo) => {
+      const k = (r) => [r.colecao, r.nivel, r.regiao].join('|');
+      const at = new Map(periodo.filter((r) => r.calculo === 'Procedimento atual').map((r) => [k(r), r]));
+      return periodo.filter((r) => r.calculo === 'Novo cálculo' && at.has(k(r))).map((r) => {
+        const a = at.get(k(r));
+        return { colecao: r.colecao, nivel: r.nivel, regiao: r.regiao,
+          dif_acuracia: +(r.acuracia - a.acuracia).toFixed(3), dif_alocacao: +(r.alocacao - a.alocacao).toFixed(3),
+          dif_quantidade: +(r.quantidade - a.quantidade).toFixed(3) };
+      });
+    }
+  });
+
+  // filtros (fora dos desenhos: só escuta e ajusta atributos permitidos)
+  const sync = () => {
+    const p = P();
+    document.querySelectorAll('[data-nivel]').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.nivel === p.nivel)));
+    document.querySelectorAll('[data-erro]').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.erro === p.erro)));
+    document.querySelectorAll('#f-colecao').forEach((s) => { s.value = p.colecao; });
+    document.querySelectorAll('#f-regiao').forEach((s) => { s.value = p.regiao; });
+    document.querySelectorAll('#f-atual').forEach((s) => { s.checked = p.atual; });
+    document.querySelectorAll('#c-medida').forEach((s) => { s.value = p.medida; });
+    document.querySelectorAll('#c-calculo').forEach((s) => { s.value = p.calculo; });
+  };
+  document.querySelectorAll('[data-nivel]').forEach((b) => b.addEventListener('click', () => { dash.setParams({ nivel: b.dataset.nivel, classe: null }); sync(); }));
+  document.querySelectorAll('[data-erro]').forEach((b) => b.addEventListener('click', () => { dash.setParams({ erro: b.dataset.erro }); sync(); }));
+  document.querySelectorAll('#f-colecao').forEach((s) => s.addEventListener('change', () => dash.setParams({ colecao: s.value })));
+  document.querySelectorAll('#f-regiao').forEach((s) => s.addEventListener('change', () => dash.setParams({ regiao: s.value })));
+  document.querySelectorAll('#f-atual').forEach((s) => s.addEventListener('change', () => dash.setParams({ atual: s.checked })));
+  document.querySelectorAll('#c-medida').forEach((s) => s.addEventListener('change', () => dash.setParams({ medida: s.value })));
+  document.querySelectorAll('#c-calculo').forEach((s) => s.addEventListener('change', () => dash.setParams({ calculo: s.value })));
+  dash.onData(sync);
+})();
+</script>
+
+<script>
+(() => {
+  const { f1, f2, sg2, P, where, num } = window.pnU;
+  const per = (calc) => {
+    const g = window.pnData('periodo'); if (g.status !== 'ok') return null;
+    const p = P();
+    return g.data.find((r) => r.colecao === p.colecao && r.nivel === p.nivel && r.regiao === p.regiao && r.calculo === calc) || null;
+  };
+  const dif = () => {
+    const g = window.pnData('diferenca_periodo'); if (g.status !== 'ok' || !g.data) return null;
+    const p = P();
+    return g.data.find((r) => r.colecao === p.colecao && r.nivel === p.nivel && r.regiao === p.regiao) || null;
+  };
+  const mk = (el, src, field, w, txt, pre, pos) => {
+    el.replaceChildren();
+    if (pre) el.append(pre);
+    const s = document.createElement(el.tagName === 'P' ? 'b' : 'span');
+    s.dataset.source = window.pnD(src); s.dataset.field = field; s.dataset.where = w; s.textContent = txt;
+    el.append(s);
+    if (pos) el.append(pos);
+  };
+  const keyP = (r) => where({ colecao: r.colecao, calculo: r.calculo, nivel: r.nivel, regiao: r.regiao });
+  const keyD = (r) => where({ colecao: r.colecao, nivel: r.nivel, regiao: r.regiao });
+  const dash0 = (el) => { el.textContent = '—'; };
+
+  dash.draw('lede-col', (el) => { el.textContent = P().colecao; });
+  dash.draw('lede-niv', (el) => { el.textContent = P().nivel; });
+  dash.draw('lede-reg', (el) => { el.textContent = P().regiao === 'Brasil' ? 'no Brasil' : P().regiao; });
+  dash.draw('lede-acc', (el) => { const r = per('Novo cálculo'); if (!r) return dash0(el); mk(el, 'periodo', 'acuracia', keyP(r), f2(r.acuracia) + '%', null, ' (' + r.ano_inicial + '–' + r.ano_final + ')'); });
+  dash.draw('lede-dif', (el) => { const r = dif(); if (!r) return dash0(el); mk(el, 'diferenca_periodo', 'dif_acuracia', keyD(r), sg2(r.dif_acuracia)); });
+
+  dash.draw('t-acc', (el) => { const r = per('Novo cálculo'); if (!r) return dash0(el); mk(el, 'periodo', 'acuracia', keyP(r), f2(r.acuracia) + '%'); });
+  dash.draw('t-acc-m1', (el) => {
+    const r = per('Novo cálculo'); if (!r || num(r.margem_amostragem) === null) { el.textContent = 'Margem da amostragem: não calculada nesta região'; return; }
+    mk(el, 'periodo', 'margem_amostragem', keyP(r), '± ' + f2(r.margem_amostragem), 'Margem da amostragem: ', ' ponto');
+  });
+  dash.draw('t-acc-m2', (el) => {
+    const r = per('Novo cálculo'); if (!r || num(r.margem_conjunta) === null) { el.textContent = 'Margem com intérpretes: calculada só para a Coleção 11, sem pontos de borda'; return; }
+    mk(el, 'periodo', 'margem_conjunta', keyP(r), '± ' + f2(r.margem_conjunta), 'Margem com intérpretes: ', ' ponto');
+  });
+  const atLine = (el, campo, dcampo) => {
+    const a = per('Procedimento atual'), d = dif(); if (!a || !d) return dash0(el);
+    el.replaceChildren('Procedimento atual: ');
+    const s1 = document.createElement('b'); s1.dataset.source = window.pnD('periodo'); s1.dataset.field = campo; s1.dataset.where = keyP(a); s1.textContent = f2(a[campo]) + '%';
+    const s2 = document.createElement('span'); s2.dataset.source = window.pnD('diferenca_periodo'); s2.dataset.field = dcampo; s2.dataset.where = keyD(d); s2.textContent = sg2(d[dcampo]);
+    el.append(s1, ' (novo cálculo ', s2, ')');
+  };
+  dash.draw('t-acc-at', (el) => atLine(el, 'acuracia', 'dif_acuracia'));
+  dash.draw('t-alo', (el) => { const r = per('Novo cálculo'); if (!r) return dash0(el); mk(el, 'periodo', 'alocacao', keyP(r), f2(r.alocacao) + '%'); });
+  dash.draw('t-alo-at', (el) => atLine(el, 'alocacao', 'dif_alocacao'));
+  dash.draw('t-qua', (el) => { const r = per('Novo cálculo'); if (!r) return dash0(el); mk(el, 'periodo', 'quantidade', keyP(r), f2(r.quantidade) + '%'); });
+  dash.draw('t-qua-at', (el) => atLine(el, 'quantidade', 'dif_quantidade'));
+})();
+</script>
+
+<script>
+(() => {
+  const { f1, f2, COR, ORDEM, COLS, P, num, val } = window.pnU;
+  const msg = (el, t) => { el.replaceChildren(); const d = document.createElement('div'); d.className = 'pn-msg'; d.textContent = t; el.append(d); };
+  const state = (el, ids) => {
+    for (const id of ids) {
+      const g = window.pnData(id);
+      if (g.status === 'error') { msg(el, 'Não foi possível carregar os dados deste gráfico.'); return false; }
+      if (g.status !== 'ok') { el.textContent = '—'; return false; }
+    }
+    return true;
+  };
+  const tip = (box) => {
+    const t = document.createElement('div'); t.className = 'pn-tip'; t.hidden = true; box.append(t);
+    return {
+      show(ev, title, rows) {
+        t.replaceChildren();
+        const h = document.createElement('div'); h.className = 't'; h.textContent = title; t.append(h);
+        for (const [a, b] of rows) { const r = document.createElement('div'); r.className = 'r'; const x = document.createElement('span'); x.textContent = a; const y = document.createElement('span'); y.textContent = b; r.append(x, y); t.append(r); }
+        t.hidden = false;
+        const bb = box.getBoundingClientRect(); const [mx, my] = [ev.clientX - bb.left, ev.clientY - bb.top];
+        const w = t.offsetWidth, hgt = t.offsetHeight;
+        t.style.left = Math.max(0, Math.min(bb.width - w, mx + 12 > bb.width - w ? mx - w - 12 : mx + 12)) + 'px';
+        t.style.top = Math.max(0, Math.min(bb.height - hgt, my - hgt / 2)) + 'px';
+      },
+      hide() { t.hidden = true; }
+    };
+  };
+  const legend = (box, items) => {
+    const lg = document.createElement('div'); lg.className = 'pn-legend';
+    for (const it of items) { const s = document.createElement('span'); const i = document.createElement('i'); i.className = it.cls || ''; if (it.color) i.style.background = it.color; s.append(i, it.label); lg.append(s); }
+    box.append(lg);
+  };
+  window.pnC = { msg, state, tip, legend };
+
+  function lineChart(box, cfg) {
+    const W = box.clientWidth, H = cfg.height || 260;
+    const m = { t: 8, r: 12, b: 24, l: 40 };
+    const xs = cfg.series.flatMap((s) => s.pts.map((p) => p.x));
+    const ys = cfg.series.flatMap((s) => s.pts.flatMap((p) => [p.y, p.lo, p.hi, p.lo2, p.hi2].filter((v) => v !== null && v !== undefined)));
+    if (!xs.length) { msg(box, 'Sem dados para esta seleção.'); return; }
+    const svg = d3.select(box).append('svg').attr('width', W).attr('height', H).attr('role', 'img').attr('aria-label', cfg.label);
+    let [y0, y1] = cfg.ydom || d3.extent(ys);
+    const pad = Math.max((y1 - y0) * 0.12, 0.3);
+    y0 = cfg.zero ? 0 : y0 - pad; y1 = Math.min(cfg.ymax || Infinity, y1 + pad);
+    const x = d3.scaleLinear().domain(d3.extent(xs)).range([m.l, W - m.r]);
+    const y = d3.scaleLinear().domain([y0, y1]).nice(5).range([H - m.b, m.t]);
+    const nt = Math.max(2, Math.min(8, Math.floor((W - m.l) / 60)));
+    svg.append('g').attr('transform', `translate(0,${H - m.b})`).call(d3.axisBottom(x).ticks(nt).tickFormat(d3.format('d')).tickSizeOuter(0));
+    svg.append('g').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).ticks(5).tickSize(-(W - m.l - m.r)).tickFormat((v) => window.pnU.L.format('~f')(v)))
+      .call((g) => g.select('.domain').remove()).call((g) => g.selectAll('.tick line').attr('stroke-opacity', 0.6));
+    for (const s of cfg.series) {
+      const ok = s.pts.filter((p) => p.y !== null);
+      if (s.band2) svg.append('path').datum(ok.filter((p) => p.lo2 !== null && p.lo2 !== undefined)).attr('d', d3.area().x((p) => x(p.x)).y0((p) => y(p.lo2)).y1((p) => y(p.hi2))).style('fill', s.color).style('opacity', 0.13);
+      if (s.band) svg.append('path').datum(ok.filter((p) => p.lo !== null && p.lo !== undefined)).attr('d', d3.area().x((p) => x(p.x)).y0((p) => y(p.lo)).y1((p) => y(p.hi))).style('fill', s.color).style('opacity', 0.28);
+      svg.append('path').datum(ok).attr('d', d3.line().x((p) => x(p.x)).y((p) => y(p.y))).style('fill', 'none').style('stroke', s.color)
+        .style('stroke-width', s.width || 2).style('stroke-dasharray', s.dash ? '5 4' : null);
+    }
+    const T = tip(box);
+    const hv = svg.append('line').attr('y1', m.t).attr('y2', H - m.b).style('stroke', 'var(--cds-chart-reference)').style('opacity', 0);
+    const dots = svg.append('g');
+    svg.append('rect').attr('x', m.l).attr('y', m.t).attr('width', Math.max(0, W - m.l - m.r)).attr('height', H - m.t - m.b).style('fill', 'transparent')
+      .on('mousemove', (ev) => {
+        const xv = Math.round(x.invert(d3.pointer(ev)[0]));
+        hv.attr('x1', x(xv)).attr('x2', x(xv)).style('opacity', 1);
+        const rows = []; dots.selectAll('*').remove();
+        for (const s of cfg.series) { const p = s.pts.find((q) => q.x === xv); if (!p || p.y === null) continue;
+          dots.append('circle').attr('cx', x(xv)).attr('cy', y(p.y)).attr('r', 4).style('fill', s.color).style('stroke', 'var(--color-panel)').style('stroke-width', 2);
+          rows.push([s.name, cfg.fmt(p)]); }
+        if (rows.length) T.show(ev, String(xv), rows); else T.hide();
+      })
+      .on('mouseleave', () => { T.hide(); hv.style('opacity', 0); dots.selectAll('*').remove(); });
+  }
+  window.pnC.lineChart = lineChart;
+
+  dash.draw('g-anual', (el) => {
+    el.replaceChildren();
+    if (!state(el, ['acuracia'])) return;
+    const p = P();
+    const rows = window.pnData('acuracia').data.filter((r) => r.colecao === p.colecao && r.nivel === p.nivel && r.regiao === p.regiao);
+    const sel = (c) => rows.filter((r) => r.calculo === c).sort((a, b) => a.ano - b.ano);
+    const nv = sel('Novo cálculo').map((r) => ({ x: +r.ano, y: +r.acuracia, lo: r.acuracia - r.margem_amostragem, hi: +r.acuracia + +r.margem_amostragem,
+      lo2: num(r.margem_conjunta) === null ? null : r.acuracia - r.margem_conjunta, hi2: num(r.margem_conjunta) === null ? null : +r.acuracia + +r.margem_conjunta, r }));
+    const series = [{ name: 'Novo cálculo', color: dash.colors[0], pts: nv, band: true, band2: true }];
+    const items = [{ label: 'Novo cálculo', color: dash.colors[0], cls: 'ln' }];
+    if (p.atual) {
+      series.unshift({ name: 'Procedimento atual', color: 'var(--cds-chart-muted)', dash: true, pts: sel('Procedimento atual').map((r) => ({ x: +r.ano, y: +r.acuracia, r })) });
+      items.push({ label: 'Procedimento atual', cls: 'ds' });
+    }
+    legend(el, items);
+    const box = document.createElement('div'); box.style.position = 'relative'; el.append(box);
+    lineChart(box, { series, label: 'Acurácia global por ano', height: 260, ymax: 100,
+      fmt: (q) => f2(q.y) + '%' + (q.r.calculo === 'Novo cálculo' ? ' ± ' + f2(q.r.margem_amostragem) + (num(q.r.margem_conjunta) !== null ? ' (± ' + f2(q.r.margem_conjunta) + ' c/ intérpretes)' : '') : '') });
+  });
+
+  dash.draw('g-classes', (el) => {
+    el.replaceChildren();
+    if (!state(el, ['classes'])) return;
+    const p = P();
+    const rows = window.pnData('classes').data.filter((r) => r.colecao === p.colecao && r.nivel === p.nivel && r.regiao === p.regiao && val(r, p.erro) !== null);
+    const cls = [...new Set(rows.map((r) => r.classe))].sort((a, b) => ORDEM.indexOf(a) - ORDEM.indexOf(b));
+    const mg = p.erro === 'erro_inclusao' ? 'margem_usuario' : 'margem_produtor';
+    const items = [{ label: 'Novo cálculo', color: dash.colors[0], cls: 'ln' }];
+    if (p.atual) items.push({ label: 'Procedimento atual', cls: 'ds' });
+    legend(el, items);
+    const grid = document.createElement('div'); grid.className = 'pn-multi'; el.append(grid);
+    const cells = cls.map((c) => {
+      const cell = document.createElement('div'); cell.className = 'pn-mcell';
+      const h = document.createElement('h4'); const i = document.createElement('i'); i.style.background = COR[c] || 'var(--cds-chart-muted)'; h.append(i, c); cell.append(h);
+      const box = document.createElement('div'); box.style.position = 'relative'; cell.append(box); grid.append(cell);
+      return [c, box];
+    });
+    for (const [c, box] of cells) {
+      const rc = rows.filter((r) => r.classe === c);
+      const s = (calc) => rc.filter((r) => r.calculo === calc).sort((a, b) => a.ano - b.ano);
+      const series = [{ name: 'Novo cálculo', color: dash.colors[0], band: true,
+        pts: s('Novo cálculo').map((r) => ({ x: +r.ano, y: val(r, p.erro), lo: Math.max(0, val(r, p.erro) - (r[mg] || 0)), hi: Math.min(100, val(r, p.erro) + +(r[mg] || 0)), r })) }];
+      if (p.atual) series.unshift({ name: 'Procedimento atual', color: 'var(--cds-chart-muted)', dash: true, pts: s('Procedimento atual').map((r) => ({ x: +r.ano, y: val(r, p.erro), r })) });
+      lineChart(box, { series, label: c, height: 150, zero: true, ymax: 100,
+        fmt: (q) => f1(q.y) + '%' + (q.r.calculo === 'Novo cálculo' && q.r[mg] !== null ? ' ± ' + f1(q.r[mg]) : '') });
+    }
+  });
+})();
+</script>
+
+<script>
+(() => {
+  const { f1, f2, COR, ORDEM, COLS, P, num, val } = window.pnU;
+  const { state, tip, msg, legend, lineChart } = window.pnC;
+
+  function bars(el, modo) {
+    el.replaceChildren();
+    if (!state(el, ['matriz'])) return;
+    const p = P();
+    const mt = window.pnData('matriz').data.filter((r) => r.colecao === p.colecao && r.nivel === p.nivel && r.regiao === p.regiao && r.calculo === 'Novo cálculo');
+    const at = window.pnData('matriz').data.filter((r) => r.colecao === p.colecao && r.nivel === p.nivel && r.regiao === p.regiao && r.calculo === 'Procedimento atual');
+    const chave = modo === 'usuario' ? 'mapa' : 'referencia', outra = modo === 'usuario' ? 'referencia' : 'mapa';
+    const acc = (M, c) => { const t = d3.sum(M.filter((r) => r[chave] === c), (r) => r.proporcao); const d = d3.sum(M.filter((r) => r[chave] === c && r[outra] === c), (r) => r.proporcao); return t > 0 ? 100 * d / t : null; };
+    const cls = [...new Set(mt.map((r) => r[chave]))].sort((a, b) => ORDEM.indexOf(a) - ORDEM.indexOf(b));
+    const dat = cls.map((c) => {
+      const tot = d3.sum(mt.filter((r) => r[chave] === c), (r) => r.proporcao);
+      const err = mt.filter((r) => r[chave] === c && r[outra] !== c).map((r) => ({ cl: r[outra], v: 100 * r.proporcao / tot })).sort((a, b) => b.v - a.v);
+      return { c, acc: acc(mt, c), accAt: acc(at, c), err, area: tot };
+    }).filter((d) => d.acc !== null);
+    if (!dat.length) { msg(el, 'Sem dados para esta seleção.'); return; }
+    if (p.atual) { const lg = document.createElement('div'); lg.className = 'pn-legend'; lg.textContent = 'Traço vertical: procedimento atual.'; el.append(lg); }
+    const W = el.clientWidth, rowH = 26, m = { t: 6, r: 44, b: 24, l: Math.min(190, Math.max(110, W * 0.32)) };
+    const H = m.t + m.b + dat.length * rowH;
+    const maxE = d3.max(dat, (d) => d3.sum(d.err, (e) => e.v)) || 1;
+    const x = d3.scaleLinear().domain([-Math.ceil(maxE / 10) * 10, 100]).range([m.l, W - m.r]);
+    const y = d3.scaleBand().domain(dat.map((d) => d.c)).range([m.t, H - m.b]).padding(0.25);
+    const box = document.createElement('div'); box.style.position = 'relative'; el.append(box);
+    const svg = d3.select(box).append('svg').attr('width', W).attr('height', H).attr('role', 'img').attr('aria-label', modo === 'usuario' ? 'Acurácia do usuário por classe' : 'Acurácia do produtor por classe');
+    svg.append('g').attr('transform', `translate(0,${H - m.b})`).call(d3.axisBottom(x).ticks(Math.max(3, Math.floor((W - m.l) / 70))).tickSize(-(H - m.t - m.b)).tickFormat((v) => Math.abs(v)))
+      .call((g) => g.select('.domain').remove()).call((g) => g.selectAll('.tick line').attr('stroke-opacity', 0.6));
+    svg.append('line').attr('x1', x(0)).attr('x2', x(0)).attr('y1', m.t).attr('y2', H - m.b).style('stroke', 'var(--cds-chart-axis)');
+    const lab = svg.append('g');
+    dat.forEach((d) => {
+      const t = lab.append('text').attr('x', m.l - 8).attr('y', y(d.c) + y.bandwidth() / 2).attr('dy', '0.32em').attr('text-anchor', 'end').text(d.c);
+      let s = d.c; while (t.node().getComputedTextLength() > m.l - 14 && s.length > 4) { s = s.slice(0, -2); t.text(s + '…'); }
+    });
+    const T = tip(box);
+    const g = svg.append('g');
+    dat.forEach((d) => {
+      const yy = y(d.c), bh = y.bandwidth();
+      g.append('rect').attr('x', x(0)).attr('y', yy).attr('width', Math.max(0, x(d.acc) - x(0) - 1)).attr('height', bh).attr('rx', 3)
+        .style('fill', COR[d.c] || dash.colors[0]).style('stroke', 'var(--color-border-line)').style('stroke-width', 0.5);
+      g.append('text').attr('x', x(d.acc) + 4).attr('y', yy + bh / 2).attr('dy', '0.32em').text(f1(d.acc));
+      if (p.atual && d.accAt !== null) g.append('line').attr('x1', x(d.accAt)).attr('x2', x(d.accAt)).attr('y1', yy - 2).attr('y2', yy + bh + 2).style('stroke', 'var(--color-fg)').style('stroke-width', 2);
+      let acc0 = 0;
+      d.err.forEach((e) => {
+        const x1 = x(-acc0), x0 = x(-(acc0 + e.v)); acc0 += e.v;
+        if (x1 - x0 < 0.3) return;
+        g.append('rect').attr('x', x0).attr('y', yy).attr('width', Math.max(0.5, x1 - x0 - (x1 - x0 > 3 ? 1 : 0))).attr('height', bh)
+          .style('fill', COR[e.cl] || 'var(--cds-chart-muted)').style('stroke', 'var(--color-border-line)').style('stroke-width', 0.5);
+      });
+      g.append('rect').attr('x', m.l).attr('y', yy - 2).attr('width', Math.max(0, W - m.l)).attr('height', bh + 4).style('fill', 'transparent')
+        .on('mousemove', (ev) => {
+          const rows = [[modo === 'usuario' ? 'Acurácia do usuário' : 'Acurácia do produtor', f1(d.acc) + '%']];
+          if (d.accAt !== null) rows.push(['Procedimento atual', f1(d.accAt) + '%']);
+          d.err.slice(0, 6).forEach((e) => rows.push([(modo === 'usuario' ? 'é ' : 'mapeado como ') + e.cl, f1(e.v) + '%']));
+          T.show(ev, d.c, rows);
+        }).on('mouseleave', () => T.hide());
+    });
+  }
+  dash.draw('g-usuario', (el) => bars(el, 'usuario'));
+  dash.draw('g-produtor', (el) => bars(el, 'produtor'));
+
+  dash.draw('c-classe', (sel) => {
+    const g = window.pnData('classes'); const p = P();
+    const cls = g.status === 'ok' ? [...new Set(g.data.filter((r) => r.nivel === p.nivel).map((r) => r.classe))].sort((a, b) => ORDEM.indexOf(a) - ORDEM.indexOf(b)) : [];
+    sel.replaceChildren(...cls.map((c) => new Option(c)));
+    sel.value = cls.includes(p.classe) ? p.classe : cls[0] || '';
+    sel.disabled = p.medida === 'acuracia';
+    sel.onchange = () => dash.setParams({ classe: sel.value });
+  });
+
+  dash.draw('g-colecoes', (el) => {
+    el.replaceChildren();
+    const p = P();
+    const src = p.medida === 'acuracia' ? 'acuracia' : 'classes';
+    if (!state(el, [src])) return;
+    let rows = window.pnData(src).data.filter((r) => r.nivel === p.nivel && r.regiao === p.regiao && r.calculo === p.calculo);
+    let nome = 'Acurácia global', c = null;
+    if (src === 'classes') {
+      const cls = [...new Set(window.pnData('classes').data.filter((r) => r.nivel === p.nivel).map((r) => r.classe))].sort((a, b) => ORDEM.indexOf(a) - ORDEM.indexOf(b));
+      c = cls.includes(p.classe) ? p.classe : cls[0];
+      rows = rows.filter((r) => r.classe === c); nome = (p.medida === 'erro_inclusao' ? 'Erro de comissão — ' : 'Erro de omissão — ') + c;
+    }
+    const campo = p.medida;
+    const ramp = (i) => d3.interpolateBlues(0.3 + 0.7 * i / (COLS.length - 1));
+    const series = COLS.map((cn, i) => ({ name: cn, color: cn === 'Coleção 11' ? dash.colors[0] : ramp(i), width: cn === 'Coleção 11' ? 3 : 1.6,
+      pts: rows.filter((r) => r.colecao === cn && val(r, campo) !== null).sort((a, b) => a.ano - b.ano).map((r) => ({ x: +r.ano, y: val(r, campo) })) }))
+      .filter((s) => s.pts.length);
+    legend(el, series.map((s) => ({ label: s.name, color: s.color, cls: 'ln' })));
+    const box = document.createElement('div'); box.style.position = 'relative'; el.append(box);
+    const all = window.pnData(src).data.filter((r) => r.nivel === p.nivel && r.regiao === p.regiao && (src === 'acuracia' || r.classe === c)).map((r) => val(r, campo)).filter((v) => v !== null && !isNaN(v));
+    lineChart(box, { series, label: nome, height: 340, ydom: d3.extent(all), ymax: 100, fmt: (q) => f2(q.y) + '%' });
+  });
+
+  dash.draw('q-ano', (sel) => {
+    const g = window.pnData('concordancia');
+    const anos = g.status === 'ok' ? [...new Set(g.data.map((r) => +r.ano))].sort((a, b) => b - a) : [];
+    sel.replaceChildren(...anos.map((a) => new Option(String(a))));
+    const p = P(); sel.value = String(p.ano && anos.includes(+p.ano) ? p.ano : (anos.includes(2015) ? 2015 : anos[0] || ''));
+    sel.onchange = () => dash.setParams({ ano: +sel.value });
+  });
+
+  dash.draw('g-concordancia', (el) => {
+    el.replaceChildren();
+    if (!state(el, ['concordancia'])) return;
+    const p = P(); const all = window.pnData('concordancia').data;
+    const anos = [...new Set(all.map((r) => +r.ano))];
+    const ano = p.ano && anos.includes(+p.ano) ? +p.ano : (anos.includes(2015) ? 2015 : d3.max(anos));
+    const rows = all.filter((r) => +r.ano === ano && r.nivel === p.nivel && (r.classe === 'Todas as classes' || r.pontos >= 100));
+    rows.sort((a, b) => (a.classe === 'Todas as classes' ? -1 : b.classe === 'Todas as classes' ? 1 : b.unanimidade - a.unanimidade));
+    const K = [['unanimidade', 'Unanimidade', dash.colors[0]], ['maioria', 'Maioria', `color-mix(in srgb, ${dash.colors[0]} 50%, var(--color-panel))`], ['sem_maioria', 'Sem maioria', `color-mix(in srgb, ${dash.colors[0]} 18%, var(--color-panel))`]];
+    legend(el, K.map(([, l, c]) => ({ label: l, color: c })));
+    const W = el.clientWidth, rowH = 24, m = { t: 4, r: 10, b: 24, l: Math.min(220, Math.max(120, W * 0.3)) };
+    const H = m.t + m.b + rows.length * rowH;
+    const x = d3.scaleLinear().domain([0, 100]).range([m.l, W - m.r]);
+    const y = d3.scaleBand().domain(rows.map((r) => r.classe)).range([m.t, H - m.b]).padding(0.22);
+    const box = document.createElement('div'); box.style.position = 'relative'; el.append(box);
+    const svg = d3.select(box).append('svg').attr('width', W).attr('height', H).attr('role', 'img').attr('aria-label', 'Concordância entre intérpretes por classe em ' + ano);
+    svg.append('g').attr('transform', `translate(0,${H - m.b})`).call(d3.axisBottom(x).ticks(5).tickFormat((v) => v + '%').tickSize(-(H - m.t - m.b))).call((g) => g.select('.domain').remove()).call((g) => g.selectAll('.tick line').attr('stroke-opacity', 0.5));
+    const T = tip(box);
+    rows.forEach((r) => {
+      const yy = y(r.classe), bh = y.bandwidth();
+      const t = svg.append('text').attr('x', m.l - 8).attr('y', yy + bh / 2).attr('dy', '0.32em').attr('text-anchor', 'end').text(r.classe).style('font-weight', r.classe === 'Todas as classes' ? 600 : null);
+      let s = r.classe; while (t.node().getComputedTextLength() > m.l - 14 && s.length > 4) { s = s.slice(0, -2); t.text(s + '…'); }
+      let a = 0;
+      K.forEach(([k, , c]) => { const v = +r[k]; svg.append('rect').attr('x', x(a)).attr('y', yy).attr('width', Math.max(0, x(a + v) - x(a) - 2)).attr('height', bh).style('fill', c); a += v; });
+      svg.append('text').attr('x', x(+r.unanimidade) - 6).attr('y', yy + bh / 2).attr('dy', '0.32em').attr('text-anchor', 'end').style('fill', 'var(--color-bg)').text(+r.unanimidade >= 12 ? f1(r.unanimidade) : '');
+      svg.append('rect').attr('x', m.l).attr('y', yy - 2).attr('width', Math.max(0, W - m.l)).attr('height', bh + 4).style('fill', 'transparent')
+        .on('mousemove', (ev) => T.show(ev, r.classe + ' (' + ano + ')', [['Pontos', window.pnU.L.format(',d')(r.pontos)], ['Unanimidade', f1(r.unanimidade) + '%'], ['Maioria', f1(r.maioria) + '%'], ['Sem maioria', f1(r.sem_maioria) + '%']]))
+        .on('mouseleave', () => T.hide());
+    });
+  });
+})();
+</script>
+<script src="alternacao.js"></script>
+<script src="area.js"></script>
+<script src="variancia.js"></script>
+
+<p class="pn-fonte">Painel do Artigo 3 da tese. Dados em <code>dados/</code>; scripts que os geram em <code>artigo3_desenho_amostral/scripts/calculo/</code> (exporta_*.py).</p>
+</body>
+</html>

@@ -24,13 +24,13 @@ library(readxl)
 #indicar pasta de trabalho
 setwd(".")
 #setwd(".")
-#files_dir = r"(D:/LUIS_RODRIGO_quarentena/LAPIG/Tomas/dados_mapbiomas_2024)"
+#files_dir = "."
 
 # Read points_strata file
-points_strata <- read.csv("H:/Meu Drive/dados_mapbiomas_2024/dados_mapbiomas_2024/points_strata.csv", header = TRUE, sep = ',', encoding = 'UTF-8')
+points_strata <- read.csv("./modelagem/dados_originais/points_strata.csv", header = TRUE, sep = ',', encoding = 'UTF-8')
 
 # strata population
-strata_pop <- read.csv("H:/Meu Drive/dados_mapbiomas_2024/dados_mapbiomas_2024/strata.csv", header = TRUE, sep = ',', encoding = 'UTF-8')
+strata_pop <- read.csv("./modelagem/dados_originais/strata.csv", header = TRUE, sep = ',', encoding = 'UTF-8')
 
 
 
@@ -316,8 +316,8 @@ IGNORED_CLASSES<-c(0,5,23,25,27,29,30,31,32,75)
 # )
 # }
 
-#ALL_CLASSES_FILE <- "C:/INICIACAO CIENTIFICA/CODE/ALL_CLASSES.xlsx"
-ALL_CLASSES_FILE <- "H:/Meu Drive/dados_mapbiomas_2024/dados_mapbiomas_2024/ALL_CLASSES.xlsx"
+#ALL_CLASSES_FILE <- "ALL_CLASSES.xlsx"
+ALL_CLASSES_FILE <- "./modelagem/dados_originais/ALL_CLASSES.xlsx"
 ALL_CLASSES_df <- read.xlsx(ALL_CLASSES_FILE, sheet = 1)
 
 # Converter para lista de listas indexada por ID

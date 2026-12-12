@@ -12,4 +12,4 @@ Cópias (sem alteração) dos scripts R da autora usados nas estimativas oficiai
 Observações:
 
 - c40, c41, c50 e c31 têm o nome original `..._col31.R`, mas cada um foi ajustado para a sua coleção (a saída xlsx confirma: col40, col41, col50, col31). O `setwd` do c41 aponta para a pasta da C5 (detalhe do original, não corrigido).  
-- Os scripts usam `points_strata.csv` e `strata.csv` de `Meu Drive/dados_mapbiomas_2024/dados_mapbiomas_2024/` e os CSVs exportados do GEE em cada pasta `ACC_*`.
+- Os scripts usam `points_strata.csv` e `strata.csv` de `modelagem/dados_originais/` (com `ALL_CLASSES.xlsx`) e os CSVs exportados do GEE em cada pasta `ACC_*`.

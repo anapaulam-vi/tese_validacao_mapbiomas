@@ -5,7 +5,7 @@ Matos, A. P.; Hunter, M.; Pontius Jr., R. G.; Baumann, L. R.; Parente, L. L.; Fe
 International Journal of Digital Earth, 18(1), 2528604. https://doi.org/10.1080/17538947.2025.2528604
 
 Esta pasta reimplementa em Python o método do artigo (seção 2.3, passo a passo 2.4, Fig. 3, 4, 6, 7, 8 e 9).
-Ela substitui o script exploratório em R (`legado/alternation_col7_2023.R`), que **não é a versão do
+Ela substitui um script exploratório em R de 2023 (não incluído), que **não é a versão do
 artigo** (veja a seção "Script antigo").
 
 ## Como rodar
@@ -40,7 +40,6 @@ Para testar rápido: `01_extrair_pontos.py --teste 200` e depois `02_calcular.py
 | `03_validar_artigo.py` | Compara com as Tabelas S1–S4 e a Fig. 8 (`resultados/<colecao>/validacao_*.csv`) |
 | `referencia_artigo/` | Material suplementar (docx) e tabelas S1–S4 extraídas |
 | `tests/test_alternation.py` | Exemplo da Fig. 6 (Alternation ref = 3, mapa = 2), identidade A.13, casos com NA, matrizes S3/S4 |
-| `legado/alternation_col7_2023.R` | Cópia do script antigo, só para registro |
 
 ## Definições usadas (Apêndice A do material suplementar)
 
@@ -112,9 +111,9 @@ O próprio artigo tem inconsistências entre texto, figura e suplementar:
 5. **Pixel do mapa sem dado** recebe a mesma regra do 27 da referência.
 6. **Qual fonte reproduzir** se S3/S1 e Fig. 8 continuarem diferentes com os dados completos.
 
-## Script antigo (`legado/alternation_col7_2023.R`)
+## Script antigo (2023, não incluído)
 
-Encontrado em `Downloads` e em `G:\Meu Drive\ACC_COL7_Beta_v17_v9_2_no_EDGE` (cópias idênticas, jul/2023).
+Encontrado em duas cópias idênticas nas pastas de trabalho da autora (jul/2023).
 
 - É da **Coleção 7, 1985–2018, 85.116 pontos** (2.893.944 linhas = 85.116 × 34 anos). O artigo usa a
   Coleção 9, 1985–2022 e 85.152 pontos.

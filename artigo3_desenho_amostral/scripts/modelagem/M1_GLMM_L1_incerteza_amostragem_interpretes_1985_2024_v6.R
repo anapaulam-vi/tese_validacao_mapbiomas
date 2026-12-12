@@ -61,7 +61,7 @@
 }
 
 # Ajustar para a estrutura local do projeto.
-diretorio_dados <- "D:/LUIS_RODRIGO_quarentena/LAPIG/Tese_ANA_PAULA/capitulo3/dados"
+diretorio_dados <- "./modelagem/dados_originais"
 
 diretorio_bases_anuais <- file.path(
   diretorio_dados,

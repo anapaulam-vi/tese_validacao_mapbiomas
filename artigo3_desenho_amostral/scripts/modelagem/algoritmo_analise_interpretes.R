@@ -17,7 +17,7 @@ library(tidyverse)
 # ------------------------------------------------------------
 
 setwd(
-  "D:/LUIS_RODRIGO_quarentena/LAPIG/Tese_ANA_PAULA/capitulo3/dados/harmonizado"
+  "./modelagem/dados_originais/colecoes_c11"  # tabelas por ponto e ano (no original, pasta "harmonizado")
 )
 
 # Diretório de saída

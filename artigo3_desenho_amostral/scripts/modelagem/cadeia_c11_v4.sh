@@ -3,7 +3,7 @@
 v=$1
 S="./scripts/modelagem"
 A="./modelagem/modelos_binomiais/anuais_1985_2024"
-RS="/c/Program Files/R/R-4.5.2/bin/Rscript.exe"
+RS="${RS:-Rscript}"  # caminho do Rscript, se não estiver no PATH
 N="$A/M1_GLMM_L1_normalizacao_anual_c11_$v"; I="$A/M1_GLMM_L1_incerteza_V8_completo_c11_$v"
 mkdir -p "$N" "$I"; cd "$S"
 echo "[$v] modelos anuais inicio $(date)"

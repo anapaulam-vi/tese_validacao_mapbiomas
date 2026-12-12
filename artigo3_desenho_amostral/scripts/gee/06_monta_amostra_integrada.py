@@ -34,7 +34,7 @@ import pandas as pd
 
 import config as C
 
-T = Path(r"G:/Meu Drive/tese_Ana_Paula/texto3")
+T = Path(__file__).resolve().parents[2]  # pasta do artigo (no original, texto3/)
 R = T / "resultados"
 DECL85 = Path(__file__).resolve().parents[1] / "declividade_85k" / "output" / "declividade_85k_pontos.csv"
 V3 = T / "dados_originais" / "mapbiomas_85k_col5_points_w_edge_and_edited_v3.csv"

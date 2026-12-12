@@ -2,8 +2,8 @@
 """Entrada do script de preparação (Baumann) com TODAS as inspeções humanas das coleções (col1, col3, col5).
 Claude, 02/12/2026, a pedido da autora (testar a metodologia final com as tabelas por coleção em vez da harmonizada).
 Base: texto3/modelagem/dados_originais/harmonizado_c11/tabela_ANO.csv (classe do mapa C11, CARTA_2, AMOSTRAS, borda final,
-bioma), com os slots de intérprete substituídos pelos 9 slots de Desktop/Workspace/tabelas_completas_hamonizadas_tvi/
-por_colecao/tabela_ANO.csv (col1 -> 1-3, col3 -> 4-6, col5 -> 7-9; sem CLASSIFICAÇÃO AUTOMÁTICA; nomes de intérpretes
+bioma), com os slots de intérprete substituídos pelos 9 slots das tabelas completas por coleção
+(tabelas_completas_hamonizadas_tvi/por_colecao/tabela_ANO.csv, com nomes de intérpretes, não incluídas) (col1 -> 1-3, col3 -> 4-6, col5 -> 7-9; sem CLASSIFICAÇÃO AUTOMÁTICA; nomes de intérpretes
 unificados). Saída: texto3/modelagem/dados_originais/colecoes_c11/tabela_ANO.csv
 Uso: python prep_colecoes_c11.py 1985 2000 2018 2022 2024
 """

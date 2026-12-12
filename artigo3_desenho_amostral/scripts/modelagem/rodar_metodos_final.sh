@@ -5,7 +5,7 @@
 set -e
 F=$1; V=$2; A=$3
 M="./modelagem"
-RS="/c/Program Files/R/R-4.5.2/bin/Rscript.exe"
+RS="${RS:-Rscript}"  # caminho do Rscript, se não estiver no PATH
 if [ "$F" = harmonizado ]; then BASE="$M/bases_com_pesos_ajustados_c11_$V"; else BASE="$M/bases_com_pesos_ajustados_c11_colecoes_$V"; fi
 D="$M/metodos_incerteza_final/${F}_${V}/$A"
 mkdir -p "$D"; cp "$M/algoritmos/metodos_incerteza_final_original/"*.R "$D/"

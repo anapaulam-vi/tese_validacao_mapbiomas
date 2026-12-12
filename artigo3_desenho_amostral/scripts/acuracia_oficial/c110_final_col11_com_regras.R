@@ -24,13 +24,13 @@ library(readxl)
 #indicar pasta de trabalho
 setwd(".")
 #setwd(".")
-#files_dir = r"(D:/LUIS_RODRIGO_quarentena/LAPIG/Tomas/dados_mapbiomas_2024)"
+#files_dir = "."
 
 # Read points_strata file
-points_strata <- read.csv("G:/Meu Drive/dados_mapbiomas_2024/dados_mapbiomas_2024/points_strata.csv", header = TRUE, sep = ',', encoding = 'UTF-8')
+points_strata <- read.csv("./modelagem/dados_originais/points_strata.csv", header = TRUE, sep = ',', encoding = 'UTF-8')
 
 # strata population
-strata_pop <- read.csv("G:/Meu Drive/dados_mapbiomas_2024/dados_mapbiomas_2024/strata.csv", header = TRUE, sep = ',', encoding = 'UTF-8')
+strata_pop <- read.csv("./modelagem/dados_originais/strata.csv", header = TRUE, sep = ',', encoding = 'UTF-8')
 
 
 
@@ -316,8 +316,8 @@ IGNORED_CLASSES<-c(0,5,23,25,27,29,30,31,32,75,84,91)
 # )
 # }
 
-#ALL_CLASSES_FILE <- "C:/INICIACAO CIENTIFICA/CODE/ALL_CLASSES.xlsx"
-ALL_CLASSES_FILE <- "G:/Meu Drive/dados_mapbiomas_2024/dados_mapbiomas_2024/ALL_CLASSES.xlsx"
+#ALL_CLASSES_FILE <- "ALL_CLASSES.xlsx"
+ALL_CLASSES_FILE <- "./modelagem/dados_originais/ALL_CLASSES.xlsx"
 ALL_CLASSES_df <- read.xlsx(ALL_CLASSES_FILE, sheet = 1)
 
 # Converter para lista de listas indexada por ID
@@ -563,7 +563,7 @@ colecoes <- c('c9','c10','c101','c110-4-3-c5a-2','c110-4-4-sil-3','c110-4-5-gen-
 # ==============================================================================
 
 # Diretório base onde estão as pastas das coleções
-base_dir <- "C:/Users/Windows 11/Documents/Acuracias_colecoes/85k_v3"
+base_dir <- "./dados_externos/Acuracias_colecoes/85k_v3"  # exportações do GEE por coleção (ACC_<coleção>), não incluídas
 
 # Loop principal sobre cada coleção listada no vetor `colecoes`
 for (col in colecoes) {
@@ -572,7 +572,7 @@ for (col in colecoes) {
   cat("\nProcessando Coleção:", col)
   cat("\n==========================================\n")
   
-  # Monta o caminho completo da subpasta da coleção (ex: "C:/Users/.../Acuracias/ACC_c8")
+  # Monta o caminho completo da subpasta da coleção (ex: ".../ACC_c8")
   pasta_colecao <- file.path(base_dir, paste0("ACC_", col))
   
   # Monta os caminhos dos arquivos para os anos definidos (ex: "ACC_c8/acc_mapbiomas_2020.csv")

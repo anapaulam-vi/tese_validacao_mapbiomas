@@ -26,7 +26,13 @@ ponderação pelos votos, com a incerteza dos intérpretes). Rode os scripts a p
    `calculadora.py` (procedimento atual e novo cálculo), `calculadora3` a `calculadora6` (efeito de cada melhoria, com e sem borda),
    `calculadora7*.py` (margem de erro: `_direto` com os intérpretes, `_todas` e `_anos` com todas as interpretações),
    `calculadora8*` (por classe), `calculadora9_painel.py` e `calculadora10_area.py` (área).
-3. `exporta_painel.py`, `exporta_area.py`, `exporta_variancia.py`, `exporta_alternacao.py` (`BORDA=1` para a versão com borda): dados do painel.
+3. Margem de erro da diferença e sensibilidade da margem (rodar depois do passo 2):
+   `calculadora11_diferenca_pareada.py` (diferença entre cada melhoria e a reprodução do procedimento atual, Coleção 11,
+   com o ponto como conglomerado nos estratos do sorteio original; saída `resultados/diferenca_pareada_c11.csv`),
+   `calculadora11b_pareada_colecoes.py` (diferença entre coleções no novo cálculo, 1985–2017;
+   `resultados/diferenca_pareada_colecoes.csv`) e `calculadora7_consenso.py` (margem com a classe final refeita por
+   maioria ponderada em cada réplica; sufixo `_consenso`, comparar com `_direto`).
+4. `exporta_painel.py`, `exporta_area.py`, `exporta_variancia.py`, `exporta_alternacao.py` (`BORDA=1` para a versão com borda): dados do painel.
 
 A decomposição da incerteza entre amostragem e intérpretes (Figuras 4.9 e 4.10) vem de `scripts/modelagem/`
 (`Preparacao_bases_C11_v4.R`, `V8_completo_2024_c11_v4*.R`, `rodar_metodos_final*.sh`, `acuracia_incerteza_direta.R`).
@@ -42,7 +48,7 @@ As estimativas oficiais das Coleções 3.1 a 11 vêm de `scripts/acuracia_oficia
 | Figura 4.4 (bootstrap cruzado) | `scripts/figuras/figs_grade_acuracia_rev205.py` |
 | Figura 4.5 (alterações nos pontos) | `scripts/figuras/figuras_artigo3_rev261.py` |
 | Figura 4.6 (pontos para revisão, Nível 2) | `scripts/figuras/fig4_6_r1_mapa_dispersao_rev291.py` |
-| Figura 4.7 (efeito de cada melhoria) | `scripts/figuras/fig_efeitos_melhorias_rev307.py` |
+| Figura 4.7 (efeito de cada melhoria, com a margem de erro da diferença) | `scripts/figuras/fig_efeitos_melhorias_rev319.py` (a versão anterior, `_rev307`, usava a margem de uma estimativa) |
 | Figura 4.8 (coleções, 1985–2017) | `scripts/figuras/fig4_8_colecoes_rev307.py` |
 | Figura 4.9 (proporção de acerto e componentes) | `scripts/figuras/figuras_artigo3_rev261.py` |
 | Figura 4.10 (concentração e perfis dos intérpretes) | `scripts/figuras/fig4_10_concentracao_perfis_rev311.py` |
